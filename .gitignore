@@ -1,0 +1,27 @@
+# Large binary files - do not commit
+*.map
+*.img
+*.bin
+*.7z
+*.squashfs
+*.S19
+*.pbf
+*.sqlite
+
+# Claude Code session data
+.claude/
+
+# Work directories
+georgia-map/squashfs_work/
+georgia-map/squashfs_na_work/
+georgia-map/valhalla_tiles/
+georgia-map/patched_tiles/
+georgia-map/patched_tiles_na/
+rootfs_extracted/
+
+# Output/temp files
+after_install_ascii.txt
+intel_mcu_ascii.txt
+output_ascii.txt
+output_ascii_clean.txt
+duplicateways.txt
