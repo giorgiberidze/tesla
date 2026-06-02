@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="color-scheme" content="light dark" />
+        <title>SKAÐI</title>
+        <!-- https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP -->
+        <meta
+            http-equiv="Content-Security-Policy"
+            id="meta-csp"
+            data-nonce="Z2FwaUAxMi40LjI0"
+            content="
+                default-src
+                    'self';
+                style-src
+                    'self'
+                    'unsafe-inline';
+                child-src
+                    'self'
+                    blob:;
+                worker-src
+                    'self'
+                    blob:;
+                script-src
+                    'self';
+                connect-src
+                    'self'
+                    data:
+                    blob:
+                    ws://localhost:5173/
+                    http://localhost:3333
+                    https://api.skadiauto.com
+                    https://atreus-api.skadiauto.com;
+                frame-src
+                    https://skadiauto.com
+                    https://atreus.skadiauto.com;
+                img-src
+                    'self'
+                    data:
+                    https://t.me
+                    https://*.telegram-cdn.org;
+            "
+        />
+
+      <script type="module" crossorigin src="./assets/index-Dh5cf4jm.js"></script>
+      <link rel="stylesheet" crossorigin href="./assets/index-CRVO_09M.css">
+    </head>
+
+    <body>
+        <div id="react"></div>
+    </body>
+</html>

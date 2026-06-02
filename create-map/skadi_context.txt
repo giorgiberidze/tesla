@@ -1,0 +1,48 @@
+=== map_download_url at 193069 ===
+..d ...L.................P.q.`$.... ..b.............$Rg..SM....map_download_file_md5...C..ReRb.'....map_download_urlC..Rd~.......signature.....K....K.............Q.....(Rh...d....The navigation is invalid....m...r... Rf2c......override_handshake?...J.....J..H..............)./...6.../...6.......2.../
+
+=== override_handshake? at 193196 ===
+..signature.....K....K.............Q.....(Rh...d....The navigation is invalid....m...r... Rf2c......override_handshake?...J.....J..H..............)./...6.../...6.......2.../....a...../..../............./.......a............./....!....../....a....{;..........l.....a... ......../.......a...".`.....(Sb
+
+=== install? at 188804 ===
+h@........d.8.0.`...p.........T.8...x....d .......6.............(.q.`.....Q..m...r....Rd........map-install?. Rf..U.....encodeUrlComponent...I..... RfjQ......The URI is invalid..u0.................../....!....../....a....{;..........l.....a............/.......a......`.....(Sb..............J`....Da\.
+
+=== install? at 192652 ===
+(.u.h@........d.8.0.P...p.........T.8...x....d .......6.............(.q.`.....Q..m...r....Rc.4S.....install?..J........Ju0.................../....!....../....a....{;..........l.....a............/.......a......`.....(Sb..............J`....Da....N....(....d.......................e................J....
+
+=== signature at 193098 ===
+`$.... ..b.............$Rg..SM....map_download_file_md5...C..ReRb.'....map_download_urlC..Rd~.......signature.....K....K.............Q.....(Rh...d....The navigation is invalid....m...r... Rf2c......override_handshake?...J.....J..H..............)./...6.../...6.......2.../....a...../..../.............
+
+=== signature at 229106 ===
+..U.... ..b...............C..KC.$Rg..0.....Offline dot-model-s size..U..(Rh..V.....offline_firmware_signature....U... .b.............C.C.$Rg..oO....Online dot-model-s size..(Rh.S......installed_firmware_signature..]H...b..............Rdn.......needsUpdate.C. RfN.......gateway_needs_update..X.mX. .b.
+
+=== signature at 229209 ===
+nature....U... .b.............C.C.$Rg..oO....Online dot-model-s size..(Rh.S......installed_firmware_signature..]H...b..............Rdn.......needsUpdate.C. RfN.......gateway_needs_update..X.mX. .b................EF..WC...SbJ............=.`.....(.t. ..b...............W..WC.m.................../......
+
+=== signature at 230774 ===
+........U..X. .b...............C..KC.$Rg..@.....Offline map package size..U..$Rg.v@.....Offline map signature.....U...W. ..b.............C.C.$Rg:1......Online map package size.. Rf..c.....Online map signature..W..SbJ............=.`.....(.t...H.................../.......a...../....`..../....`...6....
+
+=== signature at 230873 ===
+ signature.....U...W. ..b.............C.C.$Rg:1......Online map package size.. Rf..c.....Online map signature..W..SbJ............=.`.....(.t...H.................../.......a...../....`..../....`...6......)./.......a...../....`..../....`...6.../.......a...../....`.. ./..".`..$6..&..6..(..*)./.......a.
+
+=== signature at 312426 ===
+...HRp..b.<...Failed to install local navigation: cannot start file server.,RizJ......Auto-deriving signature from '..........S....,Ri.b.v....Failed to read signature from '..HRp..N.;...Failed to install local navigation: cannot derive signature.....E...S..Rc".......serve.......4Rk*...'...Failed to 
+
+=== signature at 312483 ===
+start file server.,RizJ......Auto-deriving signature from '..........S....,Ri.b.v....Failed to read signature from '..HRp..N.;...Failed to install local navigation: cannot derive signature.....E...S..Rc".......serve.......4Rk*...'...Failed to get HTTP URL for a local file..0Rjr..."...Failed to insta
+
+=== signature at 312562 ===
+.v....Failed to read signature from '..HRp..N.;...Failed to install local navigation: cannot derive signature.....E...S..Rc".......serve.......4Rk*...'...Failed to get HTTP URL for a local file..0Rjr..."...Failed to install local navigation...(..b...............C..C..KC.......Y.u'...b...............
+
+=== signature at 314218 ===
+.,.8...(......d .......^...............q.b>.......&.....$..........!...2Z..,Ri*.......Auto-deriving signature for '....Mt......t..T.......=..4Rk~...%...Failed to auto-derive signature for '....Q.....DRo.j=.6...Failed to install navigation: cannot get the signature....'..Y.u'....b...............C.(.b
+
+=== signature at 314292 ===
+.,Ri*.......Auto-deriving signature for '....Mt......t..T.......=..4Rk~...%...Failed to auto-derive signature for '....Q.....DRo.j=.6...Failed to install navigation: cannot get the signature....'..Y.u'....b...............C.(.b...............C..C..KC....'.(RhR..1....Failed to install navigation.m...S
+
+=== signature at 314373 ===
+led to auto-derive signature for '....Q.....DRo.j=.6...Failed to install navigation: cannot get the signature....'..Y.u'....b...............C.(.b...............C..C..KC....'.(RhR..1....Failed to install navigation.m...SbJ..............`.....(...h.....................k......./..../..../..../..../....
+
+=== override-handshake at 190480 ===
+...|.......8...(.@..........4....t.......8...(......d .......................q.aD........ Rf.d<V....override-handshake...]J.$Rg..2.....routeOverrideHandshake.........=..!..0.Q..... ..b..............C..AC......R.....2Z...J...Y...r....E.....?.\.-B...g...J. ..b...............g.C...,.C...,...J..2... .b.
+

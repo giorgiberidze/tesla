@@ -1,0 +1,21 @@
+=== NavigationSignature at 12488 ===
+....SchemesService..`.....D..Rer.......CidUpdaterClient`.....D..Re~..D....sudo__namespace.`@....$Rg~.l.....GetCarTasksOdinCommand..`n....D. Rf.yG.....NavigationSignature.`.....D..Re...f....ConsoleLogger...`.....D.(Rh...Z....GetGatewayConfigOdinCommand2`.....D..Rc..%.....Mutex...`.....D. Rf........dateFns__namespace..`:.... Rf.If.....ConnectionMonitor...`2....D..Rc.)......CavityId`F....D..Re.......
+
+=== LocalFileServer at 14801 ===
+....ConnectorId.`D....D.,Ri........InstallNavigationOdinCommand$1..`......Re...i....HttpContentType.`......Re.;......GadgetUpdaterUrl`$.....Re.{. ....LocalFileServer.`h.....Rd.{......NjordRouter.`r....D.<Rm.;......GetUpdaterStatusForAutopilotOdinCommandFactory..`......Rd..+.....UserFeature.`2.....Re.,......parseRecentAlert`.....4Rk.lLC(...GetUpdaterStatusForAutopilotOdinCommand2`.....D.$Rg.|......
+
+=== installLocal at 96805 ===
+Rd>..~....runCommand....Re...a....msxUnlockPorts....Re...u....runThermalTest....Re..]A....getNavigations... RfBY......installNavigation....$Rg..M.....installLocalNavigation....Re...3....localFileServer...Rd........fetchVitals...Rd........fetchCarData..&..Rd........sendAlerts....Rd........sendCarData...Re........refreshCarStatus.....@..............]....................l.........../......`........5.
+
+=== installLocal at 358635 ===
+.C.9..(.b...............C..Rd...d....rendererLog.C..Re..6.....revealLogStorageC..M..Q..I..8.b...............C..-C..Rd..~x....selectFile..C..Rd.3......installLocalC..ReV.2.....installFromUrl..C...Y..]..a.........b...............C.......b.............]9C...!.X.b$.............&C..&C..'C..$C..&C..Re...P....requestVitals...C.e'C..LC.m'C......q......#.(..b..............,C.Q,C..,C.....+. .b.............)
+
+=== NavigationUrl at 11289 ===
+......GetNavigationsUseCase...`.....D.$Rg...K....carStatusResponseSchema.`b....D..Rc........__create`......Re.g|.....AutopilotBClient`......Re...v....NavigationUrl...`.....D.$Rg........WatchOdinConnectionJob..`8....$Rg.W......getToolboxSimulationData`.....D..Rc...w....Cursor..`..... Rf.w.*....ApplicationVersion..`d.... Rf.'......GadgetUpdaterClient.`"....D. Rf..[.....vitalsResponseSchema`.....D.$R
+
+=== NavigationName at 13931 ===
+nseSchema.`N....D.,Ri.Z(. ...GetChargerStatisticsOdinCommand2`x.... Rf.:@.....ApplicationLogger...`j.....Re...j....path__namespace.`8....D..Re........NavigationName..`......D..Re.k.c....ProxyHttpClient.`.....D.$Rg".......OdinEnvironmentResolver.``....D. Rf6k.j....ApplicationUpdater..`......Rd6.......Version$5...`.....4Rk>[..'...InvalidUpdaterStatusDocumentCursorError.`H.... Rf6+kF....SetupToolboxU
+
+=== NavigationFileSize at 12305 ===
+OwnPropNames...`......Rc........schema$1`.....D.$Rg.I......searchTranslationsSchema`$....D.(Rh........loadApplicationConfiguration`......D. RfJYB.....NavigationFileSize..`......ReJiRt....SchemesService..`.....D..Rer.......CidUpdaterClient`.....D..Re~..D....sudo__namespace.`@....$Rg~.l.....GetCarTasksOdinCommand..`n....D. Rf.yG.....NavigationSignature.`.....D..Re...f....ConsoleLogger...`.....D.(Rh.
+

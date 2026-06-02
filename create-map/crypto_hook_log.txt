@@ -1,0 +1,3 @@
+=== Crypto Hook v2 Active ===
+2026-05-25T17:28:19.169Z
+Hook setup complete

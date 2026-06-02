@@ -1,0 +1,88 @@
+InstallNavigationOdinCommandFactory
+GadgetUpdaterRouter
+GadgetUpdaterClient
+NavigationSignature
+InstallLocalNavigationUseCase
+InstallNavigationOdinCommand$1
+GadgetUpdaterUrl`$
+InstallNavigationUseCase`
+InstallNavigationOdinCommand2
+handleInstall
+) was installed
+Navigation was installed
+handleInstallLocal
+ was installed
+Local navigation was installed
+handleInstallFromUrl
+Navigation from URL was installed
+installNavigation
+installLocalNavigation
+ApplicationUpdaterStatus.Downloading
+Downloading
+onDownloading
+onDownloaded
+Cannot download from state with status "
+download
+download failed
+Cannot install from state with status "
+install
+install failed
+downloadUpdate
+downloadUpdate failed
+downloadUpdate erroro 
+quitAndInstall
+download-progress
+update-downloaded
+autoDownload
+autoInstallOnAppQuit
+onDownload
+onInstall
+retries
+"options.retries" should be a positive integer number
+map-install
+routeInstall
+map-install?
+overrideHandshake
+override-handshake
+routeOverrideHandshake
+install?
+map_download_file_md5
+map_download_urlC
+signature
+override_handshake?
+getSignature`
+Welcome to Gadget Updater
+Welcome to Gadget Updater - (.+) \((.+)\)
+Offline Signature
+Installed Signature
+offline_firmware_signature
+installed_firmware_signature
+Offline map signature
+Online map signature
+installNavigationFactory
+gadgetUpdaterClient
+InstallNavigationOdinCommand`
+"Install navigation" Odin command version is resolved to 
+"Install navigation" Odin command version is resolved to 0.0.0
+Installing local navigation '
+Failed to install local navigation: cannot start file server
+Auto-deriving signature from '
+Failed to read signature from '
+Failed to install local navigation: cannot derive signature
+Failed to install local navigation
+Failed to install navigation via Odin command
+Successfully installed local navigation '
+Auto-deriving signature for '
+Failed to auto-derive signature for '
+Failed to install navigation: cannot get the signature
+Failed to install navigation
+MapInstall
+installLocalC
+installFromUrl
+Navigation unavailable - Service is required/Incorrect navigation data is installed
+The Tesla Dashcam / Sentry Mode USB drive was installed but is missing or not available.
+The vehicle gateway (GTW) detects the Autopilot Processor Secondary (APS) running a firmware version that may not be compatible with the firmware installed on the rest of the vehicle. May occur after an unsuccessful or incomplete vehicle firmware update, and may be resolved through a successful vehicle firmware update.
+The vehicle gateway (GTW) detects the front drive inverter (DIF) running a firmware version that may not be compatible with the firmware installed on the rest of the vehicle. May occur after an unsuccessful or incomplete vehicle firmware update, and may be resolved through a successful vehicle firmware update.
+Gadget-Updater
+:28496/
+InstallNavigation

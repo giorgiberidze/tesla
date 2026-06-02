@@ -1,0 +1,22 @@
+# Large binary map files and checksums
+*.map
+*.ssq
+*.sha512
+NA-2023.44-14828
+
+# Log files
+*.log
+*.txt
+!create-map/skadi_*.txt
+!create-map/jsc_strings.txt
+!create-map/crypto_hook_log.txt
+
+# Claude local config
+.claude/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node modules (skadi_extracted)
+node_modules/

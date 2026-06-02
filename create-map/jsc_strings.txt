@@ -1,0 +1,2101 @@
+X)\)\)\)X)x)
+X)\)\)\)X)x)
+)o%3%o%g
+CompositeDisposable
+ServiceShellClient
+AutopilotAIp`
+parseAlertCode$1`
+TranslationService
+Version$3
+GetVitalsOdinCommand$2
+InstructionsService
+translationByIdSchema
+UserAccessToken
+HttpStatus
+RunCommandUseCase
+OdinClient$1`
+FetchCertificateUseCase
+callbacks
+UpdaterStatusDocumentError
+ Rf"!3{
+FetchCarDataUseCase
+GetGatewayConfigOdinCommand$1
+connectionStatusOrdinals`|
+GetMapReleaseOdinCommand$1
+HttpRangeUnit
+(Rhv!]E
+getCavityLinksResponseSchema`R
+HttpMethod
+IpcDefinitionDsl`Z
+__copyProps
+InstallNavigationOdinCommandFactory
+RatatoskClientError
+ConnectivityComponent
+nanoid
+NetworkName
+McuType
+stream
+commentsListSchema
+updaterStatusResponseSchema$1
+JwtPayload
+ThiazziClient
+segmentLenght
+isIPv6PrivateOrLocal`
+DiagnosticIp`
+GetVitalsOdinCommandFactory
+child_process
+$Rg2"X
+vitalsResponseSchema$2
+carModels$1
+(RhR2g
+AngrbodaResponseErrorSchema
+ RfRrr
+createIpcMainEvent
+essentialCarStatusResponseSchema`
+__vite_import_meta_env__`
+UnlockPortsOdinCommand
+parseAlertCode
+schema$4`b
+peerCertificateSchema
+TranslationComponent`
+loadMeta`
+http`,
+getSchemesResponseSchema`L
+mapReleaseResponseSchema$1
+Version
+composeOdin
+BaldrResponseErrorSchema`J
+NjordClient
+OdinClient2
+ConnectionDetector
+GadgetUpdaterRouter
+BaseOdinClient
+McuUpdaterStatusParser
+TeslaNetmask`
+GetVitalsOdinCommand3
+Ordering`H
+ipcFailure
+ProxyConfig
+get_uuid`
+updaterStatusResponseSchema$2
+publicTranslationSchema
+firmwareVersionResponseSchema$1
+parseIPv4
+electronUpdater
+GetUpdaterStatusForAutopilotOdinCommand$1
+scope$1
+ConnectionConfigurationStatusKind
+INSTRUCTIONS_CATEGORY
+GetGatewayConfigOdinCommandFactory
+HttpRangeSpan
+,Ri6T}
+updaterStatusResponseSchema$3
+SendCarDataUseCase
+WindowComponent
+LogStorage
+ RfbdX
+RefreshCarStatusJob
+GetCarTasksOdinCommandFactory
+ChangelogParser
+net__namespace
+AuthTokenResponseSchema
+MAX_SCHEMES_LIMIT
+FileSystem
+ConnectionResolver
+Version$6
+WindowsNetwork
+__getProtoOf`
+FetchCarTasksUseCase`
+ConnectionConfigurationMonitor
+capitalize
+ReNUh5
+FirmwareVersion
+FetchVitalsUseCase
+loadEnvironment
+Version$1
+Electron`
+isPrivateOrLocalHost`
+GetMapReleaseOdinCommand2
+TeslaToolboxComponent
+ConnectionStatus`z
+FileLogger
+AlertCode
+firmwareVersionResponseSchema
+SimulatedTeslaToolboxComponent
+Json``
+JwtHeader
+$Rg:f+
+NullApplicationLogger
+SimulatedConnectionResolver
+Re^v|U
+UpdaterTarget
+SessionComponent`
+whenReady
+FileName`
+RatatoskClient
+SubscriptionParser
+AutopilotUpdaterStatusParser`V
+Version$7
+FetchCarStatusUseCase
+ApplicationLoggerFactory`n
+GetChargerStatisticsOdinCommandFactory
+ProxyManager`
+SecethWebsocketUrl
+JwtHeaderSchema
+SchemeId`B
+CarModel`
+AutopilotAClient`
+CommentsComponent
+SslCertificate
+UpdaterStatusDocument
+GetNavigationsUseCase
+carStatusResponseSchema
+__create`
+AutopilotBClient`
+NavigationUrl
+WatchOdinConnectionJob
+getToolboxSimulationData`
+Cursor
+ApplicationVersion
+GadgetUpdaterClient
+vitalsResponseSchema`
+ConnectionConfigurator
+GetMapReleaseOdinCommandFactory
+fs$1`&
+updaterStatusResponseSchema
+HttpRange
+parseRecentAlert$2
+ Rfrh8
+composeApplication
+isAbortHttpError` 
+GetChargerStatisticsOdinCommand$1
+HttpClient
+parseConfig
+ReadUpdaterStatusDocumentEntryError
+dateFns
+GetUpdaterStatusForMcuOdinCommand$1
+KratosIpc
+__getOwnPropNames
+schema$1`
+searchTranslationsSchema`$
+loadApplicationConfiguration`
+ RfJYB
+NavigationFileSize
+ReJiRt
+SchemesService
+CidUpdaterClient`
+sudo__namespace
+GetCarTasksOdinCommand
+NavigationSignature
+ConsoleLogger
+GetGatewayConfigOdinCommand2`
+dateFns__namespace
+ConnectionMonitor
+CavityId`F
+UpdaterComponent`
+chargerStatisticResponseSchema$1`r
+Version$4
+loadUrl
+RunThermalTestUseCase
+ipcDefinition
+commentUpdateSchema
+Rc"jJ'
+ApplicationWindow
+ThiazziResponseError`
+CidUpdaterUrl
+ Rf:jP
+EnvironmentComponent`
+schema$3`
+CidUpdaterRouter`
+RunOdinCommand
+gatewayConfigSchema
+commentCreateSchema
+navigationUrlSchema
+AngrbodaClient
+https__namespace`>
+toIpcResult
+chargerStatisticResponseSchema
+InstallLocalNavigationUseCase
+loadProxyConfig
+gatewayConfigSchema$2
+njordResponseSchema
+NotSupportedConnectionConfigurator
+TaskInputName
+getConnectorsResponseSchema
+GetChargerStatisticsOdinCommand2`x
+ApplicationLogger
+path__namespace
+NavigationName
+ProxyHttpClient
+OdinEnvironmentResolver
+ApplicationUpdater
+Version$5
+InvalidUpdaterStatusDocumentCursorError
+ Rf6+kF
+SetupToolboxUseCase
+NullApplicationLoggerFactory`l
+ElectronUpdaterBackend
+parseActiveAlert$2
+GetVitalsOdinCommand$1
+RemoteNavigationClient
+__dirname
+ObservableLogger`
+SchemesComponent`
+createIpc
+carTaskSchema
+__defProp
+ApplicationWindowFactory`
+ConnectorId
+InstallNavigationOdinCommand$1
+HttpContentType
+GadgetUpdaterUrl`$
+LocalFileServer
+NjordRouter
+GetUpdaterStatusForAutopilotOdinCommandFactory
+UserFeature
+parseRecentAlert`
+GetUpdaterStatusForAutopilotOdinCommand2`
+ApplicationUpdaterStatus`
+AuthService
+parseConfig$1
+debugReplacer
+BaldrClient
+LoggingComponent`
+ThiazziRouter
+ApplicationPlatform
+parseActiveAlert$1
+Application
+ProxyStatus
+electronToolkit__namespace
+isIPv4PrivateOrLocal`~
+Result
+gatewayConfigSchema$1
+parseActiveAlert`
+RunOdinCommandCreatorFactory`
+NavigationFilePath
+CommandsWebsocketUrl`
+parseFirstIPv6Hextet`
+vitalsResponseSchema$1
+interval`R
+CommandsUrl
+LogLevel`f
+UpdaterType
+SsLocalBinaryResolver
+kratosBridge`*
+FilePath`
+GetUpdaterStatusForMcuOdinCommand2
+commentDeleteSchema
+getCavitiesResponseSchema
+IpcFactory
+RandomGenerator
+AuthComponent
+socksProxyAgent
+GetCarStatusOdinCommandFactory
+__hasOwnProp`
+GatewayDiagnosticLevel
+nodeCrypto
+loadOptionalMeta`
+UpdaterStatusDocumentCursor
+ServiceShellUrl
+InstructionsComponent
+ConnectionConfigurationStatus
+UpdaterStatusMapParser
+contracts
+SendTaskExecutionUseCase`
+essentialCarStatusResponseSchema$1
+readLastBytes
+createIpcRendererEvent
+NotSupportedNetwork
+UpdaterStatusDocumentEntry
+mapReleaseResponseSchema`
+electron`
+parseConfig$2
+MsxUnlockPortsUseCase
+SendAlertsUseCase
+KratosAuthPayloadSchema
+CavityLinkId`H
+Version$2
+OdinFactory
+InstallNavigationUseCase`
+parseAlertCode$2`
+GetUpdaterStatusForMcuOdinCommandFactory`
+ProxyState
+__getOwnPropDesc`
+ApplicationProfile
+AutopilotBIp`
+CarTaskId
+CarTaskName
+parseRecentAlert$1
+CustomTaskName
+createIpcCommand`^
+JwtPayloadSchema`6
+SecethClient`*
+ProxyComponent
+Language`:
+isNotNullish`V
+GetCarStatusOdinCommand
+NetworkComponent`
+InstallNavigationOdinCommand2
+Disposable
+hasHandler
+loadUseToolboxSimulation`
+declval
+carModels
+UnlockPortsOdinCommandFactory
+_interopNamespaceDefault`
+evalmachine.<anonymous>
+__esModule
+__toESM
+darwin
+Windows
+fromNodePlatform`
+development
+Development
+Production
+fromNodeEnv
+orderingd
+Greater
+fromSigned
+greater
+Ordering.Equal
+Ordering.Greater
+Ordering.Less
+RcJ}Nv
+isLess
+isLessOrEqual
+isEqual
+isGreater
+isGreaterOrEqual`
+`declval` is not allowed to be called
+dispose
+deferredd
+controller
+RcBqpA
+removeFrom
+pulli 
+Noopk 
+disposables
+One or multiple errors have happened during disposal
+Rd2fMN
+intervalId
+typeObject
+Success
+get error
+get isSuccess
+get isFailure
+release
+orElse
+tapError`
+Failure
+get value
+get isSuccess
+get isFailure
+isFailure
+sequence`
+isSuccess
+serialize
+deserialize
+Left is not an application version
+Right is not an application version
+LogLevel.Debug
+LogLevel.Info
+LogLevel.Warning
+Warning
+LogLevel.Error
+LogLevel.Critical
+Criticalk
+warning
+critical`
+logger
+timestamp
+Component$
+ApplicationComponent`
+onCreate`
+onDestroy
+onStart
+onStop
+onLoad
+onUnload`
+ipcFactory
+authStorage
+njordClient
+authUrl
+attach
+closeView
+handleSignOut
+signOut
+handleOpenView
+openViewf
+handleCloseView
+updateUser
+updateAuthState
+createView
+subscribeOnViewEvents
+connectViewWithWindow
+viewDisposables
+removeBrowserView
+fetchUserFeatures
+featuresC
+fetchSubscription
+update
+isViewOpen
+updateSubscription
+updateUserSubscription
+BrowserView
+webPreferences
+nodeIntegration
+preload
+index.js
+_this2
+createKratos
+onAuth
+onLogout
+offsets
+setBrowserView
+setBounds
+height
+bounds
+setViewBounds
+resize
+setBackgroundColor
+backgroundColor
+webContents
+loadURL
+angrbodaClient
+_this3
+comments
+handleFetch
+fetchComments
+translationKey
+Failed to fetch comments
+handleCreate
+Failed to create comment
+handleUpdate
+updateComment
+commentId
+Failed to update comment
+handleDelete
+deleteComment
+Failed to delete comment
+ConnectionConfigurationStatus.Off
+ConnectionConfigurationStatus.InProgress
+InProgress
+ConnectionConfigurationStatus.Failed
+Failed
+connectionMonitor
+connectionConfigurationMonitor
+connectionConfigurator
+watchOdinConnection
+_this4
+onStatusUpdate
+connection
+updateConnectionStatus
+updateConfigurationStatus
+onReconnect
+updateStatus
+NotWiredj
+onConfigure
+configure
+environment
+applicationLogger
+Environment
+formatLevel
+formatTimestamp
+formatScope
+formatMessage
+CRITICALw
+enqueue
+_this5
+onLogWrittenb
+formatLog
+logsDirectory
+daysLimit
+DateFormat
+dayDirectory
+openWriteStream
+restore
+TimeFormat
+remove
+makeFile
+_this6
+makeDirectory
+readDirectory
+isFile
+dd.MM.yyyy
+hh-mm-ss
+onLogListeners
+observableLogger
+consoleLogger
+logStorage
+_this7
+fileLogger
+process
+unhandledRejection
+Uncaught rejection
+Unhandled rejection
+uncaughtException
+Uncaught error
+Unhandled error
+createFileLogger
+_this8
+logging
+onRendererLog
+mainLog
+onRevealLogStorage
+openPath
+stream2
+destroy
+network
+_this9
+handleList
+proxyManager
+connectionDetector
+initialConfig
+_this0
+onStateChange
+updateState
+handleGetState
+getState
+handleSetUserEnabled
+applyUserEnabled
+handleStart
+success
+RdZ)6d
+handleStop
+handleGetServers
+getServers
+handleSelectServer
+selectServer
+handleRefreshServers
+refreshServers
+servers
+blockListenerDisposable
+_this1
+Failed to start proxy after user enabled VPN
+autoDetect
+onBlockDetected
+Block detected, auto-starting proxy
+schemesService
+_this10
+schemes
+handleGetSchemes
+getSchemes
+handleGetSchemeDetails
+schemeId
+getSchemeDetails
+session
+handleClearCache
+clearSessionCache
+isRemote`
+filePathe
+isLocal
+get isAcquired
+#isAcquired
+ERROR: Would block
+authService
+simulationData
+_this11
+teslaToolbox
+handleRunCommand
+command
+Command "
+" was run with args
+Command was called
+handleUnlockPorts
+"Unlock ports" was called
+handleRunThermalTest
+"Run thermal test" was called
+thermalTestResult
+onRequestVitals
+updateVitals
+vitals
+handleGet
+navigations
+handleInstall
+Navigation 
+) was installed
+Navigation was installed
+handleSelectFile
+File selection was requested, opening dialog...
+dialog
+showOpenDialog
+properties
+openFile
+filters
+extensions
+canceled
+filePaths
+File selection was canceled
+statSync
+Failed to get file size for 
+basename
+File selected
+handleInstallLocal
+Local navigation 
+ from 
+ was installed
+Local navigation was installed
+handleInstallFromUrl
+Toolbox(simulation)
+Navigation from URL 
+Navigation from URL was installed
+onConnected
+waitForAuthorization
+updateCurrentlyExecutingTask
+Setup toolbox
+setupToolbox
+isAuthorized
+_this12
+userSubscription
+updateCertificates
+certificates
+updateCarStatus
+carStatus
+updateCarTasks
+carTasks
+Connected
+odinFactory
+runCommand
+msxUnlockPorts
+runThermalTest
+getNavigations
+installNavigation
+installLocalNavigation
+localFileServer
+fetchVitals
+fetchCarData
+sendAlerts
+sendCarData
+refreshCarStatus
+_this13
+execute
+commandArgs
+pagination
+fileServer
+pathname
+teardown
+_this14
+createOdin
+shouldSendCarData
+Rc^*9C
+sendInfo
+_this15
+Subscription is invalid
+The user has an issue with the subscription
+updateConnectionIssue
+connection.thiazzi.subscriptionError
+Odin cannot be connected
+connection.odin.connectionFailed}
+carData
+alerts
+translationService
+_this16
+translation
+handleTranslateAlert
+Rd6ae[
+alertCode
+translateAlert
+handleSearchTranslations
+searchTranslations
+handleGetTranslationById
+getTranslationById
+Failed to get translation by id
+ApplicationUpdaterStatus.Current
+Current
+ApplicationUpdaterStatus.Available
+Available
+ApplicationUpdaterStatus.Downloading
+Downloading
+ApplicationUpdaterStatus.Pending
+Pending
+backend
+version
+onUpdateAvailable
+onDownloading
+onDownloaded
+stateUpdatedListeners
+Cannot checkForUpdates from state with status "
+checkForUpdates
+checkForUpdates failed
+Cannot download from state with status "
+download
+download failed
+Cannot install from state with status "
+install
+install failed
+listener
+_this17
+onStateUpdated
+emitStateUpdatedk
+progressC
+changelogParser
+_this18
+checkForUpdates error
+_this19
+downloadUpdate
+downloadUpdate failed
+downloadUpdate erroro 
+quitAndInstall
+_this20
+actualListener
+parseReleasei
+update-available
+_this21
+parseProgress
+ RfNyQ
+download-progress
+_this22
+update-downloaded
+schema
+safeParse
+Failed to parse release due to invalid version "
+Invalid release
+changelog
+releaseName
+releaseDate
+parseChangelog
+releaseNotes
+content
+Failed to parse a release note due to invalid version "
+Invalid release note
+transferred
+bytesPerSecond
+loggerFactory
+autoUpdater
+autoDownload
+autoInstallOnAppQuit
+Main(electron-updater)
+Main(updater)
+updater
+_this23
+onDownload
+onInstall
+MINUTES
+onMinimize
+onClose
+windowFactory
+components
+_this24
+createDisposables
+Application is already created
+requestSingleInstanceLock
+onQuit
+Failed to call "onCreate" with component 
+error2
+An error occurred during "create" rollback with component 
+Application is not created
+startDisposables
+Application is already started
+waitUntilReady
+Failed to create a window
+Failed to call "onStart" with component 
+An error occurred during "start" rollback with component 
+Application is not started
+loadDisposables
+Application is already loaded
+loadRenderer
+Failed to load a renderer
+Failed to create IPC
+Failed to call "onLoad" with component 
+An error occurred during "load" rollback with component 
+unload
+Failed to dispose "load" resources of component 
+Failed to call "onUnload" with component 
+Application is not unloaded
+Failed to dispose "start" resources of component 
+Failed to call "onStop" with component 
+Application is not stopped
+@Rn2E^
+Failed to dispose "create" resources of component 
+Failed to call "onDestroy" with component 
+configuration
+isPackaged
+get isPackaged
+platform
+Failed to request a single instance lockr
+Rd^Z%r
+electronApp
+ Rfr>U
+setAppUserModelId
+com.skadiauto
+browser-window-created
+optimizer
+watchWindowShortcutsh
+_this25
+will-quit
+_this26
+onSecondInstance`
+second-instance
+BrowserWindow
+#404247
+autoHideMenuBar
+titleBarStyle
+trafficLightPosition
+assetsDirectory
+icon.png
+sandbox
+devToolsC
+ready-to-show
+isDevToolsOpened
+closeDevTools
+setWindowOpenHandler
+openExternal
+action
+isMinimized
+getBackgroundColor
+get backgroundColor
+getBounds
+get bounds
+get webContents
+_this27
+clearCache
+ELECTRON_RENDERER_URL
+loadFile
+renderer
+index.html
+instructionsService
+_this28
+instructions
+$RgN7Dy
+handleFetchInstructions
+fetchInstructions
+handleAddComment
+addComment
+get current
+get next`
+get hasNext
+moveNext`
+readLines
+hasNext
+readHeader
+Changelog(?:\s\((.+)\))?
+Ref(^y
+readChangelog
+[^#]\s*(.+)$
+readNote
+readNoteContent
+#status
+getStatus
+Connection configuration status
+previousC
+emitUpdate
+listeners
+fromVin
+extractFromText
+Left is not a firmware version
+Right is not a firmware version
+GatewayDiagnosticLevel.Unknown
+Unknown
+DiagLinkActive
+Factory
+Service
+isGatewayUnlocked
+validFrom
+validTo
+valid_from
+valid_to
+fromPeerCertificate
+fromEnd
+request
+method
+buildUrl
+buildBody
+buildHeaders
+electron-fetch
+headers
+signal
+cancellation
+Failed to send request
+extractHeaders
+extractBody
+_this29
+getCertificate
+rejectUnauthorized
+ciphers
+timeout
+GetCertificateTimeout
+getCertificateFromRequest
+socket
+TLSSocket
+Cannot get certificate
+getPeerCertificate
+Certificate is invalid
+requestType
+application/json
+Content-Type
+responseType
+Accept
+Bearer 
+RezD.i
+Authorization
+appVersion
+Skadi-Version
+Content-Length
+Accept-Ranges
+arrayBuffer
+isSuccessful`
+IPv4 address is invalid
+IPv4 mask bit count is invalid
+IPv4 mask bit count is out of range
+getRandomValues
+randomBytes
+expected Uint8Array
+Failed to execute 'getRandomValues' on 'Crypto': The ArrayBufferView's byte length (
+) exceeds the number of bytes of entropy available via this API (65536).
+QuotaExceededError
+SKADI:No secure random number generator available.
+reconnect
+CLOSED
+_this30
+RenXjd
+_handleMessage
+Odin websocket
+_pubSubMap
+_request_id
+_this31
+_publish`
+SKADI:ws_isnt_registered
+request_id
+CONNECTING
+tokens
+SKADI:ws_closed. message send failed
+$Rg:&?
+SKADI:ws_conn_timeout
+_hangTimeout
+publish
+_tokens
+set tokens
+get tokens
+Unknown command: request "
+message_type
+request_finished
+response
+results
+request_failed
+httpClient
+commandsSocket
+Odin client is not connected
+ Rf&<Zm
+getCommandsSocket
+connect
+disconnect
+payload
+Failed to publish "
+Publish error
+Failed to execute task
+Execution error
+executeTask
+get_vin
+ RfJyVV
+Failed to fetch VIN
+VIN fetch error
+Failed to fetch VIN: Odin API request is failed
+Failed to fetch VIN: Odin API response is invalid
+VIN Odin response
+fetchVin`
+retries
+"options.retries" should be a positive integer number
+parseEssentialCarStatusResponse
+Failed to fetch car status: Odin API response is invalid
+Car status Odin response
+Failed to fetch car status
+Car status fetch error
+fetchCarStatus
+Common/tasks/TEST-BASH_ICE_X_LIST-DATAVALUES
+inputDv
+CarVersionDatavalue
+parseFirmwareVersionResponse
+Failed to fetch firmware version: Odin API response is invalid
+Firmware version Odin response
+Failed to fetch firmware version
+Firmware version fetch error`H
+fetchFirmwareVersion`
+list_tasks
+(Rh2Va
+Failed to fetch car tasks
+Car tasks fetch error
+fetchCarTasks
+VAPI_carVersionString
+carModelC
+firmwareVersion
+versions
+firmware
+odin_output
+OdinClient
+service_output
+2024.20.1
+autopilotUrl
+AutopilotClient
+Failed to get autopilot certificate
+Get autopilot certificate error
+https://
+router
+map-install
+routeInstall
+Sending request
+Response is not successful
+Response is successful
+map-install?
+encodeUrlComponent
+The URI is invalid
+ Rfn]"
+overrideHandshake
+override-handshake
+routeOverrideHandshake
+install?
+map_download_file_md5
+map_download_urlC
+signature
+The navigation is invalid
+override_handshake?
+Failed to unlock ports
+Unlock ports error
+unlockPorts
+checkHealth
+Failed to fetch VIN: API request has failed
+VIN response
+Failed to fetch VIN: API response is invalid
+getVin
+Failed to get MCU certificate
+Get MCU certificate error
+Configuration is not supported on this platform
+Failed to configure connection: 
+serviceShellClient
+Cannot configure connection if the status is not wired
+setStaticAddress
+Failed to set diagnostic address
+Service shell is still not accessible
+Connection status
+Configured
+networkInterfaces
+address
+169.254
+connectionResolver
+currentTask
+get isRunning
+_this32
+Watch Odin connection job is started
+aborted
+Watch Odin connection job is stopped
+connectedListeners
+Re^;\3
+emitConnected
+findConnection
+wasConnectionEstablished
+Finding connection
+Connection is not found (timeout)
+ RfB%T
+wasConnectionChanged
+Connection is found
+fetchPublicTranslation
+prepareLanguage
+Failed to fetch instructions from Angrboda
+Failed to fetch instructions
+Raw response from Angrboda
+extractInstructionsFromResponse
+No instructions found in response
+Successfully extracted 
+ instructions
+English
+Russian
+Root section not found or invalid
+^#+\s*
+stripMarkdown
+Added instruction: 
+descriptionLength
+contentLength
+Invalid content type for instruction: 
+Failed to add comment
+Successfully added comment
+\*\*(.+?)\*\*
+\*(.+?)\*
+__(.+?)__
+_(.+?)_
+`(.+?)`
+\[(.+?)\]\(.+?\)
+get isRunning
+_this33
+isCancelled
+Refresh car status job is started
+Refresh car status job is stopped
+_this34
+generateUuid
+checkRanges
+Sending GET request to '
+Length
+The GET request to '
+' failed
+The GET error
+' is timed out
+' is not successful
+The GET response
+The response of the GET request to '
+' is invalid
+' is successful
+Buffer
+Rc:5!@
+base64
+getSignature`
+Sending HEAD request to '
+The HEAD request to '
+The HEAD error
+The HEAD response
+' doesn't support ranges
+' doesn't support byte ranges
+Updater status document cursor is invalid: 
+Failed to read updater status document entry: 
+(.+?)[:=](.*)
+entry "
+" in raw form "
+" does not match expected regex "
+key of entry "
+" was expected to be 
+expectKey
+" was expected to have value"
+valueAsString
+value of entry "
+" was expected to be number, but was "
+valueAsNumber
+" was expected to be boolean, but was "
+valueAsBoolean
+" was expected to be either "yes" or "no", but was "
+ Rf.{G
+valueAsAffirmation
+Updater status document cursor cannot be created with non-integer index (
+Updater status document cursor offset 
+ must be integer
+entry at index 
+ does not exist in the document
+prefix
+Rd2x/v
+findByPrefix`
+AutopilotA
+AutopilotB
+odinKey
+fromLowercase
+Welcome to Gadget Updater
+Welcome to Gadget Updater - (.+) \((.+)\)
+stagedUpdateC
+offline
+online
+Staged
+Offline Bank
+Offline Signature
+Online Bank
+Installed Signature
+updaterStatus
+ERROR: Parsing
+Rd~gv.
+errorMessageC
+fromUpdaterType
+Executable
+Executable: .+, personality: (.+)-updater, hash (.+), built for package version: (.+)
+Entry "Executable" with value "
+0Rj.!8
+" contains unknown updater type "
+gateway
+staged_update
+Offline dot-model-s size
+offline_firmware_signature
+Online dot-model-s size
+installed_firmware_signature
+needsUpdate
+gateway_needs_update
+isUpdating
+updating_maps
+Offline map package size
+Offline map signature
+Online map package size
+Online map signature
+odinEnvironmentResolver
+getCarStatusFactory
+getCarTasksFactory
+getChargerStatisticsFactory
+getGatewayConfigFactory
+getMapReleaseFactory
+getUpdaterStatusForAutopilotFactory
+getUpdaterStatusForMcuFactory
+getVitalsFactory
+installNavigationFactory
+unlockPortsFactory
+runCreatorFactory
+odinClient
+secethClient
+cidUpdaterClient
+gadgetUpdaterClient
+odinEnvironment
+ is used
+ cannot connect
+commandsC
+getCarStatusC
+getCarTasks
+getChargerStatisticsC
+getGatewayConfigC
+getMapRelease
+getUpdaterStatusForAutopilotA
+getUpdaterStatusForAutopilotB
+getUpdaterStatusForMcu
+getVitals
+thiazziClient
+odinClients
+resolveWithClient
+Invalid client
+Failed to fetch Odin tokens
+ doesn't match firmware
+Subscription of the user is invalid
+Odin environment is resolved
+Failed to resolve any Odin client
+fetchOdinTokensResponse
+fetchOdinTokens
+odinTokens
+states
+gatewayDiagnostic
+serviceMode
+serviceModePlus
+gtw_diag_level
+service_mode
+service_mode_plus
+Car status Odin response is invalid
+Car status Odin response parse error
+"Get car status" Odin command version is resolved to 0.0.0
+deprecated
+isDeprecated`
+getPlatform
+user_facing_impact
+userFacingImpactj 
+Car tasks Odin response is invalid
+Car tasks Odin response
+Car task from Odin response is invalid
+Car task from Odin response
+Car task from Odin response parse error
+"Get car tasks" Odin command version is resolved to 0.0.0
+GetChargerStatisticsOdinCommand
+VAPI_kWhChargeCounter
+VAPI_kWhDischargeCounter
+VAPI_acChargerKwhTotal
+VAPI_dcChargerKwhTotal
+Charger statistic Odin response is invalid
+Charger statistic Odin response
+8RlF,!
+Charger statistic Odin response parse error
+charge
+discharge
+totalAc
+totalDc
+"Get charger statistics" Odin command version is resolved to 2024.20.1
+"Get charger statistics" Odin command version is resolved to 0.0.0
+GetGatewayConfigOdinCommand
+Model3/tasks/PROC_ICE_X_READ-GW-CONFIGS
+Gateway config Odin response is invalid
+Gateway config Odin response
+Gateway config Odin response parse error
+Lychee
+Rc6b9a
+Tamarind
+Poppyseed
+Cybertruck
+executeForSx
+executeFor3y
+ModelSX/tasks/TEST-BASH_ICE_X_READ-SX-GW-CFG
+"Get gateway config" Odin command version is resolved to 2024.20.1
+"Get gateway config" Odin command version is resolved to 0.0.0
+TM_mapRelease
+GetMapReleaseOdinCommand`
+Map release Odin response is invalid
+Map release Odin response
+Map release Odin response parse error
+"Get map release" Odin command version is resolved to 2024.20.1
+"Get map release" Odin command version is resolved to 0.0.0
+(Rh:f@
+autopilotUpdaterStatusParser
+updaterTarget
+GetUpdaterStatusForAutopilotOdinCommand
+Common/tasks/TEST-BASH_ICE_X_UPDATER-STATUS
+targetUpdater
+Autopilot updater status Odin response is invalid
+Autopilot updater status Odin response
+Autopilot updater status Odin response parse error
+Failed to parse autopilot updater status
+parsed
+environent
+target_updater
+"Get updater status for autopilot" Odin command version is resolved to 2024.20.1
+"Get updater status for autopilot" Odin command version is resolved to 0.0.0
+mcuUpdaterStatusParser
+updaterStatusMapParser
+GetUpdaterStatusForMcuOdinCommand
+_this35
+MCU updater status Odin response is invalid
+MCU updater status Odin response
+MCU updater status Odin response parse error
+Failed to parse MCU updater status
+Failed to parse MCU updater status map
+_this36
+"Get updater status for MCU" Odin command version is resolved to 2024.20.1
+"Get updater status for MCU" Odin command version is resolved to 0.0.0
+metrics
+^(\S+_\S+_\S+)(?:\s+\((.+)\))*$
+scopes
+^(.+?)\s*\[(.+?)\]$
+setTimestampC
+odometerC
+carVersion
+birthDayC
+battery12V
+config
+carver
+temperature
+voltage
+12VBatteryCurrent
+12VBatteryTemp
+ Rf2rz
+12VBatteryVoltage
+active
+recent
+alert_data
+recent_alerts
+GetVitalsOdinCommand`
+Common/tasks/PROC_ICE_X_FILTERED-VITALS
+Vitals Odin response is invalid
+Vitals Odin response
+Vitals Odin response parse error
+Active Alerts
+Recent Alerts
+Vitals
+vitalsRowMapper
+activeAlertsC
+recentAlertsC
+GetVitalsOdinCommand2
+Common/tasks/PROC_ICE_X_RMI-VITALS
+clearTimestamp
+"Get vitals" Odin command version is resolved to 2024.26.1
+"Get vitals" Odin command version is resolved to 2024.20.1
+"Get vitals" Odin command version is resolved to 0.0.0
+navigationFile
+InstallNavigationOdinCommand`
+"Install navigation" Odin command version is resolved to 
+"Install navigation" Odin command version is resolved to 0.0.0
+"Run" Odin command version is resolved to 0.0.0
+"Unlock ports" Odin command version is resolved to 0.0.0
+baldrClient
+Failed to fetch schemes from Baldr
+Failed to fetch schemes
+cachedSchemes
+Successfully fetched 
+ schemes
+getSchemeConnectors
+getSchemeCavities
+getSchemeCavityLinks
+(Rh^~cD
+Failed to fetch connectors
+Failed to fetch cavities
+Failed to fetch cavity links
+Failed to fetch scheme info
+Scheme not found
+connectorUuid
+scheme
+connectors
+cavitiesC
+cavityLinks
+Successfully fetched scheme details
+connectorsCount
+cavitiesCount
+cavityLinksCountC
+details
+isActive`
+isRecent`
+prepareRoot
+4Rk~Rvh&
+extractTranslationFromAngrbodaResponse
+Failed to extract translation for "
+" from Angrboda response
+ABORTED
+CANCELLED
+Failed to search translations for query "
+Failed to get translation by id "
+_description
+Fetching car data
+Updater status for MCU
+Updater status for Autopilot-A
+,Ri&-M#
+Updater status for Autopilot-B
+Gateway config
+Charger statistics
+gatewayConfig
+charger
+Car data is fetched
+Failed to fetch car data
+_this37
+Fetching 
+ is fetched
+Failed to fetch j
+_this38
+Fetching car status
+Car status is fetched
+Car status
+_this39
+Fetching car tasks
+Car tasks are fetched
+autopilotAClient
+autopilotBClient
+Fetching certificates
+autopilotA
+autopilotB
+Certificates are fetched
+Certificates
+Failed to fetch certificates
+_this40
+Fetching vitals
+Vitals are fetched
+Failed to fetch vitals
+Get navigations
+fetchNavigations
+Cannot get navigations
+Failed to get navigations
+writeFile
+recursive
+EEXIST
+readdir
+createWriteStream
+Rcz~?j
+ENOENT
+fileName`
+randomUUID
+Installing local navigation '
+' from '
+isRunning
+Local file server is not started
+Failed to install local navigation: cannot start file server
+Auto-deriving signature from '
+Failed to read signature from '
+Failed to install local navigation: cannot derive signature
+Failed to get HTTP URL for a local file
+Failed to install local navigation
+Failed to install navigation via Odin command
+Successfully installed local navigation '
+navigationClient
+Auto-deriving signature for '
+Failed to auto-derive signature for '
+Failed to install navigation: cannot get the signature
+Failed to install navigation
+sendTaskExecution
+Unlocking ports
+An error occurred while unlocking ports
+taskExecution
+Custom task
+result
+MsxUnlockPorts
+Unlocked ports
+_this41
+commandName
+odinResult
+Odin was busy
+Failed to run command
+Car task
+PROC_THC_X_THERMAL-TEST-RESULT
+Failed to execute thermal test
+Command may not be available in Odin or connection issue occurred
+Failed to execute thermal test. The command may not be available in the current Odin version or a connection issue occurred.
+GenerateReport
+Sending alerts 
+ to Thiazzi
+Failed to send alerts 
+Alerts 
+ are sent to Thiazzi
+Sending car data to Thiazzi
+Failed to send car data to Thiazzi
+Car data is sent to Thiazzi
+Sending a task execution 
+Failed to send a task execution 
+A task execution 
+ is sent to Thiazzi
+fetchCertificates
+_this42
+Setting up Toolbox
+Toolbox is set up
+discriminatedUnion
+successful
+readonly
+optional
+AngrbodaResponseSchema
+AbortError
+userId
+translationId
+createdAt
+user_id
+translation_id
+created_at
+angrbodaUrl
+public/translation
+Response is invalid
+searchTranslationsAbortController
+full_text
+getToken
+Request is unauthorized
+translation/
+public/comment/
+comment/
+Delete
+DiagnosticsService
+Redeploy
+Re>H`%
+BmsTasRcmReset
+RcmRcm2VcfrontLvbatteryService
+TasBmsForMsMxService
+KeyBindForM3MyMxMs
+GwConfigEditor
+GwConfigWriterXfer
+GwConfigWriterLan
+MapInstall
+expirationTime
+header
+isExpired
+ratatoskClient
+getUserInfo
+access
+refresh
+oldTokens
+_this43
+refreshJob
+BaldrResponseSchema
+baldrUrl
+_this44
+Rdzi0R
+mapScheme
+_this45
+scheme/
+/connectors
+mapConnectorf
+_this46
+/cavities
+mapCavity
+_this47
+/cavity-links
+mapCavityLink
+modelName
+birthDate
+handTypeC
+origNameC
+parserSettings
+model_name
+birth_date
+hand_type
+orig_name
+parser_settings
+connectorId
+connectorColor
+teslaPn
+deviceName
+terminalFaceviewC
+scheme_id
+connector_id
+connector_color
+tesla_pn
+device_name
+terminal_faceview
+cavityIdC
+cavityName
+wireColor
+destConnectorId
+destCavityIdC
+destCavityName
+destDeviceName
+connector_uuid
+cavity_id
+cavity_name
+wire_color
+dest_connector_id
+dest_cavity_id
+dest_cavity_name
+dest_device_name
+fromCavityUuid
+toCavityUuidC
+errorType
+isResolved
+updatedAt
+from_cavity_uuid
+to_cavity_uuid
+error_message
+error_type
+is_resolved
+updated_at
+authDateC
+userNameC
+firstName
+lastNameC
+photoUrlC
+auth_date
+username
+first_name
+last_name
+photo_url
+refresh_token
+_this48
+channel
+kratos:
+EKratosBridgeEvents
+Rb"] J
+Cannot parse a payload of the 
+ messagew(
+removeListener
+_this49
+LOGOUT
+argsTypeC
+resultType
+main-event
+mainEvent
+renderer-event
+rendererEvent
+defineIpc
+rendererLog
+revealLogStorageC
+selectFile
+installLocalC
+installFromUrl
+requestVitals
+setUserEnabled
+activeHandler
+handler
+handlerRef
+actualHandler
+handle
+removeHandler
+command:
+renderer:
+Main(kratos)l(
+server
+Rcr(|.
+_this50
+createServer
+handleRequest
+listening
+EADDRINUSE
+Error while starting local file server
+RcZRt_
+listen
+0Rj"W*`"
+Local file server started on port 
+Failed to start local file server
+Failed to start server
+_this51
+servedFiles
+Local file server stopped
+Server is not running
+http://
+writeHead
+text/plain
+Re~x0,
+File not found
+Failed to serve file
+Internal server error
+handleRangeRequest
+handleRegularRequest
+File '
+') is serving
+bytes=(\d+)-(\d*)
+Content-Range
+application/octet-stream
+bytes 
+createReadStream
+pipeline
+endRequest
+Access-Control-Allow-Origin
+Access-Control-Allow-Methods
+Access-Control-Allow-Headers
+Content-Disposition
+attachment; filename=
+_this52
+Error while serving file '
+') is served successfully
+Network is not supported on this platform
+Failed to list networks: 
+Failed to set static address: 
+Failed to set dynamic address: 
+setDynamicAddress
+0Rjr)}<$
+netsh interface ip set address name=
+ static 
+stdout
+stderr
+Failed to set address for network 
+The address for network 
+ has changed to 
+Failed to use DHCP for network 
+Network 
+ now use DHCP
+_this53
+Rbb9ix
+icon.icns
+listPermittedFeatures
+NjordSchemes
+Client
+ListPermittedFeaturesResponse
+njordUrld
+client/list-permitted-features
+resourcesPath
+ RfbZ|i
+app.asar.unpacked
+resources
+getPlatformDirectory
+ss-local.exe
+ss-local
+getBinaryPath
+win-x64
+mac-arm64
+mac-x64
+linux-x64
+localPort
+RcrNyb
+enabled
+currentServer
+isAutoEnabled
+Disabled
+initial
+testUrlsl
+_this54
+,Ri^*p"
+Starting connection detection
+runCheck
+CheckIntervalMs
+consecutiveFailures
+Stopped connection detectiono
+RequestTimeoutMs
+checkConnection
+Connection check failed (
+ConsecutiveFailuresThreshold
+Block detected, notifying listeners
+emitBlockDetected
+^[0-9a-f]{1,4}$
+^::ffff:(\d{1,3}(?:\.\d{1,3}){3})$
+localhost
+.local
+isIPv4
+isIPv6
+hostname
+shouldUseProxy
+SocksProxyAgent
+socks5://127.0.0.1:
+binaryResolver
+subscriptionParser
+subscriptionUrl
+_this55
+No server available
+Connecting
+DefaultLocalPort
+serverPort
+password
+Starting ss-local on port 
+ignore
+ss-local process error
+ss-local exited with code 
+ss-local stderr
+waitForConnection
+Proxy started on port 
+Unknown error
+Failed to start proxy
+SIGTERM
+process2`
+Stopping proxy
+killed
+Rc2I}A
+SIGKILL
+Proxy stopped
+_this56
+No subscription URL configured
+Refreshing servers from subscription
+Failed to refresh servers
+Loaded 
+ servers from subscription
+StartupTimeoutMs
+StartupCheckIntervalMs
+testConnection
+Proxy failed to start within timeout
+createConnection
+RbF>f8
+127.0.0.1
+Invalid subscription URL
+Failed to fetch subscription
+Invalid subscription response
+parseSsUri
+No valid servers found in subscription
+Failed to parse subscription
+^(.+?):(.+?)@(.+?):(\d+)$
+remarks
+An error occured within RatatoskClient: oH
+ratatoskUrl
+auth/token
+grant_type
+Invalid API response
+isSubscriptionError
+routeFetchOdinTokens
+sendRequest
+requestId
+ThiazziSchemes
+OdinToken
+GetOdinTokenResponse
+subscriptionC
+tokenv2
+Rd"eX(
+collect_log
+routeFetchNavigations
+GetMapsResponse
+fileUrl
+routeSendCarData
+Analytics
+PostCarDataRequest
+Request is invalid
+routeSendAlerts
+routeSendTaskExecution
+TaskExecutions
+PostTaskExecutionRequest
+PostTaskExecutionResponse
+thiazziUrl
+odin_token/
+getMapsRoute
+postCarDataRoute
+Alerts
+postAlertsRoute
+postTaskExecutionRoute
+addDays
+2024.10.1
+TEST VCSEC X DISPLAY-KEY-WHITELIST
+Test task for Bytes and Bool input types
+inputs
+TEST_VCSEC_X_DISPLAY-KEY-WHITELIST
+Common/tasks/TEST_VCSEC_X_DISPLAY-KEY-WHITELIST
+find_public_key
+Find public key
+RcbK0&
+datatype
+0A1B2C3D4E5F
+Public key in hex format
+show_permissions
+Show permissions
+TEST DATE INPUT
+Test task for Date input type
+TEST_DATE_INPUT
+Common/tasks/TEST_DATE_INPUT
+scheduled_time
+Scheduled time
+Schedule timestamp
+enable_task
+Enable task
+cfg_packenergy
+cfg_twelvevbatterytype
+ATLASBX_B24_FLOODED
+cfg_packperformancedeviation
+NO_DEVIATION
+cfg_packmass`
+cfg_numberhvilnodes
+RbB`Yz
+IncorrectMap
+Navigation unavailable - Service is required/Incorrect navigation data is installed
+customer
+service-fix
+factory
+Version file present therefore some maps exist, but not inside the expected region code directory
+ModemPowerOnFailure
+Modem failing to power ON
+DashcamUsbDriveMissing
+service
+The Tesla Dashcam / Sentry Mode USB drive was installed but is missing or not available.
+APSversionMismatch
+The vehicle gateway (GTW) detects the Autopilot Processor Secondary (APS) running a firmware version that may not be compatible with the firmware installed on the rest of the vehicle. May occur after an unsuccessful or incomplete vehicle firmware update, and may be resolved through a successful vehicle firmware update.
+DIFversionMismatch
+hRxnZj
+Incompatible drive system software detected/Schedule service - Unable to drive until updated
+The vehicle gateway (GTW) detects the front drive inverter (DIF) running a firmware version that may not be compatible with the firmware installed on the rest of the vehicle. May occur after an unsuccessful or incomplete vehicle firmware update, and may be resolved through a successful vehicle firmware update.
+2024-08-21T07:42:34.310Z
+2024-08-21T07:42:34.309Z
+unexpectedDestructiveResetStatus
+2024-08-21T07:42:33.743Z
+$RgvC1
+BLEEPLEFTversionMismatch
+eBuckConfigured
+EBuck configuration set/DO NOT DRIVE
+2024-08-21T07:42:33.742Z
+navigation-1
+http://server/nav-1.img
+navigation-2
+http://server/nav-2.img
+completed
+testDuration`X
+coolingSystem
+efficiency
+outlet
+heatingSystem
+Yafffff
+powerConsumption
+Yaffffff
+maxTemperature
+batteryThermal
+cellTemperatures
+Ya333333:@
+average
+spread
+Yaffffff
+coolingPerformance
+RbV+P{
+cabinClimate
+hvacEfficiency
+airflowRate
+getPath
+Main(network)
+Main(proxy)
+Main(proxy-detector)
+Main(thiazzi)
+Main(njord)
+Main(angrboda)
+Main(baldr)
+Main(translations)
+Main(instructions)
+Main(schemes)
+Main(navigation)
+Main(local-file-server)
+Main(odin)
+Main(connection)
+useToolboxSimulation
+ReBblR
+Main(toolbox)
+kratosAuthUrl
+proxyConfig
+Main(application)
+A meta variable 
+ is not set
+ is invalid
+" is not supported
+getVersion
+An application version "
+" is invalid
+An application profile is not set
+An application profile "
+RdZ,{%
+" is unknown
+TOOLBOX_SIMULATION
+PROXY_SUBSCRIPTION_URL
+PROXY_AUTO_DETECT
+getAppPath
+assets
+ANGRBODA_URL
+BALDR_URL
+KRATOS_AUTH_URL
+RATATOSK_URL
+THIAZZI_URL
+NJORD_URL
+Failed to load application configuration
+Failed to run application
+lodash
+date-fns
+electron-updater
+@electron-toolkit/utils
+fs/promises
+@electroera/kratos-bridge
+@expo/sudo-prompt
+@electroera/contracts
+socks-proxy-agent
+dotenv/config
+ApplicationPlatform.Windows
+(Rhn/Ou
+ApplicationPlatform.Linux
+ApplicationPlatform.Mac
+ApplicationProfile.Development
+ApplicationProfile.Production
+^\d+\.\d+\.\d+$
+ConnectionStatus.NoWired
+ConnectionStatus.Wired
+ConnectionStatus.Configured
+ConnectionStatus.Connected
+isAcquired
+CarModel.S
+CarModel.3
+CarModel.X
+CarModel.Y
+CarModel.Lychee
+CarModel.Poppyseed
+CarModel.Tamarind
+CarModel.Cybertruck
+\d+\.\d+(?:\.\d+)?(?:\.\d+)?
+GatewayDiagnosticLevel.DiagLinkActive
+GatewayDiagnosticLevel.Factory
+GatewayDiagnosticLevel.Service
+coerce
+DELETE
+HttpContentType.Json
+HttpContentType.Text
+Unauthorized`"
+Forbidden
+192.168.90.100
+192.168.90.101
+192.168.90.102
+192.168.90.103
+192.168.90.105
+192.168.90.125
+:8080/api/v1/products/current/commands
+:8080/api/v1/products/current/messages/commands
+model_s
+model_3
+model_x
+model_y
+lychee
+poppyseed
+tamarindC
+cybertruck
+RdznDI
+passthrough
+transform
+nonempty
+Cid-Updater
+:20564/
+Gadget-Updater
+:28496/
+:8080/ws_unlock_seceth
+Language.English
+Rez1,+
+Language.Russian
+skadi_instructions
+UpdaterTarget.Mcu
+UpdaterTarget.Autopilot-A
+UpdaterTarget.Autopilot-B
+UpdaterType.S
+UpdaterType.Sx
+UpdaterType.Cid
+UpdaterType.Ice
+UpdaterType.Zen
+McuType.Tegra
+McuType.Intel
+McuType.Ryzen
+EnumType
+options
+nullable
+record
+intersection
+2024.26.1
+2024.0.0
+InstallNavigation
+generateReport
+detail
+translationsC
+category_id
+text_ru
+text_en
+diagnostics-service
+redeploy
+ Rfv2yR
+bms-tas-rcm-reset
+rcm-rcm2-vcfront-lvbattery-service
+tas-bms-for-ms-mx-service
+key-bind-for-m3-my-mx-ms
+gw-config-editor
+gw-config-writer-xfer
+gw-config-writer-lan
+RbJ(&n
+clientIdC
+ProxyStatus.Disabled
+Detecting
+ProxyStatus.Detecting
+ProxyStatus.Connecting
+ProxyStatus.Connected
+ Rf.R@
+ProxyStatus.Error
+BASE_URL
+NODE_ENVC
