@@ -1,0 +1,1454 @@
+  00:00.000 (00:00.000) :: Factory Gate succeeded
+  00:00.051 (00:00.051) :: Firmware Updater   00:00.051 (00:00.051) :: GIT: e755a01 CONFIG: 115
+  00:00.055 (00:00.055) :: 1/1/2010 00:00:00 UTC
+  00:00.059 (00:00.059) :: updateTime 1262304000
+
+  00:00.089 (00:00.089) :: vin 5YJSA1E45LF398626
+  00:00.095 (00:00.095) :: tas configured
+  00:00.097 (00:00.097) :: lft configured
+  00:00.099 (00:00.099) :: msmd unconfigured
+  00:00.099 (00:00.099) :: msmp unconfigured
+  00:00.099 (00:00.099) :: msm unconfigured
+  00:00.100 (00:00.100) :: vcseatd configured
+  00:00.100 (00:00.100) :: vcseatp configured
+  00:00.100 (00:00.100) :: tosd configured
+  00:00.101 (00:00.101) :: tosp configured
+  00:00.102 (00:00.102) :: dis configured
+  00:00.103 (00:00.103) :: AWD configured
+  00:00.103 (00:00.103) :: pms configured
+  00:00.103 (00:00.103) :: cmp configured
+  00:00.103 (00:00.103) :: 4wd configured, DIS/PMS/CMP
+  00:00.104 (00:00.104) :: performanceConfig 2
+  00:00.109 (00:00.109) :: park configured
+  00:00.113 (00:00.113) :: tpmsType 3
+  00:00.132 (00:00.132) :: tpms configured
+  00:00.133 (00:00.133) :: ibst configured
+  00:00.133 (00:00.133) :: sccm configured
+  00:00.135 (00:00.135) :: radc configured
+  00:00.137 (00:00.137) :: cmp configured
+  00:00.139 (00:00.139) :: epas unconfigured
+  00:00.139 (00:00.139) :: epas unconfigured
+  00:00.140 (00:00.140) :: epas3s configured
+  00:00.140 (00:00.140) :: epas3p configured
+  00:00.141 (00:00.141) :: rcm configured
+  00:00.141 (00:00.141) :: sdm unconfigured
+  00:00.142 (00:00.142) :: 4 HVIL nodes
+  00:00.146 (00:00.146) :: efuse configured
+  00:00.146 (00:00.146) :: opcs configured
+  00:00.147 (00:00.147) :: plcrly configured
+  00:00.150 (00:00.150) :: packConfig 93
+  00:00.152 (00:00.152) :: sun configured
+  00:00.152 (00:00.152) :: vehicleTypeFromConfig: using packConfig 93
+  00:00.153 (00:00.153) :: vehicleTypeFromConfig: vehicleType `PxxD`
+  00:00.154 (00:00.154) :: Pektron BCs
+
+  00:00.166 (00:00.166) :: DI PARK check
+  00:00.166 (00:00.166) :: checking DI for PARK in DI_torque2 MID 0x116
+  00:02.185 (00:02.185) :: DI OFF
+  00:02.189 (00:02.189) :: OPEN CONTACTOR check
+  00:02.189 (00:02.189) :: BMS contactors open request (150)
+  00:02.189 (00:02.189) :: gwCmdTask(0) created, 40063d98
+  01:00.360 (01:00.360) :: BMS ctrs open
+  01:00.360 (01:00.360) :: turning on ACC rail for EPB check
+  01:03.360 (01:03.360) :: checking EPB for IGNORE_CAN/PARK/TOW_MODE in EPB_status msg MID 0x204
+  01:03.422 (01:03.422) :: EPB in PARK or SERVICE (epbState 2) or in TOW_MODE (0), and not LISTEN_TO_CAN (2)
+  01:03.427 (01:03.427) :: turning off all rails
+  01:27.010 (01:27.010) :: GTW bpn "1457025-00-K"
+  01:27.011 (01:27.011) :: GTW bsn ""
+  01:27.011 (01:27.011) :: MCU bsn "0620A70000531"
+  01:27.022 (01:27.022) :: modinfo.log and modhwid.log reset
+  01:27.043 (00:00.003) :: *********************************************************
+  01:27.043 (00:00.003) :: Updating manifest 
+  01:27.043 (00:00.003) :: *********************************************************
+  01:27.069 (00:00.029) :: manifest contains 67 entries
+  01:27.069 (00:00.029) :: IBST configured
+  01:27.070 (00:00.030) :: ESPCAL configured
+  01:27.070 (00:00.030) :: IBSTCAL configured
+  01:27.070 (00:00.030) :: epas3p configured
+  01:27.071 (00:00.031) :: efuse configured
+  01:27.071 (00:00.031) :: DIS oil pump configured
+  01:27.072 (00:00.032) :: DIS configured
+  01:27.072 (00:00.032) :: RADC configured
+  01:27.072 (00:00.032) :: EAS configured
+  01:27.073 (00:00.033) :: manifest check
+  01:27.073 (00:00.033) :: Opening extended diagnostic session...   01:27.073 (00:00.033) :: Starting signature verification
+  01:27.074 (00:00.034) :: Success.
+  01:27.074 (00:00.034) :: Reading  (Data ID: 0x0101)... 
+  01:27.074 (00:00.034) :: Opening /release.tgz for validation
+  01:27.075 (00:00.035) :: Reading  (Data ID: 0xf180)... 
+  01:27.093 (00:00.053) :: checking manifest
+  01:27.093 (00:00.053) :: skipped manifest
+  01:27.106 (00:00.066) :: chgvi: UDS componentId 0x0040, pcbaId 0x05, assemblyId 0x02, usageId 0x0000
+  01:27.106 (00:00.066) :: CHGVI pcba ID >= 4, assemblyId == 2, removing CHGPH3 config
+  01:27.106 (00:00.066) :: chgph3 unconfigured
+  01:27.106 (00:00.066) :: CHGVI 48A phase 3 not present
+  01:27.328 (00:00.288) :: * * * manifest succeeded.
+  01:27.328 (00:00.288) :: Total download time for manifest: 00:00
+  01:27.093 (00:00.053) :: checking signed_metadata_map.tsv
+  01:27.329 (00:00.289) :: Extracting signature data
+  01:28.381 (00:01.341) ::  extracting metadata passed
+  01:28.381 (00:01.341) :: checking gtw.hex
+  01:37.417 (00:10.377) :: gtw.hex passed.
+  01:37.417 (00:10.377) :: checking bms.hex
+  01:39.190 (00:12.150) :: bms.hex passed.
+  01:39.190 (00:12.150) :: checking bmscpld.hex
+  01:39.335 (00:12.295) :: OC preproc[000001/1] bms      01:39.338 (00:12.298) :: 0xfb75eeee => 0xfb75eeee     01:39.346 (00:12.306) :: - skipping
+  01:39.349 (00:12.309) :: OC preproc[000002/2] bmscpld      01:39.352 (00:12.312) :: 93 => 93     01:39.375 (00:12.335) :: - skipping
+  01:39.378 (00:12.338) :: OC preproc[000004/3] cp      01:39.382 (00:12.342) :: 0xf48ff42f => 0xf48ff42f     01:39.395 (00:12.355) :: - skipping
+  01:39.399 (00:12.359) :: OC preproc[000080/4] chg/chgvi      01:39.403 (00:12.363) :: 0x34566d35 => 0x34566d35     01:39.411 (00:12.371) :: - skipping
+  01:39.415 (00:12.375) :: OC preproc[000100/6] chgvicpld      01:39.419 (00:12.379) :: 0.24 => 0.24     01:39.426 (00:12.386) :: - skipping
+  01:39.430 (00:12.390) :: OC preproc[000200/10] chgph1      01:39.434 (00:12.394) :: 0x98a72ab1 => 0x98a72ab1     01:39.441 (00:12.401) :: - skipping
+  01:39.444 (00:12.404) :: OC preproc[000400/11] chgph1cpld      01:39.449 (00:12.409) :: 0.40 => 0.40     01:39.456 (00:12.416) :: - skipping
+  01:39.459 (00:12.419) :: OC preproc[000800/12] chgph2      01:39.463 (00:12.423) :: 0x98a72ab1 => 0x98a72ab1     01:39.471 (00:12.431) :: - skipping
+  01:39.474 (00:12.434) :: OC preproc[001000/13] chgph2cpld      01:39.493 (00:12.453) :: 0.40 => 0.40     01:39.508 (00:12.468) :: - skipping
+  01:39.513 (00:12.473) :: Open-contactor module versions checked, matched: 0x00000000_00001f87
+  01:39.513 (00:12.473) :: Opening extended diagnostic session...   01:39.514 (00:12.474) :: Success.
+  01:39.514 (00:12.474) :: Reading  (Data ID: 0x0101)... 
+  01:39.515 (00:12.475) :: Reading  (Data ID: 0xf180)... 
+  01:39.545 (00:12.505) :: chgvi: UDS componentId 0x0040, pcbaId 0x05, assemblyId 0x02, usageId 0x0000
+  01:39.545 (00:12.505) :: CHGVI pcba ID >= 4, assemblyId == 2, removing CHGPH3 config
+  01:39.545 (00:12.505) :: chgph3 unconfigured
+  01:39.546 (00:12.506) :: CHGVI 48A phase 3 not present
+  01:39.548 (00:12.508) :: all open-contactor modules downloaded, requesting battery support and resetting retry counter
+  01:39.548 (00:12.508) :: BMS contactors close request
+  01:39.549 (00:12.509) :: *** DCDC PN/SN/bootloader version ***
+  01:39.549 (00:12.509) :: Close contactors to power DCDC for bl version acq
+  01:39.565 (00:12.525) :: BMS contactors close request
+  01:41.271 (00:14.231) :: bmscpld.hex passed.
+  01:41.271 (00:14.231) :: checking chgvi.hex
+  01:41.362 (00:14.322) :: BMS ctrs closed
+  01:41.362 (00:14.322) :: dcdc Attempting to clear DTC's...   01:43.884 (00:16.844) :: chgvi.hex passed.
+  01:43.884 (00:16.844) :: checking chgvicpld.hex
+  01:44.365 (00:17.325) :: *ERROR* ECU Did Not Respond.
+  01:44.365 (00:17.325) :: dcdc Failed.
+  01:44.365 (00:17.325) :: Performing hard reset of the ECU... 
+  01:45.185 (00:18.145) :: chgvicpld.hex passed.
+  01:45.185 (00:18.145) :: checking chgph1.hex
+  01:46.663 (00:19.623) :: chgph1.hex passed.
+  01:46.663 (00:19.623) :: checking chgph2.hex
+  01:46.855 (00:19.815) :: dcdc Confirming that communication link still works...  01:46.855 (00:19.815) :: Success.
+  01:46.855 (00:19.815) :: Opening extended diagnostic session...   01:46.856 (00:19.816) :: Success.
+  01:46.857 (00:19.817) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  01:46.874 (00:19.834) :: dcdc Confirmed that we are talking to Bootloader... Success.
+  01:46.907 (00:19.867) :: dcdc bpn "1028664-00-K????????"
+  01:46.929 (00:19.889) :: dcdc bsn "A20B0005566???"
+  01:46.970 (00:19.930) :: dcdc mpn "2954102602M?????????"
+  01:46.992 (00:19.952) :: dcdc msn "1901643H100346"
+  01:46.995 (00:19.955) :: Reading Bootloader version (Data ID: 0xf180)... 
+  01:47.026 (00:19.986) :: *********************************************************
+  01:47.026 (00:19.986) :: Bootloader hardware ID signature:   01:47.026 (00:19.986) :: 
+  01:47.026 (00:19.986) :: Bootloader component ID: 44
+  01:47.026 (00:19.986) :: Bootloader PCB ID: 3
+  01:47.026 (00:19.986) :: Bootloader assembly ID: 0
+  01:47.026 (00:19.986) :: Bootloader usage ID: 1
+  01:47.026 (00:19.986) :: Bootloader git hash: 0x77c716f50c740e8d
+  01:47.026 (00:19.986) :: Bootloader build configuration ID: 3
+  01:47.026 (00:19.986) :: *********************************************************
+  01:47.043 (00:20.003) :: dcdc blver "2009536245"
+  01:47.046 (00:20.006) :: *** DCDC PN/SN/bootloader version SUCCESS ***
+  01:47.289 (00:00.004) :: *********************************************************
+  01:47.289 (00:00.004) :: Updating gtw.hex 
+  01:47.289 (00:00.004) :: *********************************************************
+  01:47.289 (00:00.004) :: 0x87c9725a => 0xd5da358d     01:47.294 (00:00.009) :: 
+  02:09.714 (00:22.429) :: * * * gtw.hex succeeded.
+garage-log: "Vehicle Gateway", "code 1 - succeeded" 
+  02:09.715 (00:22.430) :: Total download time for gtw.hex: 00:22
+  02:09.719 (00:00.004) :: *********************************************************
+  02:09.719 (00:00.004) :: Updating bms.hex 
+  02:09.719 (00:00.004) :: *********************************************************
+  02:09.723 (00:00.008) :: version matched, done
+  02:09.724 (00:00.009) :: bms ready with UDS TP response
+  02:09.724 (00:00.009) :: BMS contactors open request (150)
+  02:10.909 (00:01.194) :: chgph2.hex passed.
+  02:10.909 (00:01.194) :: checking chgph1cpld.hex
+  02:12.305 (00:02.590) :: chgph1cpld.hex passed.
+  02:12.305 (00:02.590) :: checking chgph2cpld.hex
+  02:13.735 (00:04.020) :: chgph2cpld.hex passed.
+  02:13.735 (00:04.020) :: checking cp.hex
+  02:15.470 (00:05.755) :: cp.hex passed.
+  02:15.470 (00:05.755) :: checking dcdc.hex
+  02:17.036 (00:07.321) :: dcdc.hex passed.
+  02:17.036 (00:07.321) :: checking di.hex
+  02:20.488 (00:10.773) :: di.hex passed.
+  02:20.488 (00:10.773) :: checking difpga.hex
+  02:24.952 (00:15.237) :: difpga.hex passed.
+  02:24.958 (00:15.243) :: checking pm.hex
+  02:28.491 (00:18.776) :: pm.hex passed.
+  02:28.491 (00:18.776) :: checking pms.hex
+  02:32.398 (00:22.683) :: pms.hex passed.
+  02:32.398 (00:22.683) :: checking esp.hex
+  02:44.310 (00:34.595) :: esp.hex passed.
+  02:44.310 (00:34.595) :: checking espcal.hex
+  02:48.358 (00:38.643) :: BMS ctrs open
+  02:48.358 (00:38.643) :: bms Attempting to clear DTC's...   02:48.375 (00:38.660) :: *ERROR* Service not supported.
+  02:48.375 (00:38.660) :: bms Failed.
+  02:48.375 (00:38.660) :: Performing hard reset of the ECU... 
+  02:48.496 (00:38.781) :: espcal.hex passed.
+  02:48.496 (00:38.781) :: checking thc.hex
+  02:50.865 (00:41.150) :: bms Confirming that communication link still works...  02:50.865 (00:41.150) :: Success.
+  02:50.865 (00:41.150) :: Opening extended diagnostic session...   02:50.866 (00:41.151) :: Success.
+  02:50.866 (00:41.151) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  02:50.867 (00:41.152) :: bms Confirmed that we are talking to Bootloader... Success.
+  02:50.923 (00:41.208) :: bms bpn "1047340-01-F????????"
+  02:50.968 (00:41.253) :: bms bsn "2119FL0000704?"
+  02:51.023 (00:41.308) :: bms mpn "1107679-01-E????????"
+  02:51.068 (00:41.353) :: bms msn "T19G0332052R1?"
+  02:51.076 (00:41.361) :: * * * bms.hex succeeded.
+garage-log: "Battery Management System", "code 2 - already up-to-date" 
+  02:51.090 (00:41.375) :: Total download time for bms.hex: 00:41
+  02:51.575 (00:00.004) :: *********************************************************
+  02:51.575 (00:00.004) :: Updating bmscpld.hex 
+  02:51.575 (00:00.004) :: *********************************************************
+  02:51.588 (00:00.017) :: version matched, done
+  02:51.593 (00:00.022) :: * * * bmscpld.hex succeeded.
+garage-log: "Battery Management System CPLD", "code 2 - already up-to-date" 
+  02:51.593 (00:00.022) :: Total download time for bmscpld.hex: 00:00
+  02:51.836 (00:00.004) :: *********************************************************
+  02:51.836 (00:00.004) :: Updating chgvi.hex 
+  02:51.836 (00:00.004) :: *********************************************************
+  02:51.840 (00:00.008) :: version matched, done
+  02:51.842 (00:00.010) :: chgvi ready with UDS TP response
+  02:51.843 (00:00.011) :: BMS contactors open request (150)
+  02:53.309 (00:01.477) :: BMS ctrs open
+  02:53.309 (00:01.477) :: chgvi Attempting to clear DTC's...   02:53.310 (00:01.478) :: chgvi Success.
+  02:53.310 (00:01.478) :: Performing hard reset of the ECU... 
+  02:54.999 (00:03.167) :: thc.hex passed.
+  02:54.999 (00:03.167) :: checking vcseatd.hex
+  02:55.780 (00:03.948) :: chgvi Confirming that communication link still works...  02:55.780 (00:03.948) :: Success.
+  02:55.780 (00:03.948) :: Opening extended diagnostic session...   02:55.781 (00:03.949) :: Success.
+  02:55.781 (00:03.949) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  02:55.782 (00:03.950) :: chgvi Confirmed that we are talking to Bootloader... Success.
+  02:55.818 (00:03.986) :: chgvi bpn "????????????????????"
+  02:55.843 (00:04.011) :: chgvi bsn "??????????????"
+  02:55.879 (00:04.047) :: chgvi mpn "1035647-02-E????????"
+  02:55.905 (00:04.073) :: chgvi msn "T20F1357749???"
+  02:55.911 (00:04.079) :: * * * chgvi.hex succeeded.
+garage-log: "Charger", "code 2 - already up-to-date" 
+  02:55.924 (00:04.092) :: Total download time for chgvi.hex: 00:04
+  02:56.397 (00:00.004) :: *********************************************************
+  02:56.397 (00:00.004) :: Updating chgvicpld.hex 
+  02:56.397 (00:00.004) :: *********************************************************
+  02:56.401 (00:00.008) :: version matched, done
+  02:56.405 (00:00.012) :: * * * chgvicpld.hex succeeded.
+garage-log: "Charger CPLD", "code 2 - already up-to-date" 
+  02:56.405 (00:00.012) :: Total download time for chgvicpld.hex: 00:00
+  02:56.476 (00:00.004) :: *********************************************************
+  02:56.476 (00:00.004) :: Updating chgph1.hex 
+  02:56.476 (00:00.004) :: *********************************************************
+  02:56.480 (00:00.008) :: version matched, done
+  02:59.482 (00:03.010) :: 
+*ERROR* UDS node/module 0: Tester Present service failed with error: ECU Did Not Respond.
+  02:59.483 (00:03.011) :: chgph1 ready with UDS TP response
+  02:59.499 (00:03.027) :: BMS contactors open request (150)
+  02:59.562 (00:03.090) :: BMS ctrs open
+  02:59.562 (00:03.090) :: chgph1 Attempting to clear DTC's...   02:59.564 (00:03.092) :: *ERROR* Service not supported.
+  02:59.564 (00:03.092) :: chgph1 Failed.
+  02:59.567 (00:03.095) :: * * * chgph1.hex succeeded.
+garage-log: "Charger Phase Board 1", "code 2 - already up-to-date" 
+  02:59.567 (00:03.095) :: Total download time for chgph1.hex: 00:03
+  02:59.695 (00:00.004) :: *********************************************************
+  02:59.695 (00:00.004) :: Updating chgph2.hex 
+  02:59.696 (00:00.005) :: *********************************************************
+  02:59.699 (00:00.008) :: version matched, done
+  02:59.701 (00:00.010) :: chgph2 ready with UDS TP response
+  02:59.701 (00:00.010) :: BMS contactors open request (150)
+  02:59.762 (00:00.071) :: BMS ctrs open
+  02:59.762 (00:00.071) :: chgph2 Attempting to clear DTC's...   02:59.764 (00:00.073) :: *ERROR* Service not supported.
+  02:59.779 (00:00.088) :: chgph2 Failed.
+  02:59.783 (00:00.092) :: * * * chgph2.hex succeeded.
+garage-log: "Charger Phase Board 2", "code 2 - already up-to-date" 
+  02:59.783 (00:00.092) :: Total download time for chgph2.hex: 00:00
+  02:59.909 (00:00.004) :: *********************************************************
+  02:59.910 (00:00.005) :: Updating chgph1cpld.hex 
+  02:59.910 (00:00.005) :: *********************************************************
+  02:59.913 (00:00.008) :: version matched, done
+  02:59.916 (00:00.011) :: * * * chgph1cpld.hex succeeded.
+garage-log: "Charger Phase Board 1 CPLD", "code 2 - already up-to-date" 
+  02:59.916 (00:00.011) :: Total download time for chgph1cpld.hex: 00:00
+  02:59.972 (00:00.004) :: *********************************************************
+  02:59.972 (00:00.004) :: Updating chgph2cpld.hex 
+  02:59.972 (00:00.004) :: *********************************************************
+  02:59.976 (00:00.008) :: version matched, done
+  03:00.002 (00:00.034) :: * * * chgph2cpld.hex succeeded.
+garage-log: "Charger Phase Board 2 CPLD", "code 2 - already up-to-date" 
+  03:00.002 (00:00.034) :: Total download time for chgph2cpld.hex: 00:00
+  03:00.071 (00:00.004) :: *********************************************************
+  03:00.071 (00:00.004) :: Updating cp.hex 
+  03:00.071 (00:00.004) :: *********************************************************
+  03:00.075 (00:00.008) :: version matched, done
+  03:00.076 (00:00.009) :: cp ready with UDS TP response
+  03:00.076 (00:00.009) :: BMS contactors open request (150)
+  03:00.162 (00:00.095) :: BMS ctrs open
+  03:00.162 (00:00.095) :: cp Attempting to clear DTC's...   03:00.163 (00:00.096) :: *ERROR* Service not supported.
+  03:00.163 (00:00.096) :: cp Failed.
+  03:00.163 (00:00.096) :: Performing hard reset of the ECU... 
+  03:01.643 (00:01.576) :: vcseatd.hex passed.
+  03:01.644 (00:01.577) :: checking vcseatp.hex
+  03:02.634 (00:02.567) :: cp Confirming that communication link still works...  03:02.650 (00:02.583) :: Success.
+  03:02.650 (00:02.583) :: Opening extended diagnostic session...   03:02.651 (00:02.584) :: Success.
+  03:02.651 (00:02.584) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  03:02.652 (00:02.585) :: cp Confirmed that we are talking to Bootloader... Success.
+  03:02.756 (00:02.689) :: cp bpn "1039903-01-E????????"
+  03:02.849 (00:02.782) :: cp bsn "0720C60001324?"
+  03:02.951 (00:02.884) :: cp mpn "1026041-00-r????????"
+  03:03.040 (00:02.973) :: cp msn "a20c0621826sk?"
+  03:03.047 (00:02.980) :: * * * cp.hex succeeded.
+garage-log: "Charge Port", "code 2 - already up-to-date" 
+  03:03.047 (00:02.980) :: Total download time for cp.hex: 00:02
+  03:03.174 (00:00.005) :: *********************************************************
+  03:03.174 (00:00.005) :: Updating dcdc.hex 
+  03:03.174 (00:00.005) :: *********************************************************
+  03:03.174 (00:00.005) :: Closing contactors to enable DCDC
+  03:03.189 (00:00.020) :: BMS contactors close request
+  03:04.262 (00:01.093) :: BMS ctrs closed
+  03:04.262 (00:01.093) :: Checking dcdc/dcdc version on CAN ID: 2:0x500/0[4]-3
+  03:05.025 (00:01.856) :: 10.1.3 => 10.1.3     03:05.032 (00:01.863) :: - skipping
+  03:05.032 (00:01.863) :: dcdc/dcdc version is the same, skipping
+  03:05.032 (00:01.863) :: dcdc Attempting to clear DTC's...   03:07.469 (00:04.300) :: vcseatp.hex passed.
+  03:07.469 (00:04.300) :: checking tosd.hex
+  03:08.032 (00:04.863) :: *ERROR* ECU Did Not Respond.
+  03:08.032 (00:04.863) :: dcdc Failed.
+  03:08.036 (00:04.867) :: * * * dcdc.hex succeeded.
+garage-log: "DC-DC Converter", "code 2 - already up-to-date" 
+  03:08.036 (00:04.867) :: Total download time for dcdc.hex: 00:04
+  03:08.098 (00:00.004) :: *********************************************************
+  03:08.098 (00:00.004) :: Updating di.hex 
+  03:08.098 (00:00.004) :: *********************************************************
+  03:08.113 (00:00.019) :: Turning on Drive rail for DI/PM/EPAS/ESP/RCM/RAD/PARK.
+  03:09.113 (00:01.019) :: Checking di/di version on CAN ID: 2:0x656/13[4]-4
+  03:11.438 (00:03.344) :: tosd.hex passed.
+  03:11.438 (00:03.344) :: checking tosp.hex
+  03:12.577 (00:04.483) :: 0x85bfb461 => 0x85bfb461     03:12.587 (00:04.493) :: - skipping
+  03:12.587 (00:04.493) :: di/di version is the same, skipping
+  03:12.588 (00:04.494) :: di ready with UDS TP response
+  03:12.588 (00:04.494) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  03:12.589 (00:04.495) :: Reading Bootloader version (Data ID: 0xf180)... 
+  03:12.620 (00:04.526) :: *********************************************************
+  03:12.620 (00:04.526) :: Bootloader hardware ID signature:   03:12.620 (00:04.526) :: 
+  03:12.620 (00:04.526) :: Bootloader component ID: 5
+  03:12.620 (00:04.526) :: Bootloader PCB ID: 0
+  03:12.620 (00:04.526) :: Bootloader assembly ID: 0
+  03:12.636 (00:04.542) :: Bootloader usage ID: 26
+  03:12.636 (00:04.542) :: Bootloader SVN revision: 0
+  03:12.636 (00:04.542) :: Bootloader SVN URL hash: 0
+  03:12.636 (00:04.542) :: Bootloader build configuration ID: 0
+  03:12.636 (00:04.542) :: *********************************************************
+  03:12.636 (00:04.542) :: di Attempting to clear DTC's...   03:12.639 (00:04.545) :: *ERROR* Service not supported.
+  03:12.639 (00:04.545) :: di Failed.
+  03:12.639 (00:04.545) :: Performing hard reset of the ECU... 
+  03:15.129 (00:07.035) :: di Confirming that communication link still works...  03:15.129 (00:07.035) :: Success.
+  03:15.129 (00:07.035) :: Opening extended diagnostic session...   03:15.130 (00:07.036) :: Success.
+  03:15.130 (00:07.036) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  03:15.131 (00:07.037) :: di Confirmed that we are talking to Bootloader... Success.
+  03:15.190 (00:07.096) :: di bpn "1013416-00-E????????"
+  03:15.252 (00:07.158) :: di bsn "2120CB0000942?"
+  03:15.310 (00:07.216) :: di mpn "1002633-01-T????????"
+  03:15.357 (00:07.263) :: di msn "T20F1087486???"
+  03:15.358 (00:07.264) :: *ERROR* Sub-Function Not Supported.
+  03:15.358 (00:07.264) :: di UDS RDBI spn failed
+  03:15.358 (00:07.264) :: *ERROR* Sub-Function Not Supported.
+  03:15.358 (00:07.264) :: di UDS RDBI ssn failed
+  03:15.365 (00:07.271) :: * * * di.hex succeeded.
+garage-log: "Rear Drive Inverter", "code 2 - already up-to-date" 
+  03:15.365 (00:07.271) :: Total download time for di.hex: 00:07
+  03:15.827 (00:00.003) :: *********************************************************
+  03:15.827 (00:00.003) :: Updating difpga.hex 
+  03:15.827 (00:00.003) :: *********************************************************
+  03:15.828 (00:00.004) :: Turning on Drive rail for DI/PM/EPAS/ESP/RCM/RAD/PARK.
+  03:15.843 (00:00.019) :: tosp.hex passed.
+  03:15.843 (00:00.019) :: checking radc.bhx
+  03:16.828 (00:01.004) :: Checking di/difpga version on CAN ID: 2:0x656/16[2]-1
+  03:21.281 (00:05.457) :: 51 => 51     03:21.288 (00:05.464) :: - skipping
+  03:21.289 (00:05.465) :: di/difpga version is the same, skipping
+  03:21.290 (00:05.466) :: di ready with UDS TP response
+  03:21.294 (00:05.470) :: * * * difpga.hex succeeded.
+garage-log: "Rear Drive Inverter FPGA", "code 2 - already up-to-date" 
+  03:21.294 (00:05.470) :: Total download time for difpga.hex: 00:05
+  03:21.756 (00:00.004) :: *********************************************************
+  03:21.756 (00:00.004) :: Updating pm.hex 
+  03:21.756 (00:00.004) :: *********************************************************
+  03:21.756 (00:00.004) :: Turning on Drive rail for DI/PM/EPAS/ESP/RCM/RAD/PARK.
+  03:22.756 (00:01.004) :: Checking pm/pm version on CAN ID: 2:0x65d/13[4]-4
+  03:24.193 (00:02.441) :: radc.bhx passed.
+  03:24.194 (00:02.442) :: checking bdy.hex
+  03:25.958 (00:04.206) :: 0xc084dd1a => 0xc084dd1a     03:25.966 (00:04.214) :: - skipping
+  03:25.981 (00:04.229) :: pm/pm version is the same, skipping
+  03:25.984 (00:04.232) :: pm ready with UDS TP response
+  03:25.984 (00:04.232) :: pm Attempting to clear DTC's...   03:25.985 (00:04.233) :: *ERROR* Service not supported.
+  03:25.985 (00:04.233) :: pm Failed.
+  03:25.988 (00:04.236) :: * * * pm.hex succeeded.
+garage-log: "Rear Pedal Monitor", "code 2 - already up-to-date" 
+  03:25.989 (00:04.237) :: Total download time for pm.hex: 00:04
+  03:26.186 (00:00.004) :: *********************************************************
+  03:26.186 (00:00.004) :: Updating pms.hex 
+  03:26.186 (00:00.004) :: *********************************************************
+  03:26.186 (00:00.004) :: Turning on Drive rail for DI/PM/EPAS/ESP/RCM/RAD/PARK.
+  03:27.186 (00:01.004) :: Checking pms/pms version on CAN ID: 2:0x6d4/13[4]-4
+  03:29.310 (00:03.128) :: bdy.hex passed.
+  03:29.310 (00:03.128) :: checking ths-ms.bhx
+  03:29.489 (00:03.307) :: 0x5cf5c53b => 0xe046456f     03:29.493 (00:03.311) :: 
+  03:29.509 (00:03.327) :: pms/pms version is different
+  03:29.511 (00:03.329) :: pms ready with UDS TP response
+  03:29.511 (00:03.329) :: pms Attempting to clear DTC's...   03:29.513 (00:03.331) :: *ERROR* Service not supported.
+  03:29.513 (00:03.331) :: pms Failed.
+  03:29.513 (00:03.331) :: Performing hard reset of the ECU... 
+  03:31.983 (00:05.801) :: pms Confirming that communication link still works...  03:31.983 (00:05.801) :: Success.
+  03:31.983 (00:05.801) :: Opening extended diagnostic session...   03:31.984 (00:05.802) :: Success.
+  03:31.984 (00:05.802) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  03:31.985 (00:05.803) :: pms Confirmed that we are talking to Bootloader... Success.
+  03:32.026 (00:05.844) :: pms bpn "1086592-13-H????????"
+  03:32.054 (00:05.872) :: pms bsn "JBL20087CMH2X9"
+  03:32.092 (00:05.910) :: pms mpn "1478100-00-B????????"
+  03:32.121 (00:05.939) :: pms msn "TG120153001FKT"
+  03:32.159 (00:05.977) :: pms spn "1079924-15-H????????"
+  03:32.202 (00:06.020) :: pms ssn "TG120153000GHX"
+  03:32.204 (00:06.022) :: Opening programming session...   03:32.205 (00:06.023) :: Success.
+  03:32.205 (00:06.023) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  03:32.206 (00:06.024) :: pms Confirmed that we are talking to Bootloader... Success.
+  03:32.206 (00:06.024) :: Reading Bootloader version (Data ID: 0xf180)... 
+  03:32.236 (00:06.054) :: *********************************************************
+  03:32.236 (00:06.054) :: Bootloader hardware ID signature:   03:32.236 (00:06.054) :: 
+  03:32.236 (00:06.054) :: Bootloader component ID: 9
+  03:32.236 (00:06.054) :: Bootloader PCB ID: 28
+  03:32.236 (00:06.054) :: Bootloader assembly ID: 77
+  03:32.236 (00:06.054) :: Bootloader usage ID: 1
+  03:32.236 (00:06.054) :: Bootloader git hash: 0xfd41667ab44816aa
+  03:32.236 (00:06.054) :: Bootloader build configuration ID: 326
+  03:32.237 (00:06.055) :: *********************************************************
+  03:32.252 (00:06.070) :: Getting security access...   03:32.273 (00:06.091) :: Success.
+  03:32.273 (00:06.091) :: Writing Module to program (Data ID: 0x0102)...   03:32.274 (00:06.092) :: Success.
+  03:32.274 (00:06.092) :: Starting  03:32.274 (00:06.092) ::  routine "Initialize module and erase old module code" (Routine ID: 0xff00)... 
+  03:32.275 (00:06.093) :: Success.
+  03:32.275 (00:06.093) :: Transferring data for module  03:33.549 (00:07.367) :: ths-ms.bhx passed.
+  03:33.549 (00:07.367) :: checking pdm.hex
+  03:39.088 (00:12.906) :: pdm.hex passed.
+  03:39.088 (00:12.906) :: checking ddm.hex
+  03:41.989 (00:15.807) :: 
+  03:41.989 (00:15.807) :: Starting  03:41.989 (00:15.807) ::  routine "Check valid module" (Routine ID: 0x0201)... 
+  03:42.010 (00:15.828) :: Success.
+  03:42.010 (00:15.828) :: Starting  03:42.010 (00:15.828) ::  routine "Check valid component and revision" (Routine ID: 0x0202)... 
+  03:42.011 (00:15.829) :: Success.
+  03:42.027 (00:15.845) :: Performing hard reset of the ECU... 
+  03:42.035 (00:15.853) :: * * * pms.hex succeeded.
+garage-log: "Front Pedal Monitor", "code 1 - succeeded" 
+  03:42.035 (00:15.853) :: Total download time for pms.hex: 00:15
+  03:42.038 (00:00.003) :: *********************************************************
+  03:42.038 (00:00.003) :: Updating esp.hex 
+  03:42.038 (00:00.003) :: *********************************************************
+  03:44.209 (00:02.174) :: ddm.hex passed.
+  03:44.209 (00:02.174) :: checking lft.hex
+  03:45.038 (00:03.003) :: Reading  (Data ID: 0xf180)... 
+  03:45.066 (00:03.031) :: ESP2 update
+  03:45.067 (00:03.032) :: Turning on Drive rail for DI/PM/EPAS/ESP/RCM/RAD/PARK.
+  03:46.067 (00:04.032) :: Reading esp2 version via DID 0xf194
+  03:48.067 (00:06.032) :: Opening extended diagnostic session...   03:48.073 (00:06.038) :: Success.
+  03:48.073 (00:06.038) :: Reading App version (Data ID: 0xf194)... 
+  03:48.092 (00:06.057) :: BOSCH ESP "8017209060203"
+  03:48.106 (00:06.071) :: BOSCH ESP VERSION "09060203"
+  03:48.106 (00:06.071) :: Checking esp2/esp version
+  03:48.106 (00:06.071) :: "09060203" => "09060203"     03:48.114 (00:06.079) :: - skipping
+  03:48.114 (00:06.079) :: esp2/esp version is the same, skipping
+  03:48.118 (00:06.083) :: esp2 ready with UDS TP response
+  03:48.119 (00:06.084) :: Performing hard reset of the ECU... 
+  03:48.632 (00:06.597) :: lft.hex passed.
+  03:48.632 (00:06.597) :: checking sun.hex
+  03:50.589 (00:08.554) :: esp2 Confirming that communication link still works...  03:50.591 (00:08.556) :: Success.
+  03:50.591 (00:08.556) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  03:50.596 (00:08.561) :: esp2 Confirmed that we are talking to Bootloader... Success.
+  03:50.599 (00:08.564) :: *ERROR* Request Out Of Range.
+  03:50.599 (00:08.564) :: esp2 UDS RDBI bpn failed
+  03:50.601 (00:08.566) :: *ERROR* Request Out Of Range.
+  03:50.601 (00:08.566) :: esp2 UDS RDBI bsn failed
+  03:50.625 (00:08.590) :: *ERROR* Request Out Of Range.
+  03:50.625 (00:08.590) :: esp2 UDS RDBI mpn failed
+  03:50.631 (00:08.596) :: *ERROR* Request Out Of Range.
+  03:50.631 (00:08.596) :: esp2 UDS RDBI msn failed
+  03:50.631 (00:08.596) :: Performing hard reset of the ECU... 
+  03:51.651 (00:09.616) :: Not clearing esp2 DTCs because of peer module
+  03:51.655 (00:09.620) :: * * * esp.hex succeeded.
+garage-log: "Electronic Stability Program", "code 2 - already up-to-date" 
+  03:51.655 (00:09.620) :: Total download time for esp.hex: 00:09
+  03:54.748 (00:00.005) :: *********************************************************
+  03:54.748 (00:00.005) :: Updating espcal.hex 
+  03:54.748 (00:00.005) :: *********************************************************
+  03:54.748 (00:00.005) :: Turning on Drive rail for DI/PM/EPAS/ESP/RCM/RAD/PARK.
+  03:55.748 (00:01.005) :: Reading esp2 version via DID 0x0f04
+  03:56.190 (00:01.447) :: sun.hex passed.
+  03:56.190 (00:01.447) :: checking parkbu.hex
+  03:57.748 (00:03.005) :: Opening extended diagnostic session...   03:57.752 (00:03.009) :: Success.
+  03:57.752 (00:03.009) :: Reading  (Data ID: 0x0f04)... 
+  03:57.757 (00:03.014) :: Checking esp2/espcal version
+  03:57.758 (00:03.015) :: 0xfa4c37d7 => 0xfa4c37d7     03:57.766 (00:03.023) :: - skipping
+  03:57.766 (00:03.023) :: esp2/espcal version is the same, skipping
+  03:57.772 (00:03.029) :: esp2 ready with UDS TP response
+  03:57.773 (00:03.030) :: Attempting to clear DTCs post update
+  04:01.498 (00:06.755) :: parkbu.hex passed.
+  04:01.498 (00:06.755) :: checking parkbl.hex
+  04:02.773 (00:08.030) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  04:02.877 (00:08.134) :: Clearing DTCs...
+  04:02.877 (00:08.134) :: esp2 Attempting to clear DTC's...   04:03.637 (00:08.894) :: esp2 Success.
+  04:03.637 (00:08.894) :: Success
+  04:03.641 (00:08.898) :: * * * espcal.hex succeeded.
+garage-log: "Electronic Stability Program Calibration", "code 2 - already up-to-date" 
+  04:03.656 (00:08.913) :: Total download time for espcal.hex: 00:08
+  04:03.948 (00:00.004) :: *********************************************************
+  04:03.948 (00:00.004) :: Updating thc.hex 
+  04:03.948 (00:00.004) :: *********************************************************
+  04:03.948 (00:00.004) :: Turning on HVAC rail for PTC[R|2]/RCCM/THC.
+  04:04.948 (00:01.004) :: Checking thc/thc version on CAN ID: 2:0x65a/13[4]-4
+  04:06.872 (00:02.928) :: parkbl.hex passed.
+  04:06.872 (00:02.928) :: checking park.hex
+  04:11.242 (00:07.298) :: 0x0e649072 => 0x0e649072     04:11.251 (00:07.307) :: - skipping
+  04:11.251 (00:07.307) :: thc/thc version is the same, skipping
+  04:11.252 (00:07.308) :: thc ready with UDS TP response
+  04:13.759 (00:09.815) :: pumpBat1 ver "75"
+  04:13.763 (00:09.819) :: pumpBat2 ver "75"
+  04:13.768 (00:09.824) :: pumpPT1 ver "75"
+  04:13.771 (00:09.827) :: pumpPT2 ver "75"
+  04:13.789 (00:09.845) :: thc Attempting to clear DTC's...   04:13.791 (00:09.847) :: thc Success.
+  04:13.791 (00:09.847) :: Performing hard reset of the ECU... 
+  04:16.261 (00:12.317) :: thc Confirming that communication link still works...  04:16.263 (00:12.319) :: Success.
+  04:16.263 (00:12.319) :: Opening extended diagnostic session...   04:16.266 (00:12.322) :: Success.
+  04:16.266 (00:12.322) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  04:16.268 (00:12.324) :: thc Confirmed that we are talking to Bootloader... Success.
+  04:16.306 (00:12.362) :: thc bpn "1006015-00-B????????"
+  04:16.332 (00:12.388) :: thc bsn "LG19GC0268170?"
+  04:16.368 (00:12.424) :: thc mpn "1034215-00-A????????"
+  04:16.394 (00:12.450) :: thc msn "LG19GC0268170?"
+  04:16.400 (00:12.456) :: * * * thc.hex succeeded.
+garage-log: "Thermal Controller", "code 2 - already up-to-date" 
+  04:16.400 (00:12.456) :: Total download time for thc.hex: 00:12
+  04:16.859 (00:00.004) :: *********************************************************
+  04:16.879 (00:00.024) :: Updating vcseatd.hex 
+  04:16.879 (00:00.024) :: *********************************************************
+  04:16.879 (00:00.024) :: Turning on ACC rail for EPB/EPBM/SUN/TUNER/Pektron/TPMS/VCSEAT.
+  04:17.880 (00:01.025) :: Reading vcseatd version via DID 0x0f00
+  04:19.880 (00:03.025) :: Reading  (Data ID: 0x0f00)... 
+  04:19.882 (00:03.027) :: Checking vcseatd/vcseatd version
+  04:19.883 (00:03.028) :: 0x1aaed97b => 0x1aaed97b     04:19.891 (00:03.036) :: - skipping
+  04:19.891 (00:03.036) :: vcseatd/vcseatd version is the same, skipping
+  04:19.893 (00:03.038) :: vcseatd ready with UDS TP response
+  04:19.894 (00:03.039) :: vcseatd Attempting to clear DTC's...   04:19.896 (00:03.041) :: *ERROR* Service not supported.
+  04:19.896 (00:03.041) :: vcseatd Failed.
+  04:19.896 (00:03.041) :: Performing hard reset of the ECU... 
+  04:22.366 (00:05.511) :: vcseatd Confirming that communication link still works...  04:22.390 (00:05.535) :: Success.
+  04:22.390 (00:05.535) :: Opening extended diagnostic session...   04:22.391 (00:05.536) :: Success.
+  04:22.391 (00:05.536) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  04:22.392 (00:05.537) :: vcseatd Confirmed that we are talking to Bootloader... Success.
+  04:22.426 (00:05.571) :: vcseatd bpn "1516976-00-F????????"
+  04:22.448 (00:05.593) :: vcseatd bsn "QNT20058100DEK"
+  04:22.481 (00:05.626) :: vcseatd mpn "1494916-00-A????????"
+  04:22.503 (00:05.648) :: vcseatd msn "T20F0030064???"
+  04:22.510 (00:05.655) :: * * * vcseatd.hex succeeded.
+garage-log: "Driver Seat Controller", "code 2 - already up-to-date" 
+  04:22.510 (00:05.655) :: Total download time for vcseatd.hex: 00:05
+  04:23.141 (00:00.005) :: *********************************************************
+  04:23.141 (00:00.005) :: Updating vcseatp.hex 
+  04:23.141 (00:00.005) :: *********************************************************
+  04:23.157 (00:00.021) :: Turning on ACC rail for EPB/EPBM/SUN/TUNER/Pektron/TPMS/VCSEAT.
+  04:24.157 (00:01.021) :: Reading vcseatp version via DID 0x0f00
+  04:24.477 (00:01.341) :: park.hex passed.
+  04:24.477 (00:01.341) :: checking ibst.bhx
+  04:26.157 (00:03.021) :: Reading  (Data ID: 0x0f00)... 
+  04:26.159 (00:03.023) :: Checking vcseatp/vcseatp version
+  04:26.159 (00:03.023) :: 0x1aaed97b => 0x1aaed97b     04:26.172 (00:03.036) :: - skipping
+  04:26.172 (00:03.036) :: vcseatp/vcseatp version is the same, skipping
+  04:26.174 (00:03.038) :: vcseatp ready with UDS TP response
+  04:26.175 (00:03.039) :: vcseatp Attempting to clear DTC's...   04:26.177 (00:03.041) :: *ERROR* Service not supported.
+  04:26.177 (00:03.041) :: vcseatp Failed.
+  04:26.177 (00:03.041) :: Performing hard reset of the ECU... 
+  04:28.648 (00:05.512) :: vcseatp Confirming that communication link still works...  04:28.648 (00:05.512) :: Success.
+  04:28.665 (00:05.529) :: Opening extended diagnostic session...   04:28.666 (00:05.530) :: Success.
+  04:28.666 (00:05.530) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  04:28.667 (00:05.531) :: vcseatp Confirmed that we are talking to Bootloader... Success.
+  04:28.700 (00:05.564) :: vcseatp bpn "1516976-00-F????????"
+  04:28.722 (00:05.586) :: vcseatp bsn "QNT20058100EY9"
+  04:28.757 (00:05.621) :: vcseatp mpn "1495845-00-A????????"
+  04:28.779 (00:05.643) :: vcseatp msn "T20F0030227???"
+  04:28.785 (00:05.649) :: * * * vcseatp.hex succeeded.
+garage-log: "Passenger Seat Controller", "code 2 - already up-to-date" 
+  04:28.785 (00:05.649) :: Total download time for vcseatp.hex: 00:05
+  04:29.406 (00:00.004) :: *********************************************************
+  04:29.406 (00:00.004) :: Updating tosd.hex 
+  04:29.406 (00:00.004) :: *********************************************************
+  04:29.406 (00:00.004) :: Turning on ACC rail for EPB/EPBM/SUN/TUNER/Pektron/TPMS/VCSEAT.
+  04:30.423 (00:01.021) :: Reading vcseatd version via DID 0x0f01
+  04:32.423 (00:03.021) :: Reading  (Data ID: 0x0f01)... 
+  04:32.426 (00:03.024) :: Checking vcseatd/tosd version
+  04:32.426 (00:03.024) :: 0x00000000 => 0x000000fc     04:32.431 (00:03.029) :: 
+  04:32.431 (00:03.029) :: vcseatd/tosd version is different
+  04:32.434 (00:03.032) :: vcseatd ready with UDS TP response
+  04:32.435 (00:03.033) :: Opening programming session...   04:32.436 (00:03.034) :: Success.
+  04:32.436 (00:03.034) :: Getting security access...   04:32.469 (00:03.067) :: Success.
+  04:32.469 (00:03.067) :: Writing Module to program (Data ID: 0x0102)...   04:32.472 (00:03.070) :: Success.
+  04:32.472 (00:03.070) :: Starting  04:32.472 (00:03.070) ::  routine "Initialize module and erase old module code" (Routine ID: 0xff00)... 
+  04:32.677 (00:03.275) :: Success.
+  04:32.677 (00:03.275) :: Transferring data for module  04:33.318 (00:03.916) :: ibst.bhx passed.
+  04:33.336 (00:03.934) :: checking ibstcal.hex
+  04:38.887 (00:09.485) :: ibstcal.hex passed.
+  04:38.887 (00:09.485) :: checking cc.hex
+  04:44.289 (00:14.887) :: cc.hex passed.
+  04:44.289 (00:14.887) :: checking cmp.hex
+  04:44.436 (00:15.034) :: 
+  04:44.436 (00:15.034) :: Starting  04:44.436 (00:15.034) ::  routine "Check valid module" (Routine ID: 0x0201)... 
+  04:46.048 (00:16.646) :: Success.
+  04:46.052 (00:16.650) :: * * * tosd.hex succeeded.
+garage-log: "Driver Seat Occupancy Sensor", "code 1 - succeeded" 
+  04:46.052 (00:16.650) :: Total download time for tosd.hex: 00:16
+  04:46.056 (00:00.003) :: *********************************************************
+  04:46.056 (00:00.003) :: Updating tosp.hex 
+  04:46.056 (00:00.003) :: *********************************************************
+  04:46.056 (00:00.003) :: Turning on ACC rail for EPB/EPBM/SUN/TUNER/Pektron/TPMS/VCSEAT.
+  04:47.056 (00:01.003) :: Reading vcseatp version via DID 0x0f01
+  04:49.056 (00:03.003) :: Reading  (Data ID: 0x0f01)... 
+  04:49.076 (00:03.023) :: Checking vcseatp/tosp version
+  04:49.076 (00:03.023) :: 0x00000000 => 0x000000fc     04:49.080 (00:03.027) :: 
+  04:49.080 (00:03.027) :: vcseatp/tosp version is different
+  04:49.082 (00:03.029) :: vcseatp ready with UDS TP response
+  04:49.083 (00:03.030) :: Opening programming session...   04:49.086 (00:03.033) :: Success.
+  04:49.086 (00:03.033) :: Getting security access...   04:49.118 (00:03.065) :: Success.
+  04:49.118 (00:03.065) :: Writing Module to program (Data ID: 0x0102)...   04:49.120 (00:03.067) :: Success.
+  04:49.120 (00:03.067) :: Starting  04:49.120 (00:03.067) ::  routine "Initialize module and erase old module code" (Routine ID: 0xff00)... 
+  04:49.324 (00:03.271) :: Success.
+  04:49.324 (00:03.271) :: Transferring data for module  04:49.664 (00:03.611) :: cmp.hex passed.
+  04:49.665 (00:03.612) :: checking dis2.hex
+  04:55.792 (00:09.739) :: dis2.hex passed.
+  04:55.792 (00:09.739) :: checking efuse.hex
+  05:01.253 (00:15.200) :: 
+  05:01.253 (00:15.200) :: Starting  05:01.253 (00:15.200) ::  routine "Check valid module" (Routine ID: 0x0201)... 
+  05:01.838 (00:15.785) :: efuse.hex passed.
+  05:01.838 (00:15.785) :: checking epas3p.hex
+  05:02.664 (00:16.611) :: Success.
+  05:02.668 (00:16.615) :: * * * tosp.hex succeeded.
+garage-log: "Passenger Seat Occupancy Sensor", "code 1 - succeeded" 
+  05:02.668 (00:16.615) :: Total download time for tosp.hex: 00:16
+  05:02.680 (00:00.011) :: *********************************************************
+  05:02.680 (00:00.011) :: Updating radc.bhx 
+  05:02.680 (00:00.011) :: *********************************************************
+  05:02.680 (00:00.011) :: Turning on Drive rail for DI/PM/EPAS/ESP/RCM/RAD/PARK.
+  05:03.680 (00:01.011) :: Checking radc/radc version on CAN ID: 5:0x531/13[4]-4
+  05:06.092 (00:03.423) :: 0xef889efd => 0xef889efd     05:06.101 (00:03.432) :: - skipping
+  05:06.101 (00:03.432) :: radc/radc version is the same, skipping
+  05:06.136 (00:03.467) :: radc ready with UDS TP response
+  05:06.137 (00:03.468) :: radc Attempting to clear DTC's...   05:06.142 (00:03.473) :: radc Success.
+  05:06.143 (00:03.474) :: Performing hard reset of the ECU... 
+  05:08.613 (00:05.944) :: radc Confirming that communication link still works...  05:08.615 (00:05.946) :: Success.
+  05:08.615 (00:05.946) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  05:08.618 (00:05.949) :: radc Confirmed that we are talking to Bootloader... Success.
+  05:08.657 (00:05.988) :: radc bpn "A2C7688410130???????"
+  05:08.683 (00:06.014) :: radc bsn "00C20069?02139"
+  05:08.720 (00:06.051) :: radc mpn "A2C76884101300??????"
+  05:08.747 (00:06.078) :: radc msn "AL04812606????"
+  05:08.750 (00:06.081) :: Wait for sec for Radar reset
+  05:12.624 (00:09.955) :: epas3p.hex passed.
+  05:12.624 (00:09.955) :: checking epas3s.hex
+  05:13.753 (00:11.084) :: * * * radc.bhx succeeded.
+garage-log: "Radar", "code 2 - already up-to-date" 
+  05:13.769 (00:11.100) :: Total download time for radc.bhx: 00:11
+  05:15.197 (00:00.005) :: *********************************************************
+  05:15.197 (00:00.005) :: Updating bdy.hex 
+  05:15.197 (00:00.005) :: *********************************************************
+  05:15.197 (00:00.005) :: Turning on ACC rail for EPB/EPBM/SUN/TUNER/Pektron/TPMS/VCSEAT.
+  05:16.197 (00:01.005) :: Checking bdy/bdy version on CAN ID: 1:0x514/0[4]-3
+  05:16.738 (00:01.546) :: 25.0.0 => 25.0.0     05:16.746 (00:01.554) :: - skipping
+  05:16.746 (00:01.554) :: bdy/bdy version is the same, skipping
+  05:16.762 (00:01.570) :: bdy ready with UDS TP response
+  05:16.767 (00:01.575) :: * * * bdy.hex succeeded.
+garage-log: "Body Controller", "code 2 - already up-to-date" 
+  05:16.767 (00:01.575) :: Total download time for bdy.hex: 00:01
+  05:17.054 (00:00.004) :: *********************************************************
+  05:17.071 (00:00.021) :: Updating ths-ms.bhx 
+  05:17.071 (00:00.021) :: *********************************************************
+  05:17.071 (00:00.021) :: THS update via BDY.
+  05:17.071 (00:00.021) :: Turning on ACC rail for EPB/EPBM/SUN/TUNER/Pektron/TPMS/VCSEAT.
+  05:18.071 (00:01.021) :: Reading bdy version via DID 0x0f08
+  05:20.071 (00:03.021) :: Reading  (Data ID: 0x0f08)... 
+  05:20.085 (00:03.035) :: Checking bdy/ths version
+  05:20.085 (00:03.035) :: 0x44959780 => 0x44959780     05:20.093 (00:03.043) :: - skipping
+  05:20.093 (00:03.043) :: bdy/ths version is the same, skipping
+  05:20.114 (00:03.064) :: bdy ready with UDS TP response
+  05:20.119 (00:03.069) :: * * * ths-ms.bhx succeeded.
+garage-log: "Temperature Humidity Sensor", "code 2 - already up-to-date" 
+  05:20.119 (00:03.069) :: Total download time for ths-ms.bhx: 00:03
+  05:20.140 (00:00.003) :: *********************************************************
+  05:20.156 (00:00.019) :: Updating pdm.hex 
+  05:20.156 (00:00.019) :: *********************************************************
+  05:20.156 (00:00.019) :: Turning on ACC rail for EPB/EPBM/SUN/TUNER/Pektron/TPMS/VCSEAT.
+  05:21.156 (00:01.019) :: Checking pdm/pdm version on CAN ID: 1:0x519/0[4]-3
+  05:21.539 (00:01.402) :: 19.1.0 => 19.1.0     05:21.546 (00:01.409) :: - skipping
+  05:21.547 (00:01.410) :: pdm/pdm version is the same, skipping
+  05:21.562 (00:01.425) :: pdm ready with UDS TP response
+  05:21.566 (00:01.429) :: * * * pdm.hex succeeded.
+garage-log: "Passenger Door Module", "code 2 - already up-to-date" 
+  05:21.567 (00:01.430) :: Total download time for pdm.hex: 00:01
+  05:21.791 (00:00.004) :: *********************************************************
+  05:21.791 (00:00.004) :: Updating ddm.hex 
+  05:21.791 (00:00.004) :: *********************************************************
+  05:21.791 (00:00.004) :: Turning on ACC rail for EPB/EPBM/SUN/TUNER/Pektron/TPMS/VCSEAT.
+  05:22.808 (00:01.021) :: Checking ddm/ddm version on CAN ID: 1:0x51a/0[4]-3
+  05:23.387 (00:01.600) :: 19.1.0 => 19.1.0     05:23.402 (00:01.615) :: - skipping
+  05:23.402 (00:01.615) :: ddm/ddm version is the same, skipping
+  05:23.422 (00:01.635) :: ddm ready with UDS TP response
+  05:23.425 (00:01.638) :: * * * ddm.hex succeeded.
+garage-log: "Driver Door Module", "code 2 - already up-to-date" 
+  05:23.425 (00:01.638) :: Total download time for ddm.hex: 00:01
+  05:23.669 (00:00.004) :: *********************************************************
+  05:23.669 (00:00.004) :: Updating lft.hex 
+  05:23.669 (00:00.004) :: *********************************************************
+  05:23.670 (00:00.005) :: Turning on ACC rail for EPB/EPBM/SUN/TUNER/Pektron/TPMS/VCSEAT.
+  05:24.670 (00:01.005) :: Checking lft/lft version on CAN ID: 1:0x50d/0[4]-3
+  05:24.946 (00:01.281) :: 6.0.0 => 6.0.0     05:24.953 (00:01.288) :: - skipping
+  05:24.970 (00:01.305) :: lft/lft version is the same, skipping
+  05:24.982 (00:01.317) :: lft ready with UDS TP response
+  05:24.988 (00:01.323) :: * * * lft.hex succeeded.
+garage-log: "Liftgate Controller", "code 2 - already up-to-date" 
+  05:24.988 (00:01.323) :: Total download time for lft.hex: 00:01
+  05:25.167 (00:00.004) :: *********************************************************
+  05:25.167 (00:00.004) :: Updating sun.hex 
+  05:25.167 (00:00.004) :: *********************************************************
+  05:25.168 (00:00.005) :: Turning on ACC rail for EPB/EPBM/SUN/TUNER/Pektron/TPMS/VCSEAT.
+  05:25.733 (00:00.570) :: epas3s.hex passed.
+  05:25.733 (00:00.570) :: checking epb.hex
+  05:26.168 (00:01.005) :: Checking sun/sun version on CAN ID: 1:0x51e/0[4]-3
+  05:27.168 (00:02.005) :: 7.1.0 => 7.1.0     05:27.176 (00:02.013) :: - skipping
+  05:27.176 (00:02.013) :: sun/sun version is the same, skipping
+  05:27.193 (00:02.030) :: sun ready with UDS TP response
+  05:30.211 (00:05.048) :: Opening extended diagnostic session...   05:30.224 (00:05.061) :: Success.
+  05:30.224 (00:05.061) :: Getting security access...   05:30.264 (00:05.101) :: Success.
+  05:30.264 (00:05.101) :: Starting  05:30.264 (00:05.101) ::  routine "" (Routine ID: 0x0405)... 
+  05:30.284 (00:05.121) :: Success.
+  05:30.484 (00:05.321) :: Getting results from  05:30.484 (00:05.321) ::  routine "" (Routine ID: 0x0405)... 
+  05:30.504 (00:05.341) :: Success.
+  05:30.704 (00:05.541) :: Getting results from  05:30.704 (00:05.541) ::  routine "" (Routine ID: 0x0405)... 
+  05:30.724 (00:05.561) :: Success.
+  05:30.729 (00:05.566) :: * * * sun.hex succeeded.
+garage-log: "Sunroof Controller", "code 2 - already up-to-date" 
+  05:30.729 (00:05.566) :: Total download time for sun.hex: 00:05
+  05:30.913 (00:00.004) :: *********************************************************
+  05:30.913 (00:00.004) :: Updating parkbu.hex 
+  05:30.913 (00:00.004) :: *********************************************************
+  05:30.929 (00:00.020) :: Turning on Drive rail for DI/PM/EPAS/ESP/RCM/RAD/PARK.
+  05:31.322 (00:00.413) :: epb.hex passed.
+  05:31.322 (00:00.413) :: checking epbm.hex
+  05:31.929 (00:01.020) :: Reading park version via DID 0xf180
+  05:33.929 (00:03.020) :: Reading Bootloader version (Data ID: 0xf180)... 
+  05:33.982 (00:03.073) :: Checking park/parkbu version
+  05:33.982 (00:03.073) :: "BL_010" => "BL_010"     05:33.990 (00:03.081) :: - skipping
+  05:33.990 (00:03.081) :: park/parkbu version is the same, skipping
+  05:33.994 (00:03.085) :: park ready with UDS TP response
+  05:34.055 (00:03.146) :: park bpn "????????????????????"
+  05:34.092 (00:03.183) :: park bsn "??????????????"
+  05:34.155 (00:03.246) :: park mpn "????????????????????"
+  05:34.192 (00:03.283) :: park msn "??????????????"
+  05:34.195 (00:03.286) :: BL version matched, skipping bootloader download
+  05:34.199 (00:03.290) :: * * * parkbu.hex succeeded.
+garage-log: "Park Assist Bootloader Updater", "code 2 - already up-to-date" 
+  05:34.215 (00:03.306) :: Total download time for parkbu.hex: 00:03
+  05:34.556 (00:00.004) :: *********************************************************
+  05:34.556 (00:00.004) :: Updating park.hex 
+  05:34.556 (00:00.004) :: *********************************************************
+  05:34.557 (00:00.005) :: PARK3 update
+  05:34.557 (00:00.005) :: Turning on Drive rail for DI/PM/EPAS/ESP/RCM/RAD/PARK.
+  05:35.557 (00:01.005) :: Reading park version via DID 0xf151
+  05:36.913 (00:02.361) :: epbm.hex passed.
+  05:36.913 (00:02.361) :: checking plcrly.hex
+  05:37.557 (00:03.005) :: Reading App version (Data ID: 0xf151)... 
+  05:37.565 (00:03.013) :: Checking park/park version
+  05:37.565 (00:03.013) :: 21.26.60 => 21.26.60     05:37.583 (00:03.031) :: - skipping
+  05:37.583 (00:03.031) :: park/park version is the same, skipping
+  05:37.595 (00:03.043) :: park ready with UDS TP response
+  05:37.611 (00:03.059) :: Performing hard reset of the ECU... 
+  05:40.081 (00:05.529) :: park Confirming that communication link still works...  05:40.082 (00:05.530) :: Success.
+  05:40.082 (00:05.530) :: Attempting to clear DTCs post update
+  05:44.516 (00:09.964) :: plcrly.hex passed.
+  05:44.516 (00:09.964) :: checking plcrlyPlcFw.hex
+  05:45.082 (00:10.530) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  05:45.187 (00:10.635) :: Clearing DTCs...
+  05:45.187 (00:10.635) :: park Attempting to clear DTC's...   05:45.217 (00:10.665) :: park Success.
+  05:45.217 (00:10.665) :: Success
+  05:45.222 (00:10.670) :: * * * park.hex succeeded.
+garage-log: "Park Assist", "code 2 - already up-to-date" 
+  05:45.222 (00:10.670) :: Total download time for park.hex: 00:10
+  05:48.779 (00:00.003) :: *********************************************************
+  05:48.779 (00:00.003) :: Updating ibst.bhx 
+  05:48.779 (00:00.003) :: *********************************************************
+  05:51.796 (00:03.020) :: Reading  (Data ID: 0xf180)... 
+  05:51.830 (00:03.054) :: Turning on ACC rail for EPB/EPBM/SUN/TUNER/Pektron/TPMS/VCSEAT.
+  05:52.830 (00:04.054) :: Reading ibst version via DID 0x0f00
+  05:54.830 (00:06.054) :: Reading  (Data ID: 0x0f00)... 
+  05:54.833 (00:06.057) :: Checking ibst/ibst version
+  05:54.833 (00:06.057) :: 0x2120798d => 0x2120798d     05:54.841 (00:06.065) :: - skipping
+  05:54.841 (00:06.065) :: ibst/ibst version is the same, skipping
+  05:54.847 (00:06.071) :: ibst ready with UDS TP response
+  05:54.847 (00:06.071) :: Performing hard reset of the ECU... 
+  05:56.344 (00:07.568) :: plcrlyPlcFw.hex passed.
+  05:56.344 (00:07.568) :: checking plcrlyPlcPib.hex
+  05:57.318 (00:08.542) :: ibst Confirming that communication link still works...  05:57.319 (00:08.543) :: Success.
+  05:57.319 (00:08.543) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  05:57.323 (00:08.547) :: ibst Confirmed that we are talking to Bootloader... Success.
+  05:57.343 (00:08.567) :: *ERROR* Request Out Of Range.
+  05:57.343 (00:08.567) :: ibst UDS RDBI bpn failed
+  05:57.345 (00:08.569) :: *ERROR* Request Out Of Range.
+  05:57.345 (00:08.569) :: ibst UDS RDBI bsn failed
+  05:57.347 (00:08.571) :: *ERROR* Request Out Of Range.
+  05:57.347 (00:08.571) :: ibst UDS RDBI mpn failed
+  05:57.349 (00:08.573) :: *ERROR* Request Out Of Range.
+  05:57.349 (00:08.573) :: ibst UDS RDBI msn failed
+  05:57.349 (00:08.573) :: Performing hard reset of the ECU... 
+  05:58.370 (00:09.594) :: Not clearing ibst DTCs because of peer module
+  05:58.373 (00:09.597) :: * * * ibst.bhx succeeded.
+garage-log: "Electromechanical Brake Booster, iBooster", "code 2 - already up-to-date" 
+  05:58.373 (00:09.597) :: Total download time for ibst.bhx: 00:09
+  05:59.930 (00:00.005) :: *********************************************************
+  05:59.930 (00:00.005) :: Updating ibstcal.hex 
+  05:59.930 (00:00.005) :: *********************************************************
+  06:02.905 (00:02.980) :: plcrlyPlcPib.hex passed.
+  06:02.905 (00:02.980) :: checking ptc2.hex
+  06:02.947 (00:03.022) :: Reading  (Data ID: 0xf180)... 
+  06:02.977 (00:03.052) :: Turning on ACC rail for EPB/EPBM/SUN/TUNER/Pektron/TPMS/VCSEAT.
+  06:03.977 (00:04.052) :: Reading ibst version via DID 0x0f04
+  06:05.977 (00:06.052) :: Reading  (Data ID: 0x0f04)... 
+  06:05.984 (00:06.059) :: Checking ibst/ibstcal version
+  06:05.985 (00:06.060) :: 0x2fa3ace4 => 0x2fa3ace4     06:05.993 (00:06.068) :: - skipping
+  06:05.993 (00:06.068) :: ibst/ibstcal version is the same, skipping
+  06:05.998 (00:06.073) :: ibst ready with UDS TP response
+  06:05.999 (00:06.074) :: Attempting to clear DTCs post update
+  06:07.942 (00:08.017) :: ptc2.hex passed.
+  06:07.942 (00:08.017) :: checking rccm.hex
+  06:10.999 (00:11.074) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  06:11.104 (00:11.179) :: Clearing DTCs...
+  06:11.104 (00:11.179) :: ibst Attempting to clear DTC's...   06:11.340 (00:11.415) :: ibst Success.
+  06:11.340 (00:11.415) :: Success
+  06:11.343 (00:11.418) :: * * * ibstcal.hex succeeded.
+garage-log: "Electromechanical Brake Booster Calibration, iBooster Calibration", "code 2 - already up-to-date" 
+  06:11.344 (00:11.419) :: Total download time for ibstcal.hex: 00:11
+  06:11.639 (00:00.004) :: *********************************************************
+  06:11.639 (00:00.004) :: Updating cc.hex 
+  06:11.639 (00:00.004) :: *********************************************************
+  06:13.304 (00:01.669) :: * * * cc.hex succeeded.
+  06:13.305 (00:01.670) :: Total download time for cc.hex: 00:01
+  06:13.308 (00:00.003) :: *********************************************************
+  06:13.308 (00:00.003) :: Updating cmp.hex 
+  06:13.308 (00:00.003) :: *********************************************************
+  06:13.308 (00:00.003) :: Closing contactors for CMP
+  06:13.308 (00:00.003) :: BMS contactors close request
+  06:13.326 (00:00.021) :: BMS ctrs closed
+  06:13.326 (00:00.021) :: Turning on HVAC rail for PTC[R|2]/RCCM/THC.
+  06:14.326 (00:01.021) :: Checking cmp/cmp version on CAN ID: 2:0x363/0[0]-3
+  06:15.975 (00:02.670) :: rccm.hex passed.
+  06:15.975 (00:02.670) :: checking sccm.bhx
+  06:17.623 (00:04.318) :: 0.4.15 => 0.4.15     06:17.631 (00:04.326) :: - skipping
+  06:17.631 (00:04.326) :: cmp/cmp version is the same, skipping
+  06:17.631 (00:04.326) :: cmp Attempting to clear DTC's...   06:20.634 (00:07.329) :: *ERROR* ECU Did Not Respond.
+  06:20.634 (00:07.329) :: cmp Failed.
+  06:20.637 (00:07.332) :: * * * cmp.hex succeeded.
+garage-log: "Air Conditioning Compressor", "code 2 - already up-to-date" 
+  06:20.637 (00:07.332) :: Total download time for cmp.hex: 00:07
+  06:20.782 (00:00.004) :: *********************************************************
+  06:20.782 (00:00.004) :: Updating dis2.hex 
+  06:20.782 (00:00.004) :: *********************************************************
+  06:20.798 (00:00.020) :: Turning on Drive rail for DI/PM/EPAS/ESP/RCM/RAD/PARK.
+  06:21.581 (00:00.803) :: sccm.bhx passed.
+  06:21.581 (00:00.803) :: checking tas.hex
+  06:21.799 (00:01.021) :: Checking pms/dis2 version on CAN ID: 2:0x655/13[4]-4
+  06:29.882 (00:09.104) :: tas.hex passed.
+  06:29.882 (00:09.104) :: checking tpms.hex
+  06:33.822 (00:13.044) :: ERROR: Wait for version message timeout
+  06:33.822 (00:13.044) :: 0xffffffff => 0xbb10d60e     06:33.825 (00:13.047) :: 
+  06:33.825 (00:13.047) :: pms/dis2 version is different
+  06:33.826 (00:13.048) :: pms ready with UDS TP response
+  06:33.827 (00:13.049) :: pms Attempting to clear DTC's...   06:33.827 (00:13.049) :: *ERROR* Service not supported.
+  06:33.827 (00:13.049) :: pms Failed.
+  06:33.828 (00:13.050) :: Performing hard reset of the ECU... 
+  06:36.245 (00:15.467) :: tpms.hex passed.
+  06:36.245 (00:15.467) :: checking umc.hex
+  06:36.298 (00:15.520) :: pms Confirming that communication link still works...  06:36.316 (00:15.538) :: Success.
+  06:36.316 (00:15.538) :: Opening programming session...   06:36.316 (00:15.538) :: Success.
+  06:36.316 (00:15.538) :: Getting security access...   06:36.338 (00:15.560) :: Success.
+  06:36.338 (00:15.560) :: Writing Module to program (Data ID: 0x0102)...   06:36.339 (00:15.561) :: Success.
+  06:36.339 (00:15.561) :: Starting  06:36.339 (00:15.561) ::  routine "Initialize module and erase old module code" (Routine ID: 0xff00)... 
+  06:36.347 (00:15.569) :: Success.
+  06:36.347 (00:15.569) :: Transferring data for module  06:42.811 (00:22.033) :: umc.hex passed.
+  06:42.811 (00:22.033) :: checking wc3.hex
+  06:49.715 (00:28.937) :: 
+  06:49.715 (00:28.937) :: Starting  06:49.715 (00:28.937) ::  routine "Check valid module" (Routine ID: 0x0201)... 
+  06:49.736 (00:28.958) :: Success.
+  06:49.740 (00:28.962) :: * * * dis2.hex succeeded.
+garage-log: "Front Drive Inverter", "code 1 - succeeded" 
+  06:49.740 (00:28.962) :: Total download time for dis2.hex: 00:28
+  06:49.761 (00:00.004) :: *********************************************************
+  06:49.761 (00:00.004) :: Updating efuse.hex 
+  06:49.761 (00:00.004) :: *********************************************************
+  06:49.761 (00:00.004) :: Reading efuse version via DID 0x0f00
+  06:51.762 (00:02.005) :: Reading  (Data ID: 0x0f00)... 
+  06:51.780 (00:02.023) :: Checking efuse/efuse version
+  06:51.780 (00:02.023) :: 0xf2ca6d6a => 0xf2ca6d6a     06:51.796 (00:02.039) :: - skipping
+  06:51.796 (00:02.039) :: efuse/efuse version is the same, skipping
+  06:51.800 (00:02.043) :: efuse ready with UDS TP response
+  06:51.800 (00:02.043) :: efuse Attempting to clear DTC's...   06:51.804 (00:02.047) :: *ERROR* Service not supported.
+  06:51.804 (00:02.047) :: efuse Failed.
+  06:51.804 (00:02.047) :: Performing hard reset of the ECU... 
+  06:54.274 (00:04.517) :: efuse Confirming that communication link still works...  06:54.276 (00:04.519) :: Success.
+  06:54.293 (00:04.536) :: Opening extended diagnostic session...   06:54.295 (00:04.538) :: Success.
+  06:54.295 (00:04.538) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  06:54.297 (00:04.540) :: efuse Confirmed that we are talking to Bootloader... Success.
+  06:54.336 (00:04.579) :: efuse bpn "1137418-00-E????????"
+  06:54.369 (00:04.612) :: efuse bsn "PGT20073006290"
+  06:54.416 (00:04.659) :: efuse mpn "????????????????????"
+  06:54.443 (00:04.686) :: efuse msn "??????????????"
+  06:54.450 (00:04.693) :: * * * efuse.hex succeeded.
+garage-log: "Efuse Controller", "code 2 - already up-to-date" 
+  06:54.450 (00:04.693) :: Total download time for efuse.hex: 00:04
+  06:54.802 (00:00.011) :: *********************************************************
+  06:54.802 (00:00.011) :: Updating epas3p.hex 
+  06:54.802 (00:00.011) :: *********************************************************
+  06:54.802 (00:00.011) :: Turning on Drive rail for DI/PM/EPAS/ESP/RCM/RAD/PARK.
+  06:55.819 (00:01.028) :: Reading epas3p version via DID 0x0f00
+  06:57.819 (00:03.028) :: Reading  (Data ID: 0x0f00)... 
+  06:57.834 (00:03.043) :: Checking epas3p/epas3p version
+  06:57.835 (00:03.044) :: 0x4388736c => 0x4388736c     06:57.843 (00:03.052) :: - skipping
+  06:57.843 (00:03.052) :: epas3p/epas3p version is the same, skipping
+  06:57.864 (00:03.073) :: epas3p ready with UDS TP response
+  06:57.865 (00:03.074) :: epas3p Attempting to clear DTC's...   06:57.884 (00:03.093) :: epas3p Success.
+  06:57.945 (00:03.154) :: epas3p msn "GE54929301I00190422"
+  06:57.951 (00:03.160) :: * * * epas3p.hex succeeded.
+garage-log: "Primary Electronic Power Assisted Steering", "code 2 - already up-to-date" 
+  06:57.951 (00:03.160) :: Total download time for epas3p.hex: 00:03
+  06:59.625 (00:00.004) :: *********************************************************
+  06:59.625 (00:00.004) :: Updating epas3s.hex 
+  06:59.625 (00:00.004) :: *********************************************************
+  06:59.641 (00:00.020) :: Turning on Drive rail for DI/PM/EPAS/ESP/RCM/RAD/PARK.
+  07:00.641 (00:01.020) :: Reading epas3s version via DID 0x0f00
+  07:02.641 (00:03.020) :: Reading  (Data ID: 0x0f00)... 
+  07:02.656 (00:03.035) :: Checking epas3s/epas3s version
+  07:02.656 (00:03.035) :: 0x4388736c => 0x4388736c     07:02.664 (00:03.043) :: - skipping
+  07:02.664 (00:03.043) :: epas3s/epas3s version is the same, skipping
+  07:02.676 (00:03.055) :: epas3s ready with UDS TP response
+  07:02.676 (00:03.055) :: epas3s Attempting to clear DTC's...   07:02.696 (00:03.075) :: epas3s Success.
+  07:02.756 (00:03.135) :: epas3s msn "GE54929301I00190422"
+  07:02.763 (00:03.142) :: * * * epas3s.hex succeeded.
+garage-log: "Secondary Electronic Power Assisted Steering", "code 2 - already up-to-date" 
+  07:02.763 (00:03.142) :: Total download time for epas3s.hex: 00:03
+  07:04.418 (00:00.005) :: *********************************************************
+  07:04.433 (00:00.020) :: Updating epb.hex 
+  07:04.433 (00:00.020) :: *********************************************************
+  07:04.434 (00:00.021) :: Turning on ACC rail for EPB/EPBM/SUN/TUNER/Pektron/TPMS/VCSEAT.
+  07:05.434 (00:01.021) :: Checking epb/epb version on CAN ID: 5:0x534/13[4]-4
+  07:09.020 (00:04.607) :: wc3.hex passed.
+  07:09.020 (00:04.607) :: checking wc3d.hex
+  07:09.292 (00:04.879) :: 0x97ec2a81 => 0x97ec2a81     07:09.299 (00:04.886) :: - skipping
+  07:09.299 (00:04.886) :: epb/epb version is the same, skipping
+  07:09.301 (00:04.888) :: epb ready with UDS TP response
+  07:09.302 (00:04.889) :: epb Attempting to clear DTC's...   07:09.304 (00:04.891) :: *ERROR* Service not supported.
+  07:09.304 (00:04.891) :: epb Failed.
+  07:09.304 (00:04.891) :: Performing hard reset of the ECU... 
+  07:11.774 (00:07.361) :: epb Confirming that communication link still works...  07:11.775 (00:07.362) :: Success.
+  07:11.790 (00:07.377) :: Opening extended diagnostic session...   07:11.791 (00:07.378) :: Success.
+  07:11.791 (00:07.378) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  07:11.792 (00:07.379) :: epb Confirmed that we are talking to Bootloader... Success.
+  07:11.905 (00:07.492) :: epb bpn "1014214-00-J????????"
+  07:12.000 (00:07.587) :: epb bsn "2120CN0001550?"
+  07:12.109 (00:07.696) :: epb mpn "1007618-00-J????????"
+  07:12.204 (00:07.791) :: epb msn "2120CN0001550?"
+  07:12.211 (00:07.798) :: * * * epb.hex succeeded.
+garage-log: "Electronic Park Brake", "code 2 - already up-to-date" 
+  07:12.211 (00:07.798) :: Total download time for epb.hex: 00:07
+  07:12.393 (00:00.004) :: *********************************************************
+  07:12.393 (00:00.004) :: Updating epbm.hex 
+  07:12.393 (00:00.004) :: *********************************************************
+  07:12.393 (00:00.004) :: Turning on ACC rail for EPB/EPBM/SUN/TUNER/Pektron/TPMS/VCSEAT.
+  07:13.409 (00:01.020) :: Checking epbm/epbm version on CAN ID: 5:0x537/13[4]-4
+  07:14.472 (00:02.083) :: wc3d.hex passed.
+  07:14.472 (00:02.083) :: checking ic.hex
+  07:17.273 (00:04.884) :: 0x66f50a16 => 0x66f50a16     07:17.282 (00:04.893) :: - skipping
+  07:17.282 (00:04.893) :: epbm/epbm version is the same, skipping
+  07:17.283 (00:04.894) :: epbm ready with UDS TP response
+  07:17.284 (00:04.895) :: epbm Attempting to clear DTC's...   07:17.285 (00:04.896) :: *ERROR* Service not supported.
+  07:17.285 (00:04.896) :: epbm Failed.
+  07:17.295 (00:04.906) :: * * * epbm.hex succeeded.
+garage-log: "Electronic Park Brake Monitor", "code 2 - already up-to-date" 
+  07:17.296 (00:04.907) :: Total download time for epbm.hex: 00:04
+  07:17.404 (00:00.004) :: *********************************************************
+  07:17.404 (00:00.004) :: Updating plcrly.hex 
+  07:17.404 (00:00.004) :: *********************************************************
+  07:17.421 (00:00.021) :: plcrly Attempting to clear DTC's...   07:17.423 (00:00.023) :: *ERROR* Service not supported.
+  07:17.423 (00:00.023) :: plcrly Failed.
+  07:17.423 (00:00.023) :: Performing hard reset of the ECU... 
+  07:19.893 (00:02.493) :: plcrly Confirming that communication link still works...  07:19.893 (00:02.493) :: Success.
+  07:19.893 (00:02.493) :: Opening extended diagnostic session...   07:19.895 (00:02.495) :: Success.
+  07:19.895 (00:02.495) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  07:19.896 (00:02.496) :: plcrly Confirmed that we are talking to Bootloader... Success.
+  07:19.929 (00:02.529) :: plcrly bpn "1485093-64-B????????"
+  07:19.951 (00:02.551) :: plcrly bsn "QNT200161007HC"
+  07:19.983 (00:02.583) :: plcrly mpn "1487935-00-C????????"
+  07:20.006 (00:02.606) :: plcrly msn "QNT200212003XA"
+  07:20.009 (00:02.609) :: Reading  (Data ID: 0xf040)... 
+  07:20.020 (00:02.620) :: MAC address from DID f040 is dc:44:27:16:2:eb
+  07:20.041 (00:02.641) :: Reading  (Data ID: 0xf041)... 
+  07:20.052 (00:02.652) :: MAC address from DID f041 is dc:44:27:16:2:ec
+  07:20.053 (00:02.653) :: MAC addresses are not within known bad range, not generating new set
+  07:20.053 (00:02.653) :: Checking plcrly/plcrly version on CAN ID: 2:0x53f/13[4]-4
+  07:20.074 (00:02.674) :: ic.hex passed.
+  07:20.075 (00:02.675) :: checking icfpga.hex
+  07:25.650 (00:08.250) :: 0xd38ec949 => 0xd38ec949     07:25.658 (00:08.258) :: - skipping
+  07:25.658 (00:08.258) :: plcrly/plcrly version is the same, skipping
+  07:25.661 (00:08.261) :: plcrly ready with UDS TP response
+  07:25.661 (00:08.261) :: plcrly Attempting to clear DTC's...   07:25.664 (00:08.264) :: *ERROR* Service not supported.
+  07:25.664 (00:08.264) :: plcrly Failed.
+  07:25.668 (00:08.268) :: * * * plcrly.hex succeeded.
+garage-log: "CCS Charging PLC Relay", "code 2 - already up-to-date" 
+  07:25.668 (00:08.268) :: Total download time for plcrly.hex: 00:08
+  07:26.457 (00:00.004) :: *********************************************************
+  07:26.457 (00:00.004) :: Updating plcrlyPlcFw.hex 
+  07:26.457 (00:00.004) :: *********************************************************
+  07:26.457 (00:00.004) :: Reading plcrly version via DID 0x0f02
+  07:27.233 (00:00.780) :: icfpga.hex passed.
+  07:27.233 (00:00.780) :: checking sec.hex
+  07:28.457 (00:02.004) :: Reading  (Data ID: 0x0f02)... 
+  07:28.459 (00:02.006) :: Checking plcrly/plcrlyPlcFw version
+  07:28.459 (00:02.006) :: 0xbe0a291a => 0xbe0a291a     07:28.467 (00:02.014) :: - skipping
+  07:28.467 (00:02.014) :: plcrly/plcrlyPlcFw version is the same, skipping
+  07:28.471 (00:02.018) :: plcrly ready with UDS TP response
+  07:28.475 (00:02.022) :: * * * plcrlyPlcFw.hex succeeded.
+garage-log: "CCS Charging PLC Relay Modem", "code 2 - already up-to-date" 
+  07:28.475 (00:02.022) :: Total download time for plcrlyPlcFw.hex: 00:02
+  07:29.799 (00:00.004) :: *********************************************************
+  07:29.815 (00:00.020) :: Updating plcrlyPlcPib.hex 
+  07:29.815 (00:00.020) :: *********************************************************
+  07:29.816 (00:00.021) :: Reading plcrly version via DID 0x0f01
+  07:31.816 (00:02.021) :: Reading  (Data ID: 0x0f01)... 
+  07:31.818 (00:02.023) :: Checking plcrly/plcrlyPlcPib version
+  07:31.818 (00:02.023) :: 0x4a17a44e => 0x4a17a44e     07:31.827 (00:02.032) :: - skipping
+  07:31.827 (00:02.032) :: plcrly/plcrlyPlcPib version is the same, skipping
+  07:31.830 (00:02.035) :: plcrly ready with UDS TP response
+  07:31.834 (00:02.039) :: * * * plcrlyPlcPib.hex succeeded.
+garage-log: "CCS Charging PLC Relay Modem Configuration Data", "code 2 - already up-to-date" 
+  07:31.834 (00:02.039) :: Total download time for plcrlyPlcPib.hex: 00:02
+  07:31.861 (00:00.004) :: *********************************************************
+  07:31.861 (00:00.004) :: Updating ptc2.hex 
+  07:31.861 (00:00.004) :: *********************************************************
+  07:31.878 (00:00.021) :: Turning on HVAC rail for PTC[R|2]/RCCM/THC.
+  07:32.878 (00:01.021) :: Reading ptc version via DID 0x0f00
+  07:34.839 (00:02.982) :: sec.hex passed.
+  07:34.839 (00:02.982) :: checking dhrp.hex
+  07:36.878 (00:05.021) :: Reading  (Data ID: 0x0f00)... 
+  07:36.881 (00:05.024) :: Checking ptc/ptc version
+  07:36.881 (00:05.024) :: 0x7924453d => 0x7924453d     07:36.895 (00:05.038) :: - skipping
+  07:36.895 (00:05.038) :: ptc/ptc version is the same, skipping
+  07:36.897 (00:05.040) :: ptc ready with UDS TP response
+  07:36.901 (00:05.044) :: * * * ptc2.hex succeeded.
+garage-log: "Positive Temperature Coefficient Heater", "code 2 - already up-to-date" 
+  07:36.901 (00:05.044) :: Total download time for ptc2.hex: 00:05
+  07:36.944 (00:00.003) :: *********************************************************
+  07:36.944 (00:00.003) :: Updating rccm.hex 
+  07:36.944 (00:00.003) :: *********************************************************
+  07:36.961 (00:00.020) :: Turning on HVAC rail for PTC[R|2]/RCCM/THC.
+  07:37.961 (00:01.020) :: Checking rccm/rccm version on CAN ID: 3:0x607/0[0]-1
+  07:37.961 (00:01.020) :: 71 => 71     07:37.969 (00:01.028) :: - skipping
+  07:37.969 (00:01.028) :: rccm/rccm version is the same, skipping
+  07:40.225 (00:03.284) :: dhrp.hex passed.
+  07:40.225 (00:03.284) :: checking dhfp.hex
+  07:40.969 (00:04.028) :: 
+*ERROR* UDS node/module 0: Tester Present service failed with error: ECU Did Not Respond.
+  07:40.980 (00:04.039) :: rccm ready with UDS TP response
+  07:40.985 (00:04.044) :: * * * rccm.hex succeeded.
+garage-log: "Remote Climate Control Module", "code 2 - already up-to-date" 
+  07:40.985 (00:04.044) :: Total download time for rccm.hex: 00:04
+  07:41.306 (00:00.005) :: *********************************************************
+  07:41.306 (00:00.005) :: Updating sccm.bhx 
+  07:41.306 (00:00.005) :: *********************************************************
+  07:41.321 (00:00.020) :: Turning on ACC rail for EPB/EPBM/SUN/TUNER/Pektron/TPMS/VCSEAT.
+  07:42.321 (00:01.020) :: Reading sccm version via DID 0xf151
+  07:44.321 (00:03.020) :: Reading SW Version (Data ID: 0xf151)... 
+  07:44.325 (00:03.024) :: Checking sccm/sccm version
+  07:44.325 (00:03.024) :: 15.11.0 => 15.11.0     07:44.333 (00:03.032) :: - skipping
+  07:44.333 (00:03.032) :: sccm/sccm version is the same, skipping
+  07:44.355 (00:03.054) :: sccm ready with UDS TP response
+  07:44.359 (00:03.058) :: * * * sccm.bhx succeeded.
+garage-log: "Steering Column Control Module", "code 2 - already up-to-date" 
+  07:44.359 (00:03.058) :: Total download time for sccm.bhx: 00:03
+  07:44.517 (00:00.004) :: *********************************************************
+  07:44.517 (00:00.004) :: Updating tas.hex 
+  07:44.517 (00:00.004) :: *********************************************************
+  07:44.517 (00:00.004) :: Checking tas/tas version on CAN ID: 5:0x51b/13[4]-4
+  07:46.119 (00:01.606) :: dhfp.hex passed.
+  07:46.119 (00:01.606) :: checking dhrd.hex
+  07:48.865 (00:04.352) :: 0x1576ab23 => 0x1576ab23     07:48.873 (00:04.360) :: - skipping
+  07:48.873 (00:04.360) :: tas/tas version is the same, skipping
+  07:48.876 (00:04.363) :: tas ready with UDS TP response
+  07:48.876 (00:04.363) :: tas Attempting to clear DTC's...   07:48.879 (00:04.366) :: *ERROR* Service not supported.
+  07:48.879 (00:04.366) :: tas Failed.
+  07:48.879 (00:04.366) :: Performing hard reset of the ECU... 
+  07:51.349 (00:06.836) :: tas Confirming that communication link still works...  07:51.349 (00:06.836) :: Success.
+  07:51.349 (00:06.836) :: Opening extended diagnostic session...   07:51.350 (00:06.837) :: Success.
+  07:51.350 (00:06.837) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  07:51.351 (00:06.838) :: tas Confirmed that we are talking to Bootloader... Success.
+  07:51.384 (00:06.871) :: tas bpn "1449878-00-C????????"
+  07:51.422 (00:06.909) :: tas bsn "0320CI0014876?"
+  07:51.455 (00:06.942) :: tas mpn "1134794-00-D????????"
+  07:51.478 (00:06.965) :: tas msn "ADU20073C00033"
+  07:51.483 (00:06.970) :: * * * tas.hex succeeded.
+garage-log: "Tesla Air Suspension", "code 2 - already up-to-date" 
+  07:51.483 (00:06.970) :: Total download time for tas.hex: 00:06
+  07:52.437 (00:00.004) :: *********************************************************
+  07:52.437 (00:00.004) :: Updating tpms.hex 
+  07:52.437 (00:00.004) :: *********************************************************
+  07:52.437 (00:00.004) :: Turning on ACC rail for EPB/EPBM/SUN/TUNER/Pektron/TPMS/VCSEAT.
+  07:52.569 (00:00.136) :: dhrd.hex passed.
+  07:52.569 (00:00.136) :: checking dhfd.hex
+  07:53.437 (00:01.004) :: Reading tpms version via DID 0x0f00
+  07:55.437 (00:03.004) :: Reading  (Data ID: 0x0f00)... 
+  07:55.442 (00:03.009) :: Checking tpms/tpms version
+  07:55.442 (00:03.009) :: 0xdd7eaefa => 0xdd7eaefa     07:55.472 (00:03.039) :: - skipping
+  07:55.473 (00:03.040) :: tpms/tpms version is the same, skipping
+  07:55.482 (00:03.049) :: tpms ready with UDS TP response
+  07:55.483 (00:03.050) :: tpms Attempting to clear DTC's...   07:55.568 (00:03.135) :: tpms Success.
+  07:55.571 (00:03.138) :: * * * tpms.hex succeeded.
+garage-log: "Tire Pressure Monitoring System", "code 2 - already up-to-date" 
+  07:55.571 (00:03.138) :: Total download time for tpms.hex: 00:03
+  07:55.906 (00:00.004) :: *********************************************************
+  07:55.906 (00:00.004) :: Updating umc.hex 
+  07:55.906 (00:00.004) :: *********************************************************
+  07:56.374 (00:00.472) :: * * * umc.hex succeeded.
+  07:56.374 (00:00.472) :: Total download time for umc.hex: 00:00
+  07:56.377 (00:00.003) :: *********************************************************
+  07:56.377 (00:00.003) :: Updating wc3.hex 
+  07:56.377 (00:00.003) :: *********************************************************
+  07:56.402 (00:00.028) :: * * * wc3.hex succeeded.
+  07:56.402 (00:00.028) :: Total download time for wc3.hex: 00:00
+  08:02.359 (00:00.004) :: *********************************************************
+  08:02.359 (00:00.004) :: Updating wc3d.hex 
+  08:02.359 (00:00.004) :: *********************************************************
+  08:02.362 (00:00.007) :: * * * wc3d.hex succeeded.
+  08:02.362 (00:00.007) :: Total download time for wc3d.hex: 00:00
+  08:02.366 (00:00.004) :: *********************************************************
+  08:02.366 (00:00.004) :: Updating ic.hex 
+  08:02.366 (00:00.004) :: *********************************************************
+  08:02.366 (00:00.004) :: Turning on IC
+  08:02.566 (00:00.204) :: Checking ic/ic version on CAN ID: 5:0x32c/13[4]-4
+  08:03.187 (00:00.825) :: 0x864fd57e => 0x864fd57e     08:03.194 (00:00.832) :: - skipping
+  08:03.194 (00:00.832) :: ic/ic version is the same, skipping
+  08:03.216 (00:00.854) :: ic ready with UDS TP response
+  08:03.217 (00:00.855) :: ic Attempting to clear DTC's...   08:03.226 (00:00.864) :: *ERROR* Service not supported.
+  08:03.227 (00:00.865) :: ic Failed.
+  08:03.227 (00:00.865) :: Performing hard reset of the ECU... 
+  08:04.814 (00:02.452) :: dhfd.hex passed.
+  08:04.814 (00:02.452) :: checking rcm.hex
+  08:05.697 (00:03.335) :: ic Confirming that communication link still works...  08:05.698 (00:03.336) :: Success.
+  08:05.698 (00:03.336) :: Opening extended diagnostic session...   08:05.700 (00:03.338) :: Success.
+  08:05.700 (00:03.338) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  08:05.700 (00:03.338) :: ic Confirmed that we are talking to Bootloader... Success.
+  08:05.806 (00:03.444) :: ic bpn "1451683-00-D????????"
+  08:05.894 (00:03.532) :: ic bsn "0620AL0000334?"
+  08:05.996 (00:03.634) :: ic mpn "????????????????????"
+  08:06.084 (00:03.722) :: ic msn "??????????????"
+  08:06.108 (00:03.746) :: * * * ic.hex succeeded.
+garage-log: "Instrument Cluster", "code 2 - already up-to-date" 
+  08:06.108 (00:03.746) :: Total download time for ic.hex: 00:03
+  08:06.159 (00:00.003) :: *********************************************************
+  08:06.159 (00:00.003) :: Updating icfpga.hex 
+  08:06.159 (00:00.003) :: *********************************************************
+  08:06.159 (00:00.003) :: Turning on IC
+  08:09.359 (00:03.203) :: Checking ic/icfpga version on CAN ID: 5:0x32c/16[2]-1
+  08:09.563 (00:03.407) :: 6 => 6     08:09.572 (00:03.416) :: - skipping
+  08:09.572 (00:03.416) :: ic/icfpga version is the same, skipping
+  08:09.573 (00:03.417) :: ic ready with UDS TP response
+  08:09.577 (00:03.421) :: * * * icfpga.hex succeeded.
+garage-log: "Instrument Cluster FPGA", "code 2 - already up-to-date" 
+  08:09.578 (00:03.422) :: Total download time for icfpga.hex: 00:03
+  08:09.882 (00:00.004) :: *********************************************************
+  08:09.898 (00:00.020) :: Updating sec.hex 
+  08:09.898 (00:00.020) :: *********************************************************
+  08:12.898 (00:03.020) :: Opening extended diagnostic session...   08:12.920 (00:03.042) :: Success.
+  08:12.920 (00:03.042) :: Getting security access...   08:12.962 (00:03.084) :: Success.
+  08:12.962 (00:03.084) :: Starting  08:12.962 (00:03.084) ::  routine "" (Routine ID: 0x0405)... 
+  08:12.989 (00:03.111) :: Success.
+  08:13.189 (00:03.311) :: Getting results from  08:13.189 (00:03.311) ::  routine "" (Routine ID: 0x0405)... 
+  08:13.210 (00:03.332) :: Success.
+  08:13.410 (00:03.532) :: Getting results from  08:13.410 (00:03.532) ::  routine "" (Routine ID: 0x0405)... 
+  08:13.430 (00:03.552) :: Success.
+  08:13.430 (00:03.552) :: Turning on ACC rail for EPB/EPBM/SUN/TUNER/Pektron/TPMS/VCSEAT.
+  08:14.430 (00:04.552) :: Checking sec/sec version on CAN ID: 1:0x523/0[4]-3
+  08:14.688 (00:04.810) :: 28.0.0 => 28.0.0     08:14.712 (00:04.834) :: - skipping
+  08:14.712 (00:04.834) :: sec/sec version is the same, skipping
+  08:14.730 (00:04.852) :: sec ready with UDS TP response
+  08:14.734 (00:04.856) :: * * * sec.hex succeeded.
+garage-log: "Security Controller", "code 2 - already up-to-date" 
+  08:14.734 (00:04.856) :: Total download time for sec.hex: 00:04
+  08:15.083 (00:00.004) :: *********************************************************
+  08:15.084 (00:00.005) :: Updating dhrp.hex 
+  08:15.084 (00:00.005) :: *********************************************************
+  08:15.084 (00:00.005) :: Checking dhrp/dhrp version on CAN ID: 1:0x239/0[2]-2
+  08:15.084 (00:00.005) :: 237.112 => 237.112     08:15.091 (00:00.012) :: - skipping
+  08:15.091 (00:00.012) :: dhrp/dhrp version is the same, skipping
+  08:15.091 (00:00.012) :: dhrp: version 237.112 and hwid 2 saved
+  08:15.091 (00:00.012) :: hwid from version message 2
+  08:15.092 (00:00.013) :: dhrp hwid "2"
+  08:15.107 (00:00.028) :: Handle 0x01 (dhrp) present DH 0x01, HND 0x00, hwid 0
+  08:15.124 (00:00.045) :: Requesting DH reset to bootloader
+  08:15.125 (00:00.046) :: Performing hard reset of the ECU... 
+  08:15.155 (00:00.076) :: Sending Tester Present (with no response required)...
+  08:15.285 (00:00.206) :: Sending Tester Present (with no response required)...
+  08:15.415 (00:00.336) :: Sending Tester Present (with no response required)...
+  08:15.545 (00:00.466) :: Sending Tester Present (with no response required)...
+  08:15.675 (00:00.596) :: Sending Tester Present (with no response required)...
+  08:15.805 (00:00.726) :: Sending Tester Present (with no response required)...
+  08:15.935 (00:00.856) :: Sending Tester Present (with no response required)...
+  08:16.065 (00:00.986) :: Sending Tester Present (with no response required)...
+  08:16.154 (00:01.075) :: rcm.hex passed.
+  08:16.154 (00:01.075) :: checking rcmcal.hex
+  08:16.195 (00:01.116) :: Sending Tester Present (with no response required)...
+  08:16.341 (00:01.262) :: Sending Tester Present (with no response required)...
+  08:16.471 (00:01.392) :: Sending Tester Present (with no response required)...
+  08:16.601 (00:01.522) :: Sending Tester Present (with no response required)...
+  08:16.731 (00:01.652) :: Sending Tester Present (with no response required)...
+  08:16.861 (00:01.782) :: Sending Tester Present (with no response required)...
+  08:16.991 (00:01.912) :: Sending Tester Present (with no response required)...
+  08:17.121 (00:02.042) :: Sending Tester Present (with no response required)...
+  08:17.251 (00:02.172) :: Sending Tester Present (with no response required)...
+  08:17.282 (00:02.203) :: Reading Board part number (Data ID: 0xf012)... 
+  08:17.512 (00:02.433) :: Did not receive a response.
+  08:17.512 (00:02.433) :: Service failed with error code: (hex): 00 00 00 00 00 00 
+  08:17.512 (00:02.433) :: dhrp LIN S12 RDBI bpn failed
+  08:17.512 (00:02.433) :: Reading Board serial number (Data ID: 0xf013)... 
+  08:17.759 (00:02.680) :: Did not receive a response.
+  08:17.759 (00:02.680) :: Service failed with error code: (hex): 00 00 00 00 00 00 
+  08:17.759 (00:02.680) :: dhrp LIN S12 RDBI bsn failed
+  08:17.759 (00:02.680) :: Reading Package part number (Data ID: 0xf014)... 
+  08:17.989 (00:02.910) :: Did not receive a response.
+  08:17.989 (00:02.910) :: Service failed with error code: (hex): 00 00 00 00 00 00 
+  08:17.989 (00:02.910) :: dhrp LIN S12 RDBI mpn failed
+  08:17.989 (00:02.910) :: Reading Package serial number (Data ID: 0xf015)... 
+  08:18.219 (00:03.140) :: Did not receive a response.
+  08:18.219 (00:03.140) :: Service failed with error code: (hex): 00 00 00 00 00 00 
+  08:18.219 (00:03.140) :: dhrp LIN S12 RDBI msn failed
+  08:18.219 (00:03.140) :: Reading Bootloader version (Data ID: 0xf180)... 
+  08:18.460 (00:03.381) :: Bootloader Version Information
+  08:18.460 (00:03.381) :: Component ID: 0x3e
+  08:18.460 (00:03.381) :: PCBA ID: 2
+  08:18.477 (00:03.398) :: Assembly ID: 1
+  08:18.477 (00:03.398) :: Usage ID: 0
+  08:18.477 (00:03.398) :: Firmware Type:   08:18.477 (00:03.398) :: Bootloader
+  08:18.477 (00:03.398) :: GIT revision 0x612c96ae2b63e118
+  08:18.477 (00:03.398) :: Build configuration 0x3
+  08:18.481 (00:03.402) :: postDownload: dhrp exit state HANDLE_DL_FRONT_PASSENGER (1), handles DH 0x01, HND 0x00
+  08:18.484 (00:03.405) :: * * * dhrp.hex succeeded.
+garage-log: "Rear Passenger Door Handle", "code 2 - already up-to-date" 
+  08:18.484 (00:03.405) :: Total download time for dhrp.hex: 00:03
+  08:18.543 (00:00.005) :: *********************************************************
+  08:18.543 (00:00.005) :: Updating dhfp.hex 
+  08:18.543 (00:00.005) :: *********************************************************
+  08:18.543 (00:00.005) :: Checking dhfp/dhfp version on CAN ID: 1:0x229/0[2]-2
+  08:20.551 (00:02.013) :: 237.112 => 237.112     08:20.559 (00:02.021) :: - skipping
+  08:20.559 (00:02.021) :: dhfp/dhfp version is the same, skipping
+  08:20.575 (00:02.037) :: dhfp: version 237.112 and hwid 2 saved
+  08:20.575 (00:02.037) :: hwid from version message 2
+  08:20.576 (00:02.038) :: dhfp hwid "2"
+  08:20.579 (00:02.041) :: Handle 0x02 (dhfp) present DH 0x03, HND 0x00, hwid 0
+  08:20.579 (00:02.041) :: Requesting DH reset to bootloader
+  08:20.579 (00:02.041) :: Performing hard reset of the ECU... 
+  08:20.609 (00:02.071) :: Sending Tester Present (with no response required)...
+  08:20.739 (00:02.201) :: Sending Tester Present (with no response required)...
+  08:20.869 (00:02.331) :: Sending Tester Present (with no response required)...
+  08:20.999 (00:02.461) :: Sending Tester Present (with no response required)...
+  08:21.129 (00:02.591) :: Sending Tester Present (with no response required)...
+  08:21.259 (00:02.721) :: Sending Tester Present (with no response required)...
+  08:21.389 (00:02.851) :: Sending Tester Present (with no response required)...
+  08:21.519 (00:02.981) :: Sending Tester Present (with no response required)...
+  08:21.666 (00:03.128) :: Sending Tester Present (with no response required)...
+  08:21.796 (00:03.258) :: Sending Tester Present (with no response required)...
+  08:21.917 (00:03.379) :: rcmcal.hex passed.
+  08:21.917 (00:03.379) :: Signature verification complete
+  08:21.926 (00:03.388) :: Sending Tester Present (with no response required)...
+  08:22.056 (00:03.518) :: Sending Tester Present (with no response required)...
+  08:22.186 (00:03.648) :: Sending Tester Present (with no response required)...
+  08:22.316 (00:03.778) :: Sending Tester Present (with no response required)...
+  08:22.446 (00:03.908) :: Sending Tester Present (with no response required)...
+  08:22.576 (00:04.038) :: Sending Tester Present (with no response required)...
+  08:22.706 (00:04.168) :: Sending Tester Present (with no response required)...
+  08:22.736 (00:04.198) :: Reading Board part number (Data ID: 0xf012)... 
+  08:22.967 (00:04.429) :: Did not receive a response.
+  08:22.983 (00:04.445) :: Service failed with error code: (hex): 00 00 00 00 00 00 
+  08:22.983 (00:04.445) :: dhfp LIN S12 RDBI bpn failed
+  08:22.983 (00:04.445) :: Reading Board serial number (Data ID: 0xf013)... 
+  08:23.213 (00:04.675) :: Did not receive a response.
+  08:23.213 (00:04.675) :: Service failed with error code: (hex): 00 00 00 00 00 00 
+  08:23.213 (00:04.675) :: dhfp LIN S12 RDBI bsn failed
+  08:23.213 (00:04.675) :: Reading Package part number (Data ID: 0xf014)... 
+  08:23.444 (00:04.906) :: Did not receive a response.
+  08:23.444 (00:04.906) :: Service failed with error code: (hex): 00 00 00 00 00 00 
+  08:23.444 (00:04.906) :: dhfp LIN S12 RDBI mpn failed
+  08:23.444 (00:04.906) :: Reading Package serial number (Data ID: 0xf015)... 
+  08:23.674 (00:05.136) :: Did not receive a response.
+  08:23.674 (00:05.136) :: Service failed with error code: (hex): 00 00 00 00 00 00 
+  08:23.674 (00:05.136) :: dhfp LIN S12 RDBI msn failed
+  08:23.674 (00:05.136) :: Reading Bootloader version (Data ID: 0xf180)... 
+  08:23.931 (00:05.393) :: Bootloader Version Information
+  08:23.932 (00:05.394) :: Component ID: 0x3e
+  08:23.932 (00:05.394) :: PCBA ID: 2
+  08:23.932 (00:05.394) :: Assembly ID: 1
+  08:23.932 (00:05.394) :: Usage ID: 0
+  08:23.932 (00:05.394) :: Firmware Type:   08:23.932 (00:05.394) :: Bootloader
+  08:23.932 (00:05.394) :: GIT revision 0x612c96ae2b63e118
+  08:23.932 (00:05.394) :: Build configuration 0x3
+  08:23.935 (00:05.397) :: postDownload: dhfp exit state HANDLE_DL_REAR_DRIVER (2), handles DH 0x03, HND 0x00
+  08:23.940 (00:05.402) :: * * * dhfp.hex succeeded.
+garage-log: "Front Passenger Door Handle", "code 2 - already up-to-date" 
+  08:23.940 (00:05.402) :: Total download time for dhfp.hex: 00:05
+  08:23.986 (00:00.004) :: *********************************************************
+  08:23.986 (00:00.004) :: Updating dhrd.hex 
+  08:23.986 (00:00.004) :: *********************************************************
+  08:23.986 (00:00.004) :: Checking dhrd/dhrd version on CAN ID: 1:0x23a/0[2]-2
+  08:24.009 (00:00.027) :: 237.112 => 237.112     08:24.018 (00:00.036) :: - skipping
+  08:24.018 (00:00.036) :: dhrd/dhrd version is the same, skipping
+  08:24.018 (00:00.036) :: dhrd: version 237.112 and hwid 2 saved
+  08:24.018 (00:00.036) :: hwid from version message 2
+  08:24.019 (00:00.037) :: dhrd hwid "2"
+  08:24.021 (00:00.039) :: Handle 0x04 (dhrd) present DH 0x07, HND 0x00, hwid 0
+  08:24.021 (00:00.039) :: Requesting DH reset to bootloader
+  08:24.021 (00:00.039) :: Performing hard reset of the ECU... 
+  08:24.051 (00:00.069) :: Sending Tester Present (with no response required)...
+  08:24.181 (00:00.199) :: Sending Tester Present (with no response required)...
+  08:24.311 (00:00.329) :: Sending Tester Present (with no response required)...
+  08:24.441 (00:00.459) :: Sending Tester Present (with no response required)...
+  08:24.571 (00:00.589) :: Sending Tester Present (with no response required)...
+  08:24.701 (00:00.719) :: Sending Tester Present (with no response required)...
+  08:24.848 (00:00.866) :: Sending Tester Present (with no response required)...
+  08:24.978 (00:00.996) :: Sending Tester Present (with no response required)...
+  08:25.108 (00:01.126) :: Sending Tester Present (with no response required)...
+  08:25.238 (00:01.256) :: Sending Tester Present (with no response required)...
+  08:25.368 (00:01.386) :: Sending Tester Present (with no response required)...
+  08:25.498 (00:01.516) :: Sending Tester Present (with no response required)...
+  08:25.628 (00:01.646) :: Sending Tester Present (with no response required)...
+  08:25.758 (00:01.776) :: Sending Tester Present (with no response required)...
+  08:25.888 (00:01.906) :: Sending Tester Present (with no response required)...
+  08:26.018 (00:02.036) :: Sending Tester Present (with no response required)...
+  08:26.148 (00:02.166) :: Sending Tester Present (with no response required)...
+  08:26.179 (00:02.197) :: Reading Board part number (Data ID: 0xf012)... 
+  08:26.424 (00:02.442) :: Did not receive a response.
+  08:26.424 (00:02.442) :: Service failed with error code: (hex): 00 00 00 00 00 00 
+  08:26.424 (00:02.442) :: dhrd LIN S12 RDBI bpn failed
+  08:26.424 (00:02.442) :: Reading Board serial number (Data ID: 0xf013)... 
+  08:26.654 (00:02.672) :: Did not receive a response.
+  08:26.654 (00:02.672) :: Service failed with error code: (hex): 00 00 00 00 00 00 
+  08:26.654 (00:02.672) :: dhrd LIN S12 RDBI bsn failed
+  08:26.654 (00:02.672) :: Reading Package part number (Data ID: 0xf014)... 
+  08:26.884 (00:02.902) :: Did not receive a response.
+  08:26.884 (00:02.902) :: Service failed with error code: (hex): 00 00 00 00 00 00 
+  08:26.884 (00:02.902) :: dhrd LIN S12 RDBI mpn failed
+  08:26.884 (00:02.902) :: Reading Package serial number (Data ID: 0xf015)... 
+  08:27.114 (00:03.132) :: Did not receive a response.
+  08:27.114 (00:03.132) :: Service failed with error code: (hex): 00 00 00 00 00 00 
+  08:27.130 (00:03.148) :: dhrd LIN S12 RDBI msn failed
+  08:27.130 (00:03.148) :: Reading Bootloader version (Data ID: 0xf180)... 
+  08:27.373 (00:03.391) :: Bootloader Version Information
+  08:27.374 (00:03.392) :: Component ID: 0x3e
+  08:27.374 (00:03.392) :: PCBA ID: 2
+  08:27.374 (00:03.392) :: Assembly ID: 1
+  08:27.374 (00:03.392) :: Usage ID: 0
+  08:27.374 (00:03.392) :: Firmware Type:   08:27.374 (00:03.392) :: Bootloader
+  08:27.374 (00:03.392) :: GIT revision 0x612c96ae2b63e118
+  08:27.374 (00:03.392) :: Build configuration 0x3
+  08:27.377 (00:03.395) :: postDownload: dhrd exit state HANDLE_DL_FRONT_DRIVER (3), handles DH 0x07, HND 0x00
+  08:27.380 (00:03.398) :: * * * dhrd.hex succeeded.
+garage-log: "Rear Driver Door Handle", "code 2 - already up-to-date" 
+  08:27.381 (00:03.399) :: Total download time for dhrd.hex: 00:03
+  08:27.445 (00:00.005) :: *********************************************************
+  08:27.445 (00:00.005) :: Updating dhfd.hex 
+  08:27.462 (00:00.022) :: *********************************************************
+  08:27.462 (00:00.022) :: Checking dhfd/dhfd version on CAN ID: 1:0x22a/0[2]-2
+  08:29.486 (00:02.046) :: 237.112 => 237.112     08:29.494 (00:02.054) :: - skipping
+  08:29.494 (00:02.054) :: dhfd/dhfd version is the same, skipping
+  08:29.494 (00:02.054) :: dhfd: version 237.112 and hwid 2 saved
+  08:29.494 (00:02.054) :: hwid from version message 2
+  08:29.495 (00:02.055) :: dhfd hwid "2"
+  08:29.497 (00:02.057) :: Handle 0x08 (dhfd) present DH 0x0f, HND 0x00, hwid 0
+  08:29.497 (00:02.057) :: Requesting DH reset to bootloader
+  08:29.497 (00:02.057) :: Performing hard reset of the ECU... 
+  08:29.527 (00:02.087) :: Sending Tester Present (with no response required)...
+  08:29.657 (00:02.217) :: Sending Tester Present (with no response required)...
+  08:29.787 (00:02.347) :: Sending Tester Present (with no response required)...
+  08:29.917 (00:02.477) :: Sending Tester Present (with no response required)...
+  08:30.064 (00:02.624) :: Sending Tester Present (with no response required)...
+  08:30.194 (00:02.754) :: Sending Tester Present (with no response required)...
+  08:30.324 (00:02.884) :: Sending Tester Present (with no response required)...
+  08:30.454 (00:03.014) :: Sending Tester Present (with no response required)...
+  08:30.584 (00:03.144) :: Sending Tester Present (with no response required)...
+  08:30.714 (00:03.274) :: Sending Tester Present (with no response required)...
+  08:30.844 (00:03.404) :: Sending Tester Present (with no response required)...
+  08:30.974 (00:03.534) :: Sending Tester Present (with no response required)...
+  08:31.104 (00:03.664) :: Sending Tester Present (with no response required)...
+  08:31.234 (00:03.794) :: Sending Tester Present (with no response required)...
+  08:31.364 (00:03.924) :: Sending Tester Present (with no response required)...
+  08:31.494 (00:04.054) :: Sending Tester Present (with no response required)...
+  08:31.542 (00:04.102) :: Reading Board part number (Data ID: 0xf012)... 
+  08:31.775 (00:04.335) :: dhfd bpn "1134222-00-C????????"
+  08:31.775 (00:04.335) :: Reading Board serial number (Data ID: 0xf013)... 
+  08:31.955 (00:04.515) :: dhfd bsn "2120D80002283?"
+  08:31.955 (00:04.515) :: Reading Package part number (Data ID: 0xf014)... 
+  08:32.195 (00:04.755) :: dhfd mpn "1069651-00-D????????"
+  08:32.195 (00:04.755) :: Reading Package serial number (Data ID: 0xf015)... 
+  08:32.375 (00:04.935) :: dhfd msn "2120DN0000610?"
+  08:32.376 (00:04.936) :: Reading Bootloader version (Data ID: 0xf180)... 
+  08:32.615 (00:05.175) :: Bootloader Version Information
+  08:32.615 (00:05.175) :: Component ID: 0x3e
+  08:32.615 (00:05.175) :: PCBA ID: 2
+  08:32.615 (00:05.175) :: Assembly ID: 1
+  08:32.615 (00:05.175) :: Usage ID: 0
+  08:32.615 (00:05.175) :: Firmware Type:   08:32.615 (00:05.175) :: Bootloader
+  08:32.615 (00:05.175) :: GIT revision 0x612c96ae2b63e118
+  08:32.631 (00:05.191) :: Build configuration 0x3
+  08:32.634 (00:05.194) :: postDownload: dhfd exit state HANDLE_DL_LAST (4), handles DH 0x0f, HND 0x00
+  08:32.637 (00:05.197) :: * * * dhfd.hex succeeded.
+garage-log: "Front Driver Door Handle", "code 2 - already up-to-date" 
+  08:32.637 (00:05.197) :: Total download time for dhfd.hex: 00:05
+  08:32.695 (00:00.004) :: *********************************************************
+  08:32.695 (00:00.004) :: Updating rcm.hex 
+  08:32.695 (00:00.004) :: *********************************************************
+  08:32.695 (00:00.004) :: Turning on Drive rail for DI/PM/EPAS/ESP/RCM/RAD/PARK.
+  08:35.695 (00:03.004) :: Reading  (Data ID: 0xf100)... 
+  08:39.140 (00:06.449) :: Reading  (Data ID: 0xf101)... 
+  08:39.344 (00:06.653) :: Turning on Drive rail for DI/PM/EPAS/ESP/RCM/RAD/PARK.
+  08:40.344 (00:07.653) :: Reading rcm version via DID 0x0f00
+  08:42.344 (00:09.653) :: Reading  (Data ID: 0x0f00)... 
+  08:42.350 (00:09.659) :: Checking rcm/rcm version
+  08:42.368 (00:09.677) :: 0x56af0b0d => 0x56af0b0d     08:42.383 (00:09.692) :: - skipping
+  08:42.384 (00:09.693) :: rcm/rcm version is the same, skipping
+  08:42.390 (00:09.699) :: rcm ready with UDS TP response
+  08:42.390 (00:09.699) :: rcm Attempting to clear DTC's...   08:48.523 (00:15.832) :: rcm Success.
+  08:48.524 (00:15.833) :: Performing hard reset of the ECU... 
+  08:53.554 (00:20.863) :: rcm Confirming that communication link still works...  08:53.555 (00:20.864) :: Success.
+  08:53.555 (00:20.864) :: Reading Component and firmware type (Data ID: 0x0101)... 
+  08:53.558 (00:20.867) :: rcm Confirmed that we are talking to Bootloader... Success.
+  08:53.610 (00:20.919) :: rcm bpn "????????????????????"
+  08:53.646 (00:20.955) :: *ERROR* Conditions Not Supported.
+  08:53.646 (00:20.955) :: rcm UDS RDBI bsn failed
+  08:53.699 (00:21.008) :: rcm mpn "????????????????????"
+  08:53.733 (00:21.042) :: *ERROR* Conditions Not Supported.
+  08:53.733 (00:21.042) :: rcm UDS RDBI msn failed
+  08:53.753 (00:21.062) :: Performing hard reset of the ECU... 
+  08:54.773 (00:22.082) :: Reading  (Data ID: 0xf100)... 
+  08:58.681 (00:25.990) :: Reading  (Data ID: 0xf101)... 
+  08:58.911 (00:26.220) :: RCM : 2 of 899 max flash writes
+  08:58.915 (00:26.224) :: * * * rcm.hex succeeded.
+garage-log: "Restraint Control Module", "code 2 - already up-to-date" 
+  08:58.915 (00:26.224) :: Total download time for rcm.hex: 00:26
+  09:00.353 (00:00.006) :: *********************************************************
+  09:00.353 (00:00.006) :: Updating rcmcal.hex 
+  09:00.353 (00:00.006) :: *********************************************************
+  09:00.353 (00:00.006) :: Turning on Drive rail for DI/PM/EPAS/ESP/RCM/RAD/PARK.
+  09:01.353 (00:01.006) :: Reading rcm version via DID 0x0f04
+  09:03.353 (00:03.006) :: Reading  (Data ID: 0x0f04)... 
+  09:03.357 (00:03.010) :: Checking rcm/rcmcal version
+  09:03.357 (00:03.010) :: 0xfc8c65ec => 0xfc8c65ec     09:03.365 (00:03.018) :: - skipping
+  09:03.381 (00:03.034) :: rcm/rcmcal version is the same, skipping
+  09:03.387 (00:03.040) :: rcm ready with UDS TP response
+  09:03.392 (00:03.045) :: * * * rcmcal.hex succeeded.
+garage-log: "Restraint Control Module Calibration", "code 2 - already up-to-date" 
+  09:03.392 (00:03.045) :: Total download time for rcmcal.hex: 00:03
+  09:03.420 (00:03.073) :: updater cleanup, cycling drive rail
+  09:09.423 (00:09.076) :: all modules downloaded, opening contactors
+  09:09.423 (00:09.076) :: BMS contactors open request (0)
+  09:09.423 (00:09.076) :: Overall result: succeeded.
+  09:09.427 (00:09.080) :: turning off all rails
+  09:09.428 (00:09.081) :: Max heap usage 185119 of 194560 bytes

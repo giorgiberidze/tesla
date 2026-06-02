@@ -1,0 +1,85 @@
+Firmware Updater GIT: e755a01 CONFIG: 115
+1/1/2010 00:00:00 UTC
+updateTime 1262304000
+
+vin 5YJSA1E45LF398626
+Pektron BCs
+
+DI OFF
+EPB in PARK or SERVICE (epbState 2) or in TOW_MODE (0), and not LISTEN_TO_CAN (2)
+turning off all rails
+Crc check...succeeded.
+Update manifest succeeded.
+OC preproc[000001/1] bms    0xfb75eeee => 0xfb75eeee   - skipping - 
+OC preproc[000002/2] bmscpld    93 => 93   - skipping - 
+OC preproc[000004/3] cp    0xf48ff42f => 0xf48ff42f   - skipping - 
+OC preproc[000080/4] chg/chgvi    0x34566d35 => 0x34566d35   - skipping - 
+OC preproc[000100/6] chgvicpld    0.24 => 0.24   - skipping - 
+OC preproc[000200/10] chgph1    0x98a72ab1 => 0x98a72ab1   - skipping - 
+OC preproc[000400/11] chgph1cpld    0.40 => 0.40   - skipping - 
+OC preproc[000800/12] chgph2    0x98a72ab1 => 0x98a72ab1   - skipping - 
+OC preproc[001000/13] chgph2cpld    0.40 => 0.40   - skipping - 
+Skipping signed_metadata_map.tsv.
+Update gtw.hex 0x87c9725a => 0xd5da358d   succeeded.
+Update bms.hex - version matched -     succeeded.
+Update bmscpld.hex - version matched -     succeeded.
+Update chgvi.hex - version matched -     succeeded.
+Update chgvicpld.hex - version matched -     succeeded.
+Update chgph1.hex - version matched -     succeeded.
+Update chgph2.hex - version matched -     succeeded.
+Update chgph1cpld.hex - version matched -     succeeded.
+Update chgph2cpld.hex - version matched -     succeeded.
+Update cp.hex - version matched -     succeeded.
+Update dcdc.hex 10.1.3 => 10.1.3   - skipping - succeeded.
+Update di.hex 0x85bfb461 => 0x85bfb461   - skipping - succeeded.
+Update difpga.hex 51 => 51   - skipping - succeeded.
+Update pm.hex 0xc084dd1a => 0xc084dd1a   - skipping - succeeded.
+Update pms.hex 0x5cf5c53b => 0xe046456f   succeeded.
+Update esp.hex "09060203" => "09060203"   - skipping - succeeded.
+Update espcal.hex 0xfa4c37d7 => 0xfa4c37d7   - skipping - succeeded.
+Update thc.hex 0x0e649072 => 0x0e649072   - skipping - succeeded.
+Update vcseatd.hex 0x1aaed97b => 0x1aaed97b   - skipping - succeeded.
+Update vcseatp.hex 0x1aaed97b => 0x1aaed97b   - skipping - succeeded.
+Update tosd.hex 0x00000000 => 0x000000fc   succeeded.
+Update tosp.hex 0x00000000 => 0x000000fc   succeeded.
+Update radc.bhx 0xef889efd => 0xef889efd   - skipping - succeeded.
+Update bdy.hex 25.0.0 => 25.0.0   - skipping - succeeded.
+Update ths-ms.bhx 0x44959780 => 0x44959780   - skipping - succeeded.
+Update pdm.hex 19.1.0 => 19.1.0   - skipping - succeeded.
+Update ddm.hex 19.1.0 => 19.1.0   - skipping - succeeded.
+Update lft.hex 6.0.0 => 6.0.0   - skipping - succeeded.
+Update sun.hex 7.1.0 => 7.1.0   - skipping - succeeded.
+Update parkbu.hex "BL_010" => "BL_010"   - skipping - succeeded.
+Skipping parkbl.hex.
+Update park.hex 21.26.60 => 21.26.60   - skipping - succeeded.
+Update ibst.bhx 0x2120798d => 0x2120798d   - skipping - succeeded.
+Update ibstcal.hex 0x2fa3ace4 => 0x2fa3ace4   - skipping - succeeded.
+Update cc.hex succeeded.
+Update cmp.hex 0.4.15 => 0.4.15   - skipping - succeeded.
+Update dis2.hex 0xffffffff => 0xbb10d60e   succeeded.
+Update efuse.hex 0xf2ca6d6a => 0xf2ca6d6a   - skipping - succeeded.
+Update epas3p.hex 0x4388736c => 0x4388736c   - skipping - succeeded.
+Update epas3s.hex 0x4388736c => 0x4388736c   - skipping - succeeded.
+Update epb.hex 0x97ec2a81 => 0x97ec2a81   - skipping - succeeded.
+Update epbm.hex 0x66f50a16 => 0x66f50a16   - skipping - succeeded.
+Update plcrly.hex 0xd38ec949 => 0xd38ec949   - skipping - succeeded.
+Update plcrlyPlcFw.hex 0xbe0a291a => 0xbe0a291a   - skipping - succeeded.
+Update plcrlyPlcPib.hex 0x4a17a44e => 0x4a17a44e   - skipping - succeeded.
+Update ptc2.hex 0x7924453d => 0x7924453d   - skipping - succeeded.
+Update rccm.hex 71 => 71   - skipping - succeeded.
+Update sccm.bhx 15.11.0 => 15.11.0   - skipping - succeeded.
+Update tas.hex 0x1576ab23 => 0x1576ab23   - skipping - succeeded.
+Update tpms.hex 0xdd7eaefa => 0xdd7eaefa   - skipping - succeeded.
+Update umc.hex succeeded.
+Update wc3.hex succeeded.
+Update wc3d.hex succeeded.
+Update ic.hex 0x864fd57e => 0x864fd57e   - skipping - succeeded.
+Update icfpga.hex 6 => 6   - skipping - succeeded.
+Update sec.hex 28.0.0 => 28.0.0   - skipping - succeeded.
+Update dhrp.hex 237.112 => 237.112   - skipping - succeeded.
+Update dhfp.hex 237.112 => 237.112   - skipping - succeeded.
+Update dhrd.hex 237.112 => 237.112   - skipping - succeeded.
+Update dhfd.hex 237.112 => 237.112   - skipping - succeeded.
+Update rcm.hex 0x56af0b0d => 0x56af0b0d   - skipping - succeeded.
+Update rcmcal.hex 0xfc8c65ec => 0xfc8c65ec   - skipping - succeeded.
+Overall result: succeeded.

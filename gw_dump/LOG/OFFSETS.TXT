@@ -1,0 +1,3 @@
+offset 209819441 1
+maxLogLen 300000000
+numLogFiles 5

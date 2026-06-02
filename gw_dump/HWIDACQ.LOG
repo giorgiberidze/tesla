@@ -1,0 +1,486 @@
+  00:00.000 (00:00.000) :: Factory Gate succeeded
+  00:00.052 :: HWID Acquisition   00:00.056 :: Firmware Updater   00:00.056 :: GIT: e755a01 CONFIG: 115
+  00:00.060 :: 1/1/2010 00:00:00 UTC
+  00:00.064 :: updateTime 1262304000
+
+  00:00.088 :: vin 5YJSA1E45LF398626
+  00:00.094 :: tas configured
+  00:00.095 :: lft configured
+  00:00.097 :: msmd unconfigured
+  00:00.097 :: msmp unconfigured
+  00:00.098 :: msm unconfigured
+  00:00.098 :: vcseatd configured
+  00:00.098 :: vcseatp configured
+  00:00.099 :: tosd configured
+  00:00.099 :: tosp configured
+  00:00.101 :: dis configured
+  00:00.101 :: AWD configured
+  00:00.101 :: pms configured
+  00:00.101 :: cmp configured
+  00:00.101 :: 4wd configured, DIS/PMS/CMP
+  00:00.102 :: performanceConfig 2
+  00:00.107 :: park configured
+  00:00.111 :: tpmsType 3
+  00:00.111 :: tpms configured
+  00:00.112 :: ibst configured
+  00:00.112 :: sccm configured
+  00:00.113 :: radc configured
+  00:00.116 :: cmp configured
+  00:00.118 :: epas unconfigured
+  00:00.118 :: epas unconfigured
+  00:00.137 :: epas3s configured
+  00:00.137 :: epas3p configured
+  00:00.138 :: rcm configured
+  00:00.139 :: sdm unconfigured
+  00:00.139 :: 4 HVIL nodes
+  00:00.143 :: efuse configured
+  00:00.144 :: opcs configured
+  00:00.144 :: plcrly configured
+  00:00.147 :: packConfig 93
+  00:00.149 :: sun configured
+  00:00.150 :: vehicleTypeFromConfig: using packConfig 93
+  00:00.150 :: vehicleTypeFromConfig: vehicleType `PxxD`
+  00:00.151 :: Pektron BCs
+
+  00:00.323 :: DI PARK check
+  00:00.323 :: checking DI for PARK in DI_torque2 MID 0x116
+  00:02.323 :: DI OFF
+  00:02.329 :: OPEN CONTACTOR check
+  00:02.329 :: BMS contactors open request (150)
+  00:02.329 :: gwCmdTask(0) created, 40063d98
+  01:00.972 :: BMS ctrs open
+  01:00.972 :: turning on ACC rail for EPB check
+  01:03.972 :: checking EPB for IGNORE_CAN/PARK/TOW_MODE in EPB_status msg MID 0x204
+  01:04.061 :: EPB in PARK or SERVICE (epbState 2) or in TOW_MODE (0), and not LISTEN_TO_CAN (2)
+  01:04.066 :: turning off all rails
+  01:04.085 :: Removing old hwid files
+  01:04.106 :: BMS contactors open request (0)
+  01:04.306 :: 64306: BMS contactor open request
+  01:04.306 :: BMS contactors open request (0)
+  01:04.371 :: BMS ctrs open
+  01:04.372 :: 64306: BMS contactors in new state OPEN (0)
+  01:05.372 :: 65372: BMS contactor close request
+  01:05.372 :: BMS contactors close request
+  01:06.087 :: 66087: BMS contactor close request
+  01:06.087 :: BMS contactors close request
+  01:06.972 :: BMS ctrs closed
+  01:06.972 :: 66087: BMS contactors in new state CLOSED (2)
+  01:07.260 :: DCDC present, updateable (bootId, versionMsg, enabled), BMS contactors closed
+  01:08.261 :: turning on all rails
+  01:10.261 :: 70261: done with DCDC bootId msg
+
+  01:10.261 :: rccm hwidStr 0
+  01:10.262 :: sccm hwidStr 0
+  01:10.262 :: bdy hwidStr 0
+  01:10.262 :: ddm hwidStr 0
+  01:10.262 :: pdm hwidStr 0
+  01:10.263 :: lft hwidStr 0
+  01:10.263 :: sec hwidStr 0
+  01:10.263 :: sun hwidStr 0
+  01:10.264 :: cc hwidStr 0
+  01:10.280 :: wc3 hwidStr 1
+  01:10.280 :: wc3 hwidStr 1
+  01:10.281 :: umc hwidStr 16842752
+  01:10.918 :: bms: versionMsg 0x512 hwid 0x59
+  01:10.918 :: bms versionMsg hwid 89
+  01:10.918 :: di UDS_request_composite_HWID
+  01:10.918 :: Opening extended diagnostic session...   01:10.925 :: Success.
+  01:10.925 :: Reading  (Data ID: 0x0101)... 
+  01:10.926 :: Reading  (Data ID: 0xf180)... 
+  01:10.957 :: di: UDS componentId 0x0005, pcbaId 0x00, assemblyId 0x00, usageId 0x001a
+  01:10.957 :: di UDShwidRequest hwid 26
+  01:10.958 :: pm UDS_request_composite_HWID
+  01:10.958 :: Opening extended diagnostic session...   01:10.959 :: Success.
+  01:10.959 :: Reading  (Data ID: 0x0101)... 
+  01:10.960 :: Reading  (Data ID: 0xf180)... 
+  01:10.997 :: pm: UDS componentId 0x0009, pcbaId 0x00, assemblyId 0x00, usageId 0x001a
+  01:10.997 :: pm UDShwidRequest hwid 26
+  01:10.997 :: thc UDS_request_composite_HWID
+  01:10.997 :: Opening extended diagnostic session...   01:22.007 :: *ERROR* ECU Did Not Respond.
+  01:22.022 :: Failed.
+  01:22.022 :: Extended diag session request failed for thc
+  01:22.022 :: Reading  (Data ID: 0x0101)... 
+  01:22.030 :: thc UDShwidRequest hwid -
+  01:22.630 :: thc: versionMsg 0x3ea hwid 0xff
+  01:22.630 :: thc versionMsg hwid -
+  01:29.629 :: thc: infoMsg componentId 0x0000, pcbaId 0x02, assemblyId 0x01, usageId 0x0000
+  01:29.630 :: thc infoMsg hwid 33619968
+  01:29.630 :: dcdc: UDS_request_composite_HWID from bootloader
+  01:29.630 :: dcdc UDS_request_composite_HWID
+  01:29.631 :: Performing hard reset of the ECU... 
+  01:32.121 :: dcdc Confirming that communication link still works...  01:32.122 :: Success.
+  01:32.122 :: dcdc: bootloader entered for hwidacq
+  01:32.122 :: Opening extended diagnostic session...   01:32.123 :: Success.
+  01:32.123 :: Reading  (Data ID: 0x0101)... 
+  01:32.123 :: Reading  (Data ID: 0xf180)... 
+  01:32.155 :: dcdc: UDS componentId 0x002c, pcbaId 0x03, assemblyId 0x00, usageId 0x0001
+  01:32.155 :: Performing hard reset of the ECU... 
+  01:32.192 :: dcdc UDShwidRequest hwid 50331649
+  01:32.192 :: chgvi UDS_request_composite_HWID
+  01:32.193 :: Opening extended diagnostic session...   01:32.193 :: Success.
+  01:32.193 :: Reading  (Data ID: 0x0101)... 
+  01:32.194 :: Reading  (Data ID: 0xf180)... 
+  01:32.225 :: chgvi: UDS componentId 0x0040, pcbaId 0x05, assemblyId 0x02, usageId 0x0000
+  01:32.225 :: CHGVI pcba ID >= 4, assemblyId == 2, removing CHGPH3 config
+  01:32.225 :: chgph3 unconfigured
+  01:32.226 :: chgvi UDShwidRequest hwid 84017152
+  01:32.226 :: chgph1 UDS_request_composite_HWID
+  01:32.227 :: Opening extended diagnostic session...   01:32.229 :: Success.
+  01:32.229 :: Reading  (Data ID: 0x0101)... 
+  01:32.235 :: Reading  (Data ID: 0xf180)... 
+  01:32.267 :: chgph1: UDS componentId 0x003f, pcbaId 0x09, assemblyId 0x01, usageId 0x0000
+  01:32.267 :: chgph1 UDShwidRequest hwid 151060480
+  01:32.268 :: chgph2 UDS_request_composite_HWID
+  01:32.268 :: Opening extended diagnostic session...   01:32.294 :: Success.
+  01:32.294 :: Reading  (Data ID: 0x0101)... 
+  01:32.295 :: Reading  (Data ID: 0xf180)... 
+  01:32.328 :: chgph2: UDS componentId 0x003f, pcbaId 0x09, assemblyId 0x01, usageId 0x0000
+  01:32.328 :: chgph2 UDShwidRequest hwid 151060480
+  01:32.329 :: chg: alternate module chgvi has hwid 84017152
+  01:32.330 :: cp UDS_request_composite_HWID
+  01:32.330 :: Opening extended diagnostic session...   01:32.336 :: Success.
+  01:32.336 :: Reading  (Data ID: 0x0101)... 
+  01:32.337 :: cp UDShwidRequest hwid -
+  01:32.637 :: cp: versionMsg 0x59e hwid 0x08
+  01:32.637 :: cp versionMsg hwid 8
+  01:32.637 :: epb UDS_request_composite_HWID
+  01:32.637 :: Opening extended diagnostic session...   01:32.639 :: Success.
+  01:32.639 :: Reading  (Data ID: 0x0101)... 
+  01:32.640 :: Reading  (Data ID: 0xf180)... 
+  01:32.641 :: *ERROR* Sub-Function Not Supported.
+  01:32.641 :: Failed.
+  01:32.641 :: epb UDShwidRequest hwid -
+  01:42.958 :: epb: infoMsg componentId 0x0000, pcbaId 0x04, assemblyId 0x01, usageId 0x0001
+  01:42.975 :: epb infoMsg hwid 67174401
+  01:42.976 :: epbm UDS_request_composite_HWID
+  01:42.976 :: Opening extended diagnostic session...   01:42.977 :: Success.
+  01:42.977 :: Reading  (Data ID: 0x0101)... 
+  01:42.978 :: *ERROR* Service not supported.
+  01:42.978 :: Failed.
+  01:42.978 :: UDS_DID_COMPONENT_AND_FIRMWARE_TYPE failed for epbm
+  01:42.978 :: epbm UDShwidRequest hwid -
+  01:50.944 :: epbm: infoMsg componentId 0x0000, pcbaId 0x04, assemblyId 0x01, usageId 0x0001
+  01:50.945 :: epbm infoMsg hwid 67174401
+  01:50.945 :: ic UDS_request_composite_HWID
+  01:50.945 :: Opening extended diagnostic session...   01:50.950 :: Success.
+  01:50.950 :: Reading  (Data ID: 0x0101)... 
+  01:50.960 :: Reading  (Data ID: 0xf180)... 
+  01:51.000 :: ic: UDS componentId 0x001a, pcbaId 0x04, assemblyId 0x00, usageId 0x0000
+  01:51.000 :: ic: not a v5 bootID   01:51.648 :: ic: versionMsg 0x59c hwid 0xff
+  01:51.664 :: ic versionMsg hwid -
+  01:52.140 :: ic: infoMsg componentId 0x0000, pcbaId 0x04, assemblyId 0x00, usageId 0x0000
+  01:52.140 :: ic infoMsg hwid 67108864
+  01:52.141 :: dis UDS_request_composite_HWID
+  01:52.141 :: Opening extended diagnostic session...   01:52.142 :: Success.
+  01:52.142 :: Reading  (Data ID: 0x0101)... 
+  01:52.143 :: Reading  (Data ID: 0xf180)... 
+  01:52.176 :: dis: UDS componentId 0x0005, pcbaId 0x1c, assemblyId 0x4d, usageId 0x0001
+  01:52.176 :: dis UDShwidRequest hwid 474808321
+  01:52.177 :: ptc UDS_request_composite_HWID
+  01:52.177 :: Opening extended diagnostic session...   01:52.179 :: Success.
+  01:52.179 :: Reading  (Data ID: 0x0101)... 
+  01:52.181 :: Reading  (Data ID: 0xf180)... 
+  01:52.206 :: ptc: UDS componentId 0x0017, pcbaId 0x02, assemblyId 0x01, usageId 0x0000
+  01:52.206 :: ptc UDShwidRequest hwid 33619968
+  01:52.207 :: efuse UDS_request_composite_HWID
+  01:52.207 :: Opening extended diagnostic session...   01:52.227 :: Success.
+  01:52.227 :: Reading  (Data ID: 0x0101)... 
+  01:52.235 :: Reading  (Data ID: 0xf180)... 
+  01:52.277 :: efuse: UDS componentId 0x008a, pcbaId 0x05, assemblyId 0x00, usageId 0x0000
+  01:52.277 :: efuse UDShwidRequest hwid 83886080
+  01:52.278 :: epas3s UDS_request_composite_HWID
+  01:52.278 :: Opening extended diagnostic session...   01:52.317 :: Success.
+  01:52.317 :: Reading  (Data ID: 0x0101)... 
+  01:52.337 :: Reading  (Data ID: 0xf180)... 
+  01:52.397 :: epas3s: UDS componentId 0x0031, pcbaId 0x01, assemblyId 0x01, usageId 0x0001
+  01:52.397 :: epas3s UDShwidRequest hwid 16842753
+  01:52.398 :: epas3p UDS_request_composite_HWID
+  01:52.398 :: Opening extended diagnostic session...   01:52.438 :: Success.
+  01:52.438 :: Reading  (Data ID: 0x0101)... 
+  01:52.458 :: Reading  (Data ID: 0xf180)... 
+  01:52.518 :: epas3p: UDS componentId 0x0031, pcbaId 0x01, assemblyId 0x01, usageId 0x0001
+  01:52.518 :: epas3p UDShwidRequest hwid 16842753
+  01:52.534 :: Reading  (Data ID: 0xf180)... 
+  01:52.567 :: Opening extended diagnostic session...   01:52.569 :: Success.
+  01:52.569 :: Reading  (Data ID: 0x0101)... 
+  01:52.575 :: Reading  (Data ID: 0xf100)... 
+  01:52.580 :: esp : Write/erase cycles 1 out of Max 80.
+  01:52.586 :: Reading  (Data ID: 0xf180)... 
+  01:52.613 :: esp: UDS componentId 0x0029, pcbaId 0x02, assemblyId 0x01, usageId 0x0002
+  01:52.613 :: esp UDShwidRequest hwid 33619970
+  01:52.614 :: tpms UDS_request_composite_HWID
+  01:52.614 :: Opening extended diagnostic session...   01:52.623 :: Success.
+  01:52.623 :: Reading  (Data ID: 0x0101)... 
+  01:52.633 :: Reading  (Data ID: 0xf180)... 
+  01:52.670 :: tpms: UDS componentId 0x002b, pcbaId 0x01, assemblyId 0x01, usageId 0x0000
+  01:52.670 :: tpms UDShwidRequest hwid 16842752
+  01:52.671 :: park UDS_request_composite_HWID
+  01:52.671 :: Opening extended diagnostic session...   01:52.683 :: Success.
+  01:52.683 :: Reading  (Data ID: 0x0101)... 
+  01:52.703 :: Reading  (Data ID: 0xf180)... 
+  01:52.763 :: park: UDS componentId 0x0066, pcbaId 0x03, assemblyId 0x01, usageId 0x0000
+  01:52.763 :: park UDShwidRequest hwid 50397184
+  01:52.763 :: pms UDS_request_composite_HWID
+  01:52.763 :: Opening extended diagnostic session...   01:52.764 :: Success.
+  01:52.764 :: Reading  (Data ID: 0x0101)... 
+  01:52.765 :: Reading  (Data ID: 0xf180)... 
+  01:52.796 :: pms: UDS componentId 0x0009, pcbaId 0x1c, assemblyId 0x4d, usageId 0x0001
+  01:52.796 :: pms UDShwidRequest hwid 474808321
+  01:52.797 :: cmp: UDS_request_composite_HWID from bootloader
+  01:52.797 :: cmp UDS_request_composite_HWID
+  01:52.797 :: Performing hard reset of the ECU... 
+  01:55.267 :: cmp Confirming that communication link still works...  01:55.268 :: Success.
+  01:55.268 :: cmp: bootloader entered for hwidacq
+  01:55.268 :: Opening extended diagnostic session...   01:55.270 :: Success.
+  01:55.270 :: Reading  (Data ID: 0x0101)... 
+  01:55.271 :: Reading  (Data ID: 0xf180)... 
+  01:55.310 :: cmp: UDS componentId 0x0048, pcbaId 0x01, assemblyId 0x02, usageId 0x0000
+  01:55.310 :: Performing hard reset of the ECU... 
+  01:55.311 :: cmp UDShwidRequest hwid 16908288
+  01:55.311 :: radc UDS_request_composite_HWID
+  01:55.312 :: Opening extended diagnostic session...   01:55.315 :: Success.
+  01:55.315 :: Reading  (Data ID: 0x0101)... 
+  01:55.347 :: Reading  (Data ID: 0xf180)... 
+  01:55.475 :: radc: UDS componentId 0x0099, pcbaId 0x02, assemblyId 0x01, usageId 0x0010
+  01:55.475 :: radc UDShwidRequest hwid 33619984
+  01:55.476 :: checking for dhfd with F180
+  01:55.476 :: Reading Bootloader version (Data ID: 0xf180)... 
+  01:55.712 :: Bootloader Version Information
+  01:55.712 :: Component ID: 0x3e
+  01:55.712 :: PCBA ID: 2
+  01:55.712 :: Assembly ID: 1
+  01:55.712 :: Usage ID: 0
+  01:55.712 :: Firmware Type:   01:55.712 :: Bootloader
+  01:55.712 :: GIT revision 0x612c96ae2b63e118
+  01:55.712 :: Build configuration 0x3
+  01:55.712 :: dhfd HWID 33619968
+  01:55.728 :: clearAltModuleHwid: clearing hndfd altModuleHwid 
+  01:55.729 :: dhfd UDShwidRequest hwid 33619968
+  01:55.730 :: checking for dhfp with F180
+  01:55.730 :: Reading Bootloader version (Data ID: 0xf180)... 
+  01:55.963 :: Bootloader Version Information
+  01:55.963 :: Component ID: 0x3e
+  01:55.963 :: PCBA ID: 2
+  01:55.963 :: Assembly ID: 1
+  01:55.963 :: Usage ID: 0
+  01:55.963 :: Firmware Type:   01:55.963 :: Bootloader
+  01:55.963 :: GIT revision 0x612c96ae2b63e118
+  01:55.963 :: Build configuration 0x3
+  01:55.963 :: dhfp HWID 33619968
+  01:55.963 :: clearAltModuleHwid: clearing hndfp altModuleHwid 
+  01:55.964 :: dhfp UDShwidRequest hwid 33619968
+  01:55.965 :: checking for dhrd with F180
+  01:55.965 :: Reading Bootloader version (Data ID: 0xf180)... 
+  01:56.201 :: Bootloader Version Information
+  01:56.201 :: Component ID: 0x3e
+  01:56.201 :: PCBA ID: 2
+  01:56.201 :: Assembly ID: 1
+  01:56.202 :: Usage ID: 0
+  01:56.202 :: Firmware Type:   01:56.202 :: Bootloader
+  01:56.217 :: GIT revision 0x612c96ae2b63e118
+  01:56.217 :: Build configuration 0x3
+  01:56.218 :: dhrd HWID 33619968
+  01:56.218 :: clearAltModuleHwid: clearing hndrd altModuleHwid 
+  01:56.218 :: dhrd UDShwidRequest hwid 33619968
+  01:56.219 :: checking for dhrp with F180
+  01:56.219 :: Reading Bootloader version (Data ID: 0xf180)... 
+  01:56.453 :: Bootloader Version Information
+  01:56.453 :: Component ID: 0x3e
+  01:56.453 :: PCBA ID: 2
+  01:56.453 :: Assembly ID: 1
+  01:56.453 :: Usage ID: 0
+  01:56.453 :: Firmware Type:   01:56.453 :: Bootloader
+  01:56.453 :: GIT revision 0x612c96ae2b63e118
+  01:56.453 :: Build configuration 0x3
+  01:56.453 :: dhrp HWID 33619968
+  01:56.453 :: clearAltModuleHwid: clearing hndrp altModuleHwid 
+  01:56.454 :: dhrp UDShwidRequest hwid 33619968
+  01:56.455 :: hndfd: alternate module dhfd has hwid 33619968
+  01:56.456 :: hndfp: alternate module dhfp has hwid 33619968
+  01:56.456 :: hndrd: alternate module dhrd has hwid 33619968
+  01:56.457 :: hndrp: alternate module dhrp has hwid 33619968
+  01:56.474 :: ibst UDS_request_composite_HWID
+  01:56.475 :: Opening extended diagnostic session...   01:56.478 :: Success.
+  01:56.478 :: Reading  (Data ID: 0x0101)... 
+  01:56.484 :: Reading  (Data ID: 0xf100)... 
+  01:56.489 :: ibst : Write/erase cycles 2 out of Max 80.
+  01:56.493 :: Reading  (Data ID: 0xf180)... 
+  01:56.526 :: ibst: UDS componentId 0x0070, pcbaId 0x02, assemblyId 0x01, usageId 0x0002
+  01:56.526 :: ibst UDShwidRequest hwid 33619970
+  01:56.527 :: rcm UDS_request_composite_HWID
+  01:56.527 :: Opening extended diagnostic session...   01:56.529 :: Success.
+  01:56.529 :: Reading  (Data ID: 0x0101)... 
+  01:56.535 :: Reading  (Data ID: 0xf100)... 
+  01:56.559 :: rcm : Write/erase cycles 2 out of Max 899.
+  01:56.564 :: Reading  (Data ID: 0xf101)... 
+  01:56.589 :: rcm : Write/erase cycles 0 out of Max 65534.
+  01:56.594 :: Reading  (Data ID: 0xf180)... 
+  01:56.629 :: rcm: UDS componentId 0x002d, pcbaId 0x04, assemblyId 0x01, usageId 0x0001
+  01:56.643 :: rcm UDShwidRequest hwid 67174401
+  01:56.643 :: tas UDS_request_composite_HWID
+  01:56.643 :: Opening extended diagnostic session...   01:56.650 :: Success.
+  01:56.650 :: Reading  (Data ID: 0x0101)... 
+  01:56.656 :: Reading  (Data ID: 0xf180)... 
+  01:56.690 :: tas: UDS componentId 0x009d, pcbaId 0x04, assemblyId 0x02, usageId 0x0001
+  01:56.690 :: tas UDShwidRequest hwid 67239937
+  01:56.691 :: opcs UDS_request_composite_HWID
+  01:56.691 :: Opening extended diagnostic session...   01:56.692 :: Success.
+  01:56.692 :: Reading  (Data ID: 0x0101)... 
+  01:56.692 :: Reading  (Data ID: 0x0f09)... 
+  01:56.693 :: opcs: UDS componentId 0xffff, pcbaId 0x04, assemblyId 0x01, usageId 0x0001
+  01:56.693 :: Reading  (Data ID: 0x0f01)... 
+  01:56.694 :: opcs UDS version DID 0f01: bf fa 28 4c 00 00 00 00
+  01:56.695 :: opcs UDShwidRequest hwid 67174401
+  01:56.695 :: plcrly UDS_request_composite_HWID
+  01:56.695 :: Opening extended diagnostic session...   01:56.713 :: Success.
+  01:56.713 :: Reading  (Data ID: 0x0101)... 
+  01:56.714 :: Reading  (Data ID: 0xf180)... 
+  01:56.716 :: *ERROR* Request Out Of Range.
+  01:56.717 :: Failed.
+  01:56.717 :: plcrly UDShwidRequest hwid -
+  01:56.717 :: plcrly UDS_request_composite_HWID
+  01:56.718 :: Performing hard reset of the ECU... 
+  01:59.188 :: plcrly Confirming that communication link still works...  01:59.189 :: Success.
+  01:59.189 :: plcrly: bootloader entered for hwidacq
+  01:59.190 :: Opening extended diagnostic session...   01:59.190 :: Success.
+  01:59.190 :: Reading  (Data ID: 0x0101)... 
+  01:59.191 :: Reading  (Data ID: 0xf180)... 
+  01:59.223 :: plcrly: UDS componentId 0x00a7, pcbaId 0x0c, assemblyId 0x02, usageId 0x0001
+  01:59.223 :: Performing hard reset of the ECU... 
+  01:59.223 :: plcrly bootUDShwidRequest hwid 201457665
+  01:59.224 :: vcseatd UDS_request_composite_HWID
+  01:59.224 :: Opening extended diagnostic session...   01:59.227 :: Success.
+  01:59.243 :: Reading  (Data ID: 0x0101)... 
+  01:59.257 :: Reading  (Data ID: 0xf180)... 
+  01:59.293 :: vcseatd: UDS componentId 0x00ae, pcbaId 0x04, assemblyId 0x00, usageId 0x0001
+  01:59.294 :: vcseatd UDShwidRequest hwid 67108865
+  01:59.294 :: vcseatp UDS_request_composite_HWID
+  01:59.294 :: Opening extended diagnostic session...   01:59.296 :: Success.
+  01:59.296 :: Reading  (Data ID: 0x0101)... 
+  01:59.299 :: Reading  (Data ID: 0xf180)... 
+  01:59.337 :: vcseatp: UDS componentId 0x00ae, pcbaId 0x04, assemblyId 0x00, usageId 0x0001
+  01:59.337 :: vcseatp UDShwidRequest hwid 67108865
+  01:59.337 :: tosd UDS_request_composite_HWID
+  01:59.338 :: Opening extended diagnostic session...   01:59.347 :: Success.
+  01:59.347 :: Reading  (Data ID: 0x0101)... 
+  01:59.348 :: Reading  (Data ID: 0x0f08)... 
+  01:59.349 :: tosd: UDS componentId 0x0100, pcbaId 0x03, assemblyId 0x01, usageId 0x0001
+  01:59.349 :: Reading  (Data ID: 0x0f01)... 
+  01:59.354 :: tosd UDS version DID 0f01: 00 00 00 00 00 00 00 00
+  01:59.377 :: tosd UDShwidRequest hwid 50397185
+  01:59.377 :: tosp UDS_request_composite_HWID
+  01:59.377 :: Opening extended diagnostic session...   01:59.382 :: Success.
+  01:59.382 :: Reading  (Data ID: 0x0101)... 
+  01:59.383 :: Reading  (Data ID: 0x0f08)... 
+  01:59.386 :: tosp: UDS componentId 0x0100, pcbaId 0x03, assemblyId 0x01, usageId 0x0001
+  01:59.386 :: Reading  (Data ID: 0x0f01)... 
+  01:59.389 :: tosp UDS version DID 0f01: 00 00 00 00 00 00 00 00
+  01:59.390 :: tosp UDShwidRequest hwid 50397185
+  01:59.393 :: Writing hwids...
+  01:59.393 :: gtw:9
+  01:59.395 :: bms:89
+  01:59.395 :: di:26
+  01:59.396 :: pm:26
+  01:59.396 :: thc:33619968
+  01:59.396 :: dcdc:50331649
+  01:59.397 :: chgvi:84017152
+  01:59.397 :: chgph1:151060480
+  01:59.398 :: chgph2:151060480
+  01:59.398 :: skipping chgph3
+  01:59.398 :: skipping chgsvi
+  01:59.398 :: skipping chgsph1
+  01:59.398 :: skipping chgsph2
+  01:59.398 :: skipping chgsph3
+  01:59.398 :: chg: skipping, no gen1 chg[s] hwid, gen2 chg[s] will be written
+  01:59.418 :: chgs: skipping, no gen1 chg[s] hwid, gen2 chg[s] will be written
+  01:59.418 :: skipping chgrly
+  01:59.418 :: cp:8
+  01:59.419 :: epb:67174401
+  01:59.419 :: epbm:67174401
+  01:59.420 :: ic:67108864
+  01:59.420 :: dis:474808321
+  01:59.420 :: skipping msm
+  01:59.420 :: skipping msmd
+  01:59.420 :: skipping msmp
+  01:59.420 :: ptc:33619968
+  01:59.421 :: skipping ptcr
+  01:59.421 :: rccm:0
+  01:59.421 :: : skipping
+  01:59.421 :: skipping eas
+  01:59.421 :: efuse:83886080
+  01:59.421 :: skipping epas
+  01:59.422 :: skipping epas
+  01:59.422 :: epas3s:16842753
+  01:59.422 :: epas3p:16842753
+  01:59.423 :: esp:33619970
+  01:59.423 :: skipping ocs
+  01:59.423 :: sccm:0
+  01:59.423 :: skipping sdm
+  01:59.424 :: tpms:16842752
+  01:59.424 :: skipping tpms
+  01:59.424 :: skipping park
+  01:59.424 :: skipping park
+  01:59.424 :: park:50397184
+  01:59.425 :: pms:474808321
+  01:59.425 :: cmp:16908288
+  01:59.425 :: skipping das
+  01:59.442 :: radc:33619984
+  01:59.443 :: bdy:0
+  01:59.443 :: ddm:0
+  01:59.443 :: pdm:0
+  01:59.443 :: lft:0
+  01:59.443 :: sec:0
+  01:59.444 :: dhfd:33619968
+  01:59.444 :: dhfp:33619968
+  01:59.445 :: dhrd:33619968
+  01:59.445 :: dhrp:33619968
+  01:59.445 :: skipping hndfd
+  01:59.445 :: skipping hndfp
+  01:59.445 :: skipping hndrd
+  01:59.445 :: skipping hndrp
+  01:59.446 :: sun:0
+  01:59.446 :: skipping bccen
+  01:59.446 :: skipping bcfront
+  01:59.446 :: skipping bcrear
+  01:59.446 :: skipping bcfdm
+  01:59.446 :: skipping bcrdm
+  01:59.446 :: skipping bcfpm
+  01:59.446 :: skipping bcrpm
+  01:59.446 :: skipping bcs2l
+  01:59.446 :: skipping bcs2c
+  01:59.446 :: skipping bcs2r
+  01:59.446 :: skipping bcfalcd
+  01:59.446 :: skipping bcfalcp
+  01:59.446 :: skipping snscll1
+  01:59.446 :: skipping snsclr1
+  01:59.446 :: skipping snscul1
+  01:59.446 :: skipping snscur1
+  01:59.446 :: skipping snsus
+  01:59.447 :: ibst:33619970
+  01:59.447 :: rcm:67174401
+  01:59.447 :: tas:67239937
+  01:59.462 :: cc:0
+  01:59.463 :: wc3:1
+  01:59.463 :: wc3:1
+  01:59.463 :: umc:16842752
+  01:59.464 :: opcs:67174401
+  01:59.464 :: plcrly:201457665
+  01:59.465 :: vcseatd:67108865
+  01:59.466 :: vcseatp:67108865
+  01:59.467 :: tosd:50397185
+  01:59.467 :: tosp:50397185
+  01:59.467 :: skipping lumbard
+  01:59.467 :: skipping lumbarp
+  01:59.467 :: skipping opc
+  01:59.468 :: skipping opc
+  01:59.483 :: All modules written to hwids.acq
+  01:59.488 :: All modules written to hwids.txt
+
+  01:59.488 :: hwidAcqTries 2, allHwidsPresent 1
+  01:59.490 :: Collecting versions...
+  01:59.491 :: opcs bffa284c
+  01:59.503 :: module versions written to versions.acq
+
+  01:59.503 :: Overall result: succeeded.
+  01:59.508 :: 119508: done with hwids, all rails turned off
+  01:59.509 :: BMS contactors open request (0)
